@@ -1,5 +1,5 @@
 # security.txt (RFC 9116) for synt0x
 Contact: mailto:synt0xlab@gmail.com
-Expires: 2027-06-11T15:36:52Z
+Expires: 2027-06-12T17:47:24Z
 Preferred-Languages: en
 Canonical: https://synt0x.com/.well-known/security.txt
