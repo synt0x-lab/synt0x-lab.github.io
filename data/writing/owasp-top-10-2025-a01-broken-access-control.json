@@ -1,0 +1,169 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a01-broken-access-control",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+  "title": "OWASP Top 10:2025 A01: Broken Access Control",
+  "data": {
+    "title": "OWASP Top 10:2025 A01: Broken Access Control",
+    "description": "Every tested application had some form of it. What Broken Access Control covers in 2025 (now including SSRF), how IDOR and missing function-level checks look in Go, TypeScript and Python, the breaches that were one changed number in a URL, why scanners can't find it, and how to make the safe query the default one.",
+    "date": "2026-12-04",
+    "status": "published",
+    "type": "reference",
+    "area": "access-control",
+    "areas": [],
+    "concepts": [
+      "idor",
+      "ssrf",
+      "csrf"
+    ],
+    "cwe": [
+      639,
+      862,
+      863,
+      22,
+      352,
+      918
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "owaspApi": [
+      "API1:2023"
+    ],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 2
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "idor",
+        "url": "https://synt0x.com/concepts/idor/",
+        "json": "https://synt0x.com/data/concept/idor.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "csrf",
+        "url": "https://synt0x.com/concepts/csrf/",
+        "json": "https://synt0x.com/data/concept/csrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "639",
+        "url": "https://synt0x.com/cwe/639/",
+        "json": "https://synt0x.com/data/cwe/639.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "862",
+        "url": "https://synt0x.com/cwe/862/",
+        "json": "https://synt0x.com/data/cwe/862.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "863",
+        "url": "https://synt0x.com/cwe/863/",
+        "json": "https://synt0x.com/data/cwe/863.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "22",
+        "url": "https://synt0x.com/cwe/22/",
+        "json": "https://synt0x.com/data/cwe/22.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "API1:2023",
+        "url": "https://synt0x.com/owasp/api-2023/api1/",
+        "json": "https://synt0x.com/data/owasp/api-2023-api1.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "text"
+      }
+    ]
+  }
+}

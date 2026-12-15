@@ -1,0 +1,49 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "template-injection",
+  "url": "https://synt0x.com/concepts/template-injection/",
+  "title": "Server-side template injection",
+  "data": {
+    "id": "template-injection",
+    "name": "Server-side template injection",
+    "aka": [
+      "SSTI"
+    ],
+    "area": "untrusted-input",
+    "cwe": [
+      1336
+    ],
+    "definition": "User input rendered as a template rather than into one, which often gives code execution on the server."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "1336",
+        "url": "https://synt0x.com/cwe/1336/",
+        "json": "https://synt0x.com/data/cwe/1336.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

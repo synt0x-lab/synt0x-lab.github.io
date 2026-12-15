@@ -1,0 +1,134 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-injection",
+  "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+  "title": "Crack the Interview: SQL injection and its relatives",
+  "data": {
+    "title": "Crack the Interview: SQL injection and its relatives",
+    "description": "SQL, command, template and NoSQL injection share one root cause: data that ends up being parsed as code. Why parameterized queries work and escaping doesn't, what parameters can't cover, second-order injection, ORM traps, and the follow-up questions that test whether you understand the root cause.",
+    "date": "2026-11-28",
+    "status": "published",
+    "type": "explainer",
+    "area": "untrusted-input",
+    "areas": [],
+    "concepts": [
+      "sql-injection",
+      "command-injection",
+      "template-injection"
+    ],
+    "cwe": [
+      89,
+      78,
+      1336,
+      943
+    ],
+    "owasp": [
+      "A05:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 4
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sql-injection",
+        "url": "https://synt0x.com/concepts/sql-injection/",
+        "json": "https://synt0x.com/data/concept/sql-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "command-injection",
+        "url": "https://synt0x.com/concepts/command-injection/",
+        "json": "https://synt0x.com/data/concept/command-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "template-injection",
+        "url": "https://synt0x.com/concepts/template-injection/",
+        "json": "https://synt0x.com/data/concept/template-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "89",
+        "url": "https://synt0x.com/cwe/89/",
+        "json": "https://synt0x.com/data/cwe/89.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "78",
+        "url": "https://synt0x.com/cwe/78/",
+        "json": "https://synt0x.com/data/cwe/78.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1336",
+        "url": "https://synt0x.com/cwe/1336/",
+        "json": "https://synt0x.com/data/cwe/1336.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "943",
+        "url": "https://synt0x.com/cwe/943/",
+        "json": "https://synt0x.com/data/cwe/943.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "text"
+      }
+    ]
+  }
+}

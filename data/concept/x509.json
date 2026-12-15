@@ -1,0 +1,44 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "x509",
+  "url": "https://synt0x.com/concepts/x509/",
+  "title": "X.509 certificate",
+  "data": {
+    "id": "x509",
+    "name": "X.509 certificate",
+    "area": "cryptography",
+    "definition": "The standard certificate format that binds a public key to names, signed by a certificate authority.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc5280"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "x509-decoder",
+        "url": "https://synt0x.com/tools/x509-decoder/",
+        "json": "https://synt0x.com/data/tool/x509-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "har-sanitizer",
+  "url": "https://synt0x.com/tools/har-sanitizer/",
+  "title": "HAR viewer and sanitizer",
+  "data": {
+    "title": "HAR viewer and sanitizer",
+    "description": "Open a HAR file and see which cookies, tokens, passwords and keys it carries, then download a sanitized copy that's safe to attach to a ticket. Also checks the security headers of every page in the recording. Runs entirely in your browser.",
+    "date": "2026-12-01",
+    "status": "published",
+    "area": "pentesting",
+    "areas": [],
+    "concepts": [
+      "har",
+      "secrets",
+      "cookies"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "HAR 1.2"
+    },
+    "evidence": [],
+    "widget": "har"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "har",
+        "url": "https://synt0x.com/concepts/har/",
+        "json": "https://synt0x.com/data/concept/har.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "secrets",
+        "url": "https://synt0x.com/concepts/secrets/",
+        "json": "https://synt0x.com/data/concept/secrets.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

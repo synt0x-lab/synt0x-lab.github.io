@@ -1,0 +1,67 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "jwt-inspector",
+  "url": "https://synt0x.com/tools/jwt-inspector/",
+  "title": "JWT inspector",
+  "data": {
+    "title": "JWT inspector",
+    "description": "Decode a JSON Web Token, flag risky headers and claims, test it against well-known default secrets and verify its signature. Runs entirely in your browser.",
+    "date": "2026-11-21",
+    "status": "published",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "jwt"
+    ],
+    "cwe": [
+      347,
+      1463
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "RFC 7519 · JWS · JWE"
+    },
+    "evidence": [],
+    "widget": "jwt"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "347",
+        "url": "https://synt0x.com/cwe/347/",
+        "json": "https://synt0x.com/data/cwe/347.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1463",
+        "url": "https://synt0x.com/cwe/1463/",
+        "json": "https://synt0x.com/data/cwe/1463.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

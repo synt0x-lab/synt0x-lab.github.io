@@ -1,0 +1,331 @@
+{
+  "entity": "concept",
+  "schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "count": 54,
+  "items": [
+    {
+      "id": "clickjacking",
+      "title": "Clickjacking",
+      "url": "https://synt0x.com/concepts/clickjacking/",
+      "json": "https://synt0x.com/data/concept/clickjacking.json"
+    },
+    {
+      "id": "csp",
+      "title": "Content Security Policy",
+      "url": "https://synt0x.com/concepts/csp/",
+      "json": "https://synt0x.com/data/concept/csp.json"
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "url": "https://synt0x.com/concepts/cookies/",
+      "json": "https://synt0x.com/data/concept/cookies.json"
+    },
+    {
+      "id": "cvd",
+      "title": "Coordinated vulnerability disclosure",
+      "url": "https://synt0x.com/concepts/cvd/",
+      "json": "https://synt0x.com/data/concept/cvd.json"
+    },
+    {
+      "id": "cors",
+      "title": "Cross-origin resource sharing",
+      "url": "https://synt0x.com/concepts/cors/",
+      "json": "https://synt0x.com/data/concept/cors.json"
+    },
+    {
+      "id": "csrf",
+      "title": "Cross-site request forgery",
+      "url": "https://synt0x.com/concepts/csrf/",
+      "json": "https://synt0x.com/data/concept/csrf.json"
+    },
+    {
+      "id": "xss",
+      "title": "Cross-site scripting",
+      "url": "https://synt0x.com/concepts/xss/",
+      "json": "https://synt0x.com/data/concept/xss.json"
+    },
+    {
+      "id": "cvss",
+      "title": "CVSS",
+      "url": "https://synt0x.com/concepts/cvss/",
+      "json": "https://synt0x.com/data/concept/cvss.json"
+    },
+    {
+      "id": "dependency-confusion",
+      "title": "Dependency confusion",
+      "url": "https://synt0x.com/concepts/dependency-confusion/",
+      "json": "https://synt0x.com/data/concept/dependency-confusion.json"
+    },
+    {
+      "id": "dns",
+      "title": "DNS",
+      "url": "https://synt0x.com/concepts/dns/",
+      "json": "https://synt0x.com/data/concept/dns.json"
+    },
+    {
+      "id": "dast",
+      "title": "Dynamic application security testing",
+      "url": "https://synt0x.com/concepts/dast/",
+      "json": "https://synt0x.com/data/concept/dast.json"
+    },
+    {
+      "id": "epss",
+      "title": "EPSS",
+      "url": "https://synt0x.com/concepts/epss/",
+      "json": "https://synt0x.com/data/concept/epss.json"
+    },
+    {
+      "id": "har",
+      "title": "HAR file",
+      "url": "https://synt0x.com/concepts/har/",
+      "json": "https://synt0x.com/data/concept/har.json"
+    },
+    {
+      "id": "hsts",
+      "title": "HTTP Strict Transport Security",
+      "url": "https://synt0x.com/concepts/hsts/",
+      "json": "https://synt0x.com/data/concept/hsts.json"
+    },
+    {
+      "id": "iam",
+      "title": "Identity and access management",
+      "url": "https://synt0x.com/concepts/iam/",
+      "json": "https://synt0x.com/data/concept/iam.json"
+    },
+    {
+      "id": "incident-response",
+      "title": "Incident response",
+      "url": "https://synt0x.com/concepts/incident-response/",
+      "json": "https://synt0x.com/data/concept/incident-response.json"
+    },
+    {
+      "id": "deserialization",
+      "title": "Insecure deserialization",
+      "url": "https://synt0x.com/concepts/deserialization/",
+      "json": "https://synt0x.com/data/concept/deserialization.json"
+    },
+    {
+      "id": "idor",
+      "title": "Insecure direct object reference",
+      "url": "https://synt0x.com/concepts/idor/",
+      "json": "https://synt0x.com/data/concept/idor.json"
+    },
+    {
+      "id": "imds",
+      "title": "Instance metadata service",
+      "url": "https://synt0x.com/concepts/imds/",
+      "json": "https://synt0x.com/data/concept/imds.json"
+    },
+    {
+      "id": "jwt",
+      "title": "JSON Web Token",
+      "url": "https://synt0x.com/concepts/jwt/",
+      "json": "https://synt0x.com/data/concept/jwt.json"
+    },
+    {
+      "id": "kerberos",
+      "title": "Kerberos",
+      "url": "https://synt0x.com/concepts/kerberos/",
+      "json": "https://synt0x.com/data/concept/kerberos.json"
+    },
+    {
+      "id": "kev",
+      "title": "Known Exploited Vulnerabilities catalog",
+      "url": "https://synt0x.com/concepts/kev/",
+      "json": "https://synt0x.com/data/concept/kev.json"
+    },
+    {
+      "id": "mass-assignment",
+      "title": "Mass assignment",
+      "url": "https://synt0x.com/concepts/mass-assignment/",
+      "json": "https://synt0x.com/data/concept/mass-assignment.json"
+    },
+    {
+      "id": "mfa",
+      "title": "Multi-factor authentication",
+      "url": "https://synt0x.com/concepts/mfa/",
+      "json": "https://synt0x.com/data/concept/mfa.json"
+    },
+    {
+      "id": "ntlm",
+      "title": "NTLM",
+      "url": "https://synt0x.com/concepts/ntlm/",
+      "json": "https://synt0x.com/data/concept/ntlm.json"
+    },
+    {
+      "id": "oauth",
+      "title": "OAuth 2.0",
+      "url": "https://synt0x.com/concepts/oauth/",
+      "json": "https://synt0x.com/data/concept/oauth.json"
+    },
+    {
+      "id": "open-redirect",
+      "title": "Open redirect",
+      "url": "https://synt0x.com/concepts/open-redirect/",
+      "json": "https://synt0x.com/data/concept/open-redirect.json"
+    },
+    {
+      "id": "oidc",
+      "title": "OpenID Connect",
+      "url": "https://synt0x.com/concepts/oidc/",
+      "json": "https://synt0x.com/data/concept/oidc.json"
+    },
+    {
+      "id": "command-injection",
+      "title": "OS command injection",
+      "url": "https://synt0x.com/concepts/command-injection/",
+      "json": "https://synt0x.com/data/concept/command-injection.json"
+    },
+    {
+      "id": "password-hashing",
+      "title": "Password hashing",
+      "url": "https://synt0x.com/concepts/password-hashing/",
+      "json": "https://synt0x.com/data/concept/password-hashing.json"
+    },
+    {
+      "id": "pkce",
+      "title": "PKCE",
+      "url": "https://synt0x.com/concepts/pkce/",
+      "json": "https://synt0x.com/data/concept/pkce.json"
+    },
+    {
+      "id": "pki",
+      "title": "Public key infrastructure",
+      "url": "https://synt0x.com/concepts/pki/",
+      "json": "https://synt0x.com/data/concept/pki.json"
+    },
+    {
+      "id": "same-origin-policy",
+      "title": "Same-origin policy",
+      "url": "https://synt0x.com/concepts/same-origin-policy/",
+      "json": "https://synt0x.com/data/concept/same-origin-policy.json"
+    },
+    {
+      "id": "samesite",
+      "title": "SameSite",
+      "url": "https://synt0x.com/concepts/samesite/",
+      "json": "https://synt0x.com/data/concept/samesite.json"
+    },
+    {
+      "id": "saml",
+      "title": "SAML 2.0",
+      "url": "https://synt0x.com/concepts/saml/",
+      "json": "https://synt0x.com/data/concept/saml.json"
+    },
+    {
+      "id": "sarif",
+      "title": "SARIF",
+      "url": "https://synt0x.com/concepts/sarif/",
+      "json": "https://synt0x.com/data/concept/sarif.json"
+    },
+    {
+      "id": "scope",
+      "title": "Scope",
+      "url": "https://synt0x.com/concepts/scope/",
+      "json": "https://synt0x.com/data/concept/scope.json"
+    },
+    {
+      "id": "secrets",
+      "title": "Secrets",
+      "url": "https://synt0x.com/concepts/secrets/",
+      "json": "https://synt0x.com/data/concept/secrets.json"
+    },
+    {
+      "id": "logging",
+      "title": "Security logging",
+      "url": "https://synt0x.com/concepts/logging/",
+      "json": "https://synt0x.com/data/concept/logging.json"
+    },
+    {
+      "id": "security-txt",
+      "title": "security.txt",
+      "url": "https://synt0x.com/concepts/security-txt/",
+      "json": "https://synt0x.com/data/concept/security-txt.json"
+    },
+    {
+      "id": "ssrf",
+      "title": "Server-side request forgery",
+      "url": "https://synt0x.com/concepts/ssrf/",
+      "json": "https://synt0x.com/data/concept/ssrf.json"
+    },
+    {
+      "id": "template-injection",
+      "title": "Server-side template injection",
+      "url": "https://synt0x.com/concepts/template-injection/",
+      "json": "https://synt0x.com/data/concept/template-injection.json"
+    },
+    {
+      "id": "session",
+      "title": "Session",
+      "url": "https://synt0x.com/concepts/session/",
+      "json": "https://synt0x.com/data/concept/session.json"
+    },
+    {
+      "id": "sso",
+      "title": "Single sign-on",
+      "url": "https://synt0x.com/concepts/sso/",
+      "json": "https://synt0x.com/data/concept/sso.json"
+    },
+    {
+      "id": "sbom",
+      "title": "Software bill of materials",
+      "url": "https://synt0x.com/concepts/sbom/",
+      "json": "https://synt0x.com/data/concept/sbom.json"
+    },
+    {
+      "id": "sca",
+      "title": "Software composition analysis",
+      "url": "https://synt0x.com/concepts/sca/",
+      "json": "https://synt0x.com/data/concept/sca.json"
+    },
+    {
+      "id": "sql-injection",
+      "title": "SQL injection",
+      "url": "https://synt0x.com/concepts/sql-injection/",
+      "json": "https://synt0x.com/data/concept/sql-injection.json"
+    },
+    {
+      "id": "sast",
+      "title": "Static application security testing",
+      "url": "https://synt0x.com/concepts/sast/",
+      "json": "https://synt0x.com/data/concept/sast.json"
+    },
+    {
+      "id": "taint-analysis",
+      "title": "Taint analysis",
+      "url": "https://synt0x.com/concepts/taint-analysis/",
+      "json": "https://synt0x.com/data/concept/taint-analysis.json"
+    },
+    {
+      "id": "threat-modeling",
+      "title": "Threat modeling",
+      "url": "https://synt0x.com/concepts/threat-modeling/",
+      "json": "https://synt0x.com/data/concept/threat-modeling.json"
+    },
+    {
+      "id": "tls",
+      "title": "TLS",
+      "url": "https://synt0x.com/concepts/tls/",
+      "json": "https://synt0x.com/data/concept/tls.json"
+    },
+    {
+      "id": "vex",
+      "title": "VEX",
+      "url": "https://synt0x.com/concepts/vex/",
+      "json": "https://synt0x.com/data/concept/vex.json"
+    },
+    {
+      "id": "x509",
+      "title": "X.509 certificate",
+      "url": "https://synt0x.com/concepts/x509/",
+      "json": "https://synt0x.com/data/concept/x509.json"
+    },
+    {
+      "id": "xxe",
+      "title": "XML external entities",
+      "url": "https://synt0x.com/concepts/xxe/",
+      "json": "https://synt0x.com/data/concept/xxe.json"
+    }
+  ]
+}

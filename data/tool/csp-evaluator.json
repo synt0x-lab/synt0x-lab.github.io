@@ -1,0 +1,67 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "csp-evaluator",
+  "url": "https://synt0x.com/tools/csp-evaluator/",
+  "title": "CSP evaluator",
+  "data": {
+    "title": "CSP evaluator",
+    "description": "Paste a Content-Security-Policy and see what it really allows: unsafe-inline and unsafe-eval, bypassable allowlists, missing object-src and base-uri, strict-dynamic without a nonce, and what a <meta> tag can't do. Runs entirely in your browser.",
+    "date": "2026-11-30",
+    "status": "published",
+    "area": "browser-security",
+    "areas": [],
+    "concepts": [
+      "csp",
+      "xss"
+    ],
+    "cwe": [
+      79
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "CSP Level 3"
+    },
+    "evidence": [],
+    "widget": "csp"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "79",
+        "url": "https://synt0x.com/cwe/79/",
+        "json": "https://synt0x.com/data/cwe/79.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

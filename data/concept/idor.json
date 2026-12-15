@@ -1,0 +1,58 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "idor",
+  "url": "https://synt0x.com/concepts/idor/",
+  "title": "Insecure direct object reference",
+  "data": {
+    "id": "idor",
+    "name": "Insecure direct object reference",
+    "aka": [
+      "IDOR",
+      "BOLA"
+    ],
+    "area": "access-control",
+    "cwe": [
+      639
+    ],
+    "definition": "Using an identifier from the request to fetch an object without checking that the current user may access that object."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "639",
+        "url": "https://synt0x.com/cwe/639/",
+        "json": "https://synt0x.com/data/cwe/639.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

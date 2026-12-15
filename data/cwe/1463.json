@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "1463",
+  "url": "https://synt0x.com/cwe/1463/",
+  "title": "CWE-1463",
+  "data": {
+    "id": 1463,
+    "name": "Insufficient Session Timeout Value",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "jwt-inspector",
+        "url": "https://synt0x.com/tools/jwt-inspector/",
+        "json": "https://synt0x.com/data/tool/jwt-inspector.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

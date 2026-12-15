@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "639",
+  "url": "https://synt0x.com/cwe/639/",
+  "title": "CWE-639",
+  "data": {
+    "id": 639,
+    "name": "Authorization Bypass Through User-Controlled Key",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "idor",
+        "url": "https://synt0x.com/concepts/idor/",
+        "json": "https://synt0x.com/data/concept/idor.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

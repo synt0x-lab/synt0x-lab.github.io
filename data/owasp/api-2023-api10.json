@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API10:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api10/",
+  "title": "API10:2023 Unsafe Consumption of APIs",
+  "data": {
+    "id": "API10:2023",
+    "list": "api-2023",
+    "name": "Unsafe Consumption of APIs",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xaa-unsafe-consumption-of-apis/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

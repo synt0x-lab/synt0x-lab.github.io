@@ -1,0 +1,58 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "352",
+  "url": "https://synt0x.com/cwe/352/",
+  "title": "CWE-352",
+  "data": {
+    "id": 352,
+    "name": "Cross-Site Request Forgery",
+    "abstraction": "Compound",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "csrf",
+        "url": "https://synt0x.com/concepts/csrf/",
+        "json": "https://synt0x.com/data/concept/csrf.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

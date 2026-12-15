@@ -1,0 +1,118 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-tls-pki",
+  "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+  "title": "Crack the Interview: TLS and PKI, one level deeper",
+  "data": {
+    "title": "Crack the Interview: TLS and PKI, one level deeper",
+    "description": "What a certificate chain really proves, who the CAs are and what happens when one fails, Certificate Transparency, why revocation never worked well and what replaced it, shrinking certificate lifetimes, mutual TLS and forward secrecy. The follow-up questions after \"explain the TLS handshake\".",
+    "date": "2026-12-11",
+    "status": "published",
+    "type": "explainer",
+    "area": "cryptography",
+    "areas": [
+      "browser-security"
+    ],
+    "concepts": [
+      "tls",
+      "pki",
+      "x509"
+    ],
+    "cwe": [
+      295,
+      299
+    ],
+    "owasp": [
+      "A04:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 8
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "pki",
+        "url": "https://synt0x.com/concepts/pki/",
+        "json": "https://synt0x.com/data/concept/pki.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "x509",
+        "url": "https://synt0x.com/concepts/x509/",
+        "json": "https://synt0x.com/data/concept/x509.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "295",
+        "url": "https://synt0x.com/cwe/295/",
+        "json": "https://synt0x.com/data/cwe/295.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "299",
+        "url": "https://synt0x.com/cwe/299/",
+        "json": "https://synt0x.com/data/cwe/299.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

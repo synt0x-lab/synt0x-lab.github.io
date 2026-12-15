@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://synt0x.com/data/schema/evidence.v1.json",
+  "title": "synt0x evidence (v1)",
+  "type": "object",
+  "required": [
+    "$schema",
+    "entity",
+    "id",
+    "url",
+    "title",
+    "data",
+    "links"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://synt0x.com/data/schema/evidence.v1.json"
+    },
+    "entity": {
+      "const": "evidence"
+    },
+    "id": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "title": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "published",
+            "draft"
+          ]
+        },
+        "subject": {
+          "type": "string"
+        },
+        "claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "versions": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "reproduce": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "status",
+        "subject",
+        "claim",
+        "result",
+        "method",
+        "date",
+        "versions",
+        "reproduce"
+      ],
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "required": [
+        "to",
+        "from"
+      ],
+      "properties": {
+        "to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "from": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

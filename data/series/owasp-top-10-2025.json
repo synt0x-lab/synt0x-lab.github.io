@@ -1,0 +1,52 @@
+{
+  "$schema": "https://synt0x.com/data/schema/series.v1.json",
+  "entity": "series",
+  "id": "owasp-top-10-2025",
+  "url": "https://synt0x.com/series/owasp-top-10-2025/",
+  "title": "OWASP Top 10:2025",
+  "data": {
+    "id": "owasp-top-10-2025",
+    "title": "OWASP Top 10:2025",
+    "description": "The 2025 edition of the OWASP Top 10: first the list itself, how it is built and what it can't tell you, then one article per category with vulnerable and fixed code, real incidents, what scanners miss and the cost of the structural fix.",
+    "format": "standard",
+    "status": "ongoing",
+    "plannedParts": 11
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ]
+  }
+}

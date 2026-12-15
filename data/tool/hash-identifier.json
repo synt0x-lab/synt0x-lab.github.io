@@ -1,0 +1,58 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "hash-identifier",
+  "url": "https://synt0x.com/tools/hash-identifier/",
+  "title": "Hash identifier",
+  "data": {
+    "title": "Hash identifier",
+    "description": "Paste password hashes and find out what they are: the likely algorithm, its parameters, the hashcat mode, and whether it's an acceptable way to store passwords by today's standards. Reads /etc/shadow, pwdump and user:hash lines. Runs entirely in your browser.",
+    "date": "2026-12-04",
+    "status": "published",
+    "area": "cryptography",
+    "areas": [
+      "pentesting"
+    ],
+    "concepts": [
+      "password-hashing"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "crypt · KDFs · raw digests"
+    },
+    "evidence": [],
+    "widget": "hashid"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "password-hashing",
+        "url": "https://synt0x.com/concepts/password-hashing/",
+        "json": "https://synt0x.com/data/concept/password-hashing.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

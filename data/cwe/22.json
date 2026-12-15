@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "22",
+  "url": "https://synt0x.com/cwe/22/",
+  "title": "CWE-22",
+  "data": {
+    "id": 22,
+    "name": "Improper Limitation of a Pathname to a Restricted Directory",
+    "abstraction": "Base",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

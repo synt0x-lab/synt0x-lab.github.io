@@ -1,0 +1,30 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "epss",
+  "url": "https://synt0x.com/concepts/epss/",
+  "title": "EPSS",
+  "data": {
+    "id": "epss",
+    "name": "EPSS",
+    "aka": [
+      "Exploit Prediction Scoring System"
+    ],
+    "area": "vulnerability-management",
+    "definition": "A daily estimate of the probability that a vulnerability will see exploitation activity in the next 30 days.",
+    "ref": "https://www.first.org/epss/"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "oauth",
+  "url": "https://synt0x.com/concepts/oauth/",
+  "title": "OAuth 2.0",
+  "data": {
+    "id": "oauth",
+    "name": "OAuth 2.0",
+    "area": "authentication",
+    "definition": "A framework for delegating limited access to an API on a user's behalf; it does not by itself tell the client who the user is.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

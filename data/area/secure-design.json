@@ -1,0 +1,41 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "secure-design",
+  "url": "https://synt0x.com/areas/secure-design/",
+  "title": "Secure design",
+  "data": {
+    "id": "secure-design",
+    "name": "Secure design",
+    "description": "Security decisions made before the code exists: threat modeling, trust boundaries, failing safely, and architecture that makes the secure path the default. Flaws here cannot be fixed by a better implementation."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-threat-modeling",
+        "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-devlog-0",
+        "url": "https://synt0x.com/writing/pentmax-devlog-0/",
+        "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "threat-modeling",
+        "url": "https://synt0x.com/concepts/threat-modeling/",
+        "json": "https://synt0x.com/data/concept/threat-modeling.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

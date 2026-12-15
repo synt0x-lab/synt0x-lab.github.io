@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API9:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api9/",
+  "title": "API9:2023 Improper Inventory Management",
+  "data": {
+    "id": "API9:2023",
+    "list": "api-2023",
+    "name": "Improper Inventory Management",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa9-improper-inventory-management/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "943",
+  "url": "https://synt0x.com/cwe/943/",
+  "title": "CWE-943",
+  "data": {
+    "id": 943,
+    "name": "Improper Neutralization of Special Elements in Data Query Logic",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

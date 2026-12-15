@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "supply-chain",
+  "url": "https://synt0x.com/areas/supply-chain/",
+  "title": "Supply chain",
+  "data": {
+    "id": "supply-chain",
+    "name": "Supply chain",
+    "description": "The code you didn't write and the pipeline that builds what you ship: dependencies, SBOMs, software composition analysis, CI/CD integrity and provenance."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "dependency-confusion",
+        "url": "https://synt0x.com/concepts/dependency-confusion/",
+        "json": "https://synt0x.com/data/concept/dependency-confusion.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "vex",
+        "url": "https://synt0x.com/concepts/vex/",
+        "json": "https://synt0x.com/data/concept/vex.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

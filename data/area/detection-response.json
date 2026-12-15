@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "detection-response",
+  "url": "https://synt0x.com/areas/detection-response/",
+  "title": "Detection & response",
+  "data": {
+    "id": "detection-response",
+    "name": "Detection & response",
+    "description": "Knowing when something went wrong and acting on it: security logging, alerting, and incident response, from the first hour to the post-incident review."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "concept",
+        "id": "incident-response",
+        "url": "https://synt0x.com/concepts/incident-response/",
+        "json": "https://synt0x.com/data/concept/incident-response.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "logging",
+        "url": "https://synt0x.com/concepts/logging/",
+        "json": "https://synt0x.com/data/concept/logging.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

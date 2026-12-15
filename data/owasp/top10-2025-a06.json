@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A06:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a06/",
+  "title": "A06:2025 Insecure Design",
+  "data": {
+    "id": "A06:2025",
+    "list": "top10-2025",
+    "name": "Insecure Design",
+    "url": "https://top10.owasp.org/2025/A06_2025-Insecure_Design/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-threat-modeling",
+        "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

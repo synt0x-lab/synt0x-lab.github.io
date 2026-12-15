@@ -1,0 +1,91 @@
+{
+  "entity": "writing",
+  "schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "count": 14,
+  "items": [
+    {
+      "id": "crack-the-interview-threat-modeling",
+      "title": "Crack the Interview: threat modeling in 45 minutes",
+      "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json"
+    },
+    {
+      "id": "crack-the-interview-tls-pki",
+      "title": "Crack the Interview: TLS and PKI, one level deeper",
+      "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json"
+    },
+    {
+      "id": "crack-the-interview-password-storage-crypto",
+      "title": "Crack the Interview: password storage and cryptography basics",
+      "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json"
+    },
+    {
+      "id": "crack-the-interview-ssrf-cloud-metadata",
+      "title": "Crack the Interview: SSRF and cloud metadata",
+      "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json"
+    },
+    {
+      "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+      "title": "OWASP Top 10:2025 A03: Software Supply Chain Failures",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json"
+    },
+    {
+      "id": "owasp-top-10-2025-a02-security-misconfiguration",
+      "title": "OWASP Top 10:2025 A02: Security Misconfiguration",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json"
+    },
+    {
+      "id": "owasp-top-10-2025-a01-broken-access-control",
+      "title": "OWASP Top 10:2025 A01: Broken Access Control",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json"
+    },
+    {
+      "id": "owasp-top-10-2025-what-it-is",
+      "title": "OWASP Top 10:2025: what it is, and what it isn't",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json"
+    },
+    {
+      "id": "crack-the-interview-authorization-idor",
+      "title": "Crack the Interview: authorization and IDOR",
+      "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json"
+    },
+    {
+      "id": "crack-the-interview-injection",
+      "title": "Crack the Interview: SQL injection and its relatives",
+      "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json"
+    },
+    {
+      "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+      "title": "Crack the Interview: sessions vs. JWT, OAuth 2.0 and OpenID Connect",
+      "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json"
+    },
+    {
+      "id": "crack-the-interview-xss-csrf-cors-samesite",
+      "title": "Crack the Interview: XSS, CSRF, CORS and SameSite",
+      "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json"
+    },
+    {
+      "id": "crack-the-interview-what-happens-when-you-type-a-url",
+      "title": "Crack the Interview: what happens when you type a URL, security edition",
+      "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json"
+    },
+    {
+      "id": "pentmax-devlog-0",
+      "title": "Pentmax project devlog #0: planning before the first line of code",
+      "url": "https://synt0x.com/writing/pentmax-devlog-0/",
+      "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json"
+    }
+  ]
+}

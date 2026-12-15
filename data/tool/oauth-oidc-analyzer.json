@@ -1,0 +1,103 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "oauth-oidc-analyzer",
+  "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+  "title": "OAuth 2.0 and OIDC request analyzer",
+  "data": {
+    "title": "OAuth 2.0 and OIDC request analyzer",
+    "description": "Paste an authorization URL, a callback, a redirect chain or a token request and see what the flow does: implicit grants, missing or plain PKCE, weak state and nonce, risky redirect URIs, tokens in URLs. Paste the whole flow to check that state, nonce and the PKCE verifier match. Runs entirely in your browser.",
+    "date": "2026-12-04",
+    "status": "published",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "oauth",
+      "oidc",
+      "pkce",
+      "open-redirect"
+    ],
+    "cwe": [
+      352,
+      601,
+      598
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "RFC 9700 · PKCE · OIDC Core"
+    },
+    "evidence": [],
+    "widget": "oauth"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "oauth",
+        "url": "https://synt0x.com/concepts/oauth/",
+        "json": "https://synt0x.com/data/concept/oauth.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "oidc",
+        "url": "https://synt0x.com/concepts/oidc/",
+        "json": "https://synt0x.com/data/concept/oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "pkce",
+        "url": "https://synt0x.com/concepts/pkce/",
+        "json": "https://synt0x.com/data/concept/pkce.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "open-redirect",
+        "url": "https://synt0x.com/concepts/open-redirect/",
+        "json": "https://synt0x.com/data/concept/open-redirect.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "601",
+        "url": "https://synt0x.com/cwe/601/",
+        "json": "https://synt0x.com/data/cwe/601.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "598",
+        "url": "https://synt0x.com/cwe/598/",
+        "json": "https://synt0x.com/data/cwe/598.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

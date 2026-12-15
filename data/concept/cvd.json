@@ -1,0 +1,29 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "cvd",
+  "url": "https://synt0x.com/concepts/cvd/",
+  "title": "Coordinated vulnerability disclosure",
+  "data": {
+    "id": "cvd",
+    "name": "Coordinated vulnerability disclosure",
+    "aka": [
+      "CVD"
+    ],
+    "area": "vulnerability-management",
+    "definition": "The process in which a reporter and a vendor agree on how and when a vulnerability is fixed and made public."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

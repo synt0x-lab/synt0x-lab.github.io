@@ -1,0 +1,53 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "pentmax-devlog-0",
+  "url": "https://synt0x.com/writing/pentmax-devlog-0/",
+  "title": "Pentmax project devlog #0: planning before the first line of code",
+  "data": {
+    "title": "Pentmax project devlog #0: planning before the first line of code",
+    "description": "Why I'm building a self-hosted pentest platform, who it is for, and the security and architecture decisions I made before writing any code, including the ones I threw away.",
+    "date": "2026-11-24",
+    "status": "published",
+    "type": "devlog",
+    "area": "secure-design",
+    "areas": [],
+    "concepts": [
+      "threat-modeling"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "project": "pentmax"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "threat-modeling",
+        "url": "https://synt0x.com/concepts/threat-modeling/",
+        "json": "https://synt0x.com/data/concept/threat-modeling.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "project",
+        "id": "pentmax",
+        "url": "https://synt0x.com/projects/pentmax/",
+        "json": "https://synt0x.com/data/project/pentmax.json",
+        "via": "meta",
+        "field": "project"
+      }
+    ],
+    "from": []
+  }
+}

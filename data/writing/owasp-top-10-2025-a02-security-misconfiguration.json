@@ -1,0 +1,127 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a02-security-misconfiguration",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+  "title": "OWASP Top 10:2025 A02: Security Misconfiguration",
+  "data": {
+    "title": "OWASP Top 10:2025 A02: Security Misconfiguration",
+    "description": "Up from fifth to second place, because more of every application is now configuration. Debug endpoints, verbose errors, default credentials, XML parsers, public storage and missing headers, in Spring, Django, Express and Go; the incidents that were one setting; and how to make secure configuration the default that drift can't undo.",
+    "date": "2026-12-06",
+    "status": "published",
+    "type": "reference",
+    "area": "infrastructure",
+    "areas": [
+      "browser-security"
+    ],
+    "concepts": [
+      "cookies",
+      "xxe",
+      "csp"
+    ],
+    "cwe": [
+      611,
+      260,
+      614
+    ],
+    "owasp": [
+      "A02:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 3
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "xxe",
+        "url": "https://synt0x.com/concepts/xxe/",
+        "json": "https://synt0x.com/data/concept/xxe.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "611",
+        "url": "https://synt0x.com/cwe/611/",
+        "json": "https://synt0x.com/data/cwe/611.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "260",
+        "url": "https://synt0x.com/cwe/260/",
+        "json": "https://synt0x.com/data/cwe/260.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "614",
+        "url": "https://synt0x.com/cwe/614/",
+        "json": "https://synt0x.com/data/cwe/614.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

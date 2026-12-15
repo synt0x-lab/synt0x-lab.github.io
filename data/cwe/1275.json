@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "1275",
+  "url": "https://synt0x.com/cwe/1275/",
+  "title": "CWE-1275",
+  "data": {
+    "id": 1275,
+    "name": "Sensitive Cookie with Improper SameSite Attribute",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

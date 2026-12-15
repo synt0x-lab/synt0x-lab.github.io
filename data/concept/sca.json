@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "sca",
+  "url": "https://synt0x.com/concepts/sca/",
+  "title": "Software composition analysis",
+  "data": {
+    "id": "sca",
+    "name": "Software composition analysis",
+    "aka": [
+      "SCA"
+    ],
+    "area": "supply-chain",
+    "definition": "Matching the dependencies of a project against databases of known vulnerabilities and licenses."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

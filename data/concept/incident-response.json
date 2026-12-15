@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "incident-response",
+  "url": "https://synt0x.com/concepts/incident-response/",
+  "title": "Incident response",
+  "data": {
+    "id": "incident-response",
+    "name": "Incident response",
+    "area": "detection-response",
+    "definition": "The prepared process for handling a security incident: detect, contain, eradicate, recover, and learn from it."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "detection-response",
+        "url": "https://synt0x.com/areas/detection-response/",
+        "json": "https://synt0x.com/data/area/detection-response.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

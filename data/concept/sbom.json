@@ -1,0 +1,39 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "sbom",
+  "url": "https://synt0x.com/concepts/sbom/",
+  "title": "Software bill of materials",
+  "data": {
+    "id": "sbom",
+    "name": "Software bill of materials",
+    "aka": [
+      "SBOM"
+    ],
+    "area": "supply-chain",
+    "definition": "A machine-readable inventory of the components in a piece of software, so you can tell in minutes whether a new vulnerability affects you.",
+    "ref": "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

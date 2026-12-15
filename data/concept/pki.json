@@ -1,0 +1,46 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "pki",
+  "url": "https://synt0x.com/concepts/pki/",
+  "title": "Public key infrastructure",
+  "data": {
+    "id": "pki",
+    "name": "Public key infrastructure",
+    "aka": [
+      "PKI"
+    ],
+    "area": "cryptography",
+    "definition": "The certificate authorities, trust stores and rules that let a client trust a public key it has never seen before."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "x509-decoder",
+        "url": "https://synt0x.com/tools/x509-decoder/",
+        "json": "https://synt0x.com/data/tool/x509-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

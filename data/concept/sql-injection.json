@@ -1,0 +1,50 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "sql-injection",
+  "url": "https://synt0x.com/concepts/sql-injection/",
+  "title": "SQL injection",
+  "data": {
+    "id": "sql-injection",
+    "name": "SQL injection",
+    "aka": [
+      "SQLi"
+    ],
+    "area": "untrusted-input",
+    "cwe": [
+      89
+    ],
+    "definition": "Data that changes the structure of a SQL query because the query was built by concatenating strings.",
+    "ref": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "89",
+        "url": "https://synt0x.com/cwe/89/",
+        "json": "https://synt0x.com/data/cwe/89.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A09:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a09/",
+  "title": "A09:2025 Security Logging and Alerting Failures",
+  "data": {
+    "id": "A09:2025",
+    "list": "top10-2025",
+    "name": "Security Logging and Alerting Failures",
+    "url": "https://top10.owasp.org/2025/A09_2025-Security_Logging_and_Alerting_Failures/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

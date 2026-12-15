@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "79",
+  "url": "https://synt0x.com/cwe/79/",
+  "title": "CWE-79",
+  "data": {
+    "id": 79,
+    "name": "Improper Neutralization of Input During Web Page Generation",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "tool",
+        "id": "csp-evaluator",
+        "url": "https://synt0x.com/tools/csp-evaluator/",
+        "json": "https://synt0x.com/data/tool/csp-evaluator.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

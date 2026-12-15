@@ -1,0 +1,35 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "scope",
+  "url": "https://synt0x.com/concepts/scope/",
+  "title": "Scope",
+  "data": {
+    "id": "scope",
+    "name": "Scope",
+    "area": "pentesting",
+    "definition": "The written list of what a test may touch, how and when; anything outside it is off limits, however tempting."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "scope-cidr-checker",
+        "url": "https://synt0x.com/tools/scope-cidr-checker/",
+        "json": "https://synt0x.com/data/tool/scope-cidr-checker.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://synt0x.com/data/schema/writing.v1.json",
+  "title": "synt0x writing (v1)",
+  "type": "object",
+  "required": [
+    "$schema",
+    "entity",
+    "id",
+    "url",
+    "title",
+    "data",
+    "links"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://synt0x.com/data/schema/writing.v1.json"
+    },
+    "entity": {
+      "const": "writing"
+    },
+    "id": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "title": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "published",
+            "draft"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "explainer",
+            "deep-dive",
+            "devlog",
+            "reference"
+          ]
+        },
+        "area": {
+          "type": "string"
+        },
+        "areas": {
+          "default": [],
+          "maxItems": 2,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "concepts": {
+          "default": [],
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cwe": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "owasp": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^A(0[1-9]|10):\\d{4}$"
+          }
+        },
+        "owaspApi": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^API([1-9]|10):\\d{4}$"
+          }
+        },
+        "asvs": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+          }
+        },
+        "series": {
+          "type": "string"
+        },
+        "part": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "project": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "description",
+        "date",
+        "status",
+        "type",
+        "area",
+        "areas",
+        "concepts",
+        "cwe",
+        "owasp",
+        "owaspApi",
+        "asvs"
+      ],
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "required": [
+        "to",
+        "from"
+      ],
+      "properties": {
+        "to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "from": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API4:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api4/",
+  "title": "API4:2023 Unrestricted Resource Consumption",
+  "data": {
+    "id": "API4:2023",
+    "list": "api-2023",
+    "name": "Unrestricted Resource Consumption",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

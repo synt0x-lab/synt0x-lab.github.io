@@ -1,0 +1,48 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "cvss-3-1-calculator",
+  "url": "https://synt0x.com/tools/cvss-3-1-calculator/",
+  "title": "CVSS 3.1 calculator",
+  "data": {
+    "title": "CVSS 3.1 calculator",
+    "description": "Score a vulnerability with CVSS v3.1: base, temporal and environmental metrics, vector import and shareable links. Runs entirely in your browser.",
+    "date": "2026-11-21",
+    "status": "published",
+    "area": "vulnerability-management",
+    "areas": [],
+    "concepts": [
+      "cvss"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "CVSS v3.1"
+    },
+    "evidence": [],
+    "widget": "cvss"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "cvss",
+        "url": "https://synt0x.com/concepts/cvss/",
+        "json": "https://synt0x.com/data/concept/cvss.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

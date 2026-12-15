@@ -1,0 +1,31 @@
+{
+  "entity": "series",
+  "schema": "https://synt0x.com/data/schema/series.v1.json",
+  "count": 4,
+  "items": [
+    {
+      "id": "crack-the-interview",
+      "title": "Crack the Interview",
+      "url": "https://synt0x.com/series/crack-the-interview/",
+      "json": "https://synt0x.com/data/series/crack-the-interview.json"
+    },
+    {
+      "id": "owasp-top-10-2025",
+      "title": "OWASP Top 10:2025",
+      "url": "https://synt0x.com/series/owasp-top-10-2025/",
+      "json": "https://synt0x.com/data/series/owasp-top-10-2025.json"
+    },
+    {
+      "id": "sast",
+      "title": "SAST",
+      "url": "https://synt0x.com/series/sast/",
+      "json": "https://synt0x.com/data/series/sast.json"
+    },
+    {
+      "id": "sbom",
+      "title": "SBOM",
+      "url": "https://synt0x.com/series/sbom/",
+      "json": "https://synt0x.com/data/series/sbom.json"
+    }
+  ]
+}

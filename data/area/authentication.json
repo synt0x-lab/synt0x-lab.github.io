@@ -1,0 +1,137 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "authentication",
+  "url": "https://synt0x.com/areas/authentication/",
+  "title": "Authentication",
+  "data": {
+    "id": "authentication",
+    "name": "Authentication",
+    "description": "Proving who a user or service is, and keeping that proof safe afterwards: logins, sessions, tokens, single sign-on and multi-factor authentication. Most failures here are not broken passwords but tokens and sessions that are accepted when they shouldn't be."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "jwt-inspector",
+        "url": "https://synt0x.com/tools/jwt-inspector/",
+        "json": "https://synt0x.com/data/tool/jwt-inspector.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "saml-decoder",
+        "url": "https://synt0x.com/tools/saml-decoder/",
+        "json": "https://synt0x.com/data/tool/saml-decoder.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "kerberos",
+        "url": "https://synt0x.com/concepts/kerberos/",
+        "json": "https://synt0x.com/data/concept/kerberos.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "mfa",
+        "url": "https://synt0x.com/concepts/mfa/",
+        "json": "https://synt0x.com/data/concept/mfa.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "ntlm",
+        "url": "https://synt0x.com/concepts/ntlm/",
+        "json": "https://synt0x.com/data/concept/ntlm.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "oauth",
+        "url": "https://synt0x.com/concepts/oauth/",
+        "json": "https://synt0x.com/data/concept/oauth.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "oidc",
+        "url": "https://synt0x.com/concepts/oidc/",
+        "json": "https://synt0x.com/data/concept/oidc.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "pkce",
+        "url": "https://synt0x.com/concepts/pkce/",
+        "json": "https://synt0x.com/data/concept/pkce.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "saml",
+        "url": "https://synt0x.com/concepts/saml/",
+        "json": "https://synt0x.com/data/concept/saml.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sso",
+        "url": "https://synt0x.com/concepts/sso/",
+        "json": "https://synt0x.com/data/concept/sso.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

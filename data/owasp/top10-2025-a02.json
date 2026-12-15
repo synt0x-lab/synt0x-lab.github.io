@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A02:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a02/",
+  "title": "A02:2025 Security Misconfiguration",
+  "data": {
+    "id": "A02:2025",
+    "list": "top10-2025",
+    "name": "Security Misconfiguration",
+    "url": "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

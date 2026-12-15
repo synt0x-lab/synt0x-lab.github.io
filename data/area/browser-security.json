@@ -1,0 +1,129 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "browser-security",
+  "url": "https://synt0x.com/areas/browser-security/",
+  "title": "Browser security",
+  "data": {
+    "id": "browser-security",
+    "name": "Browser security",
+    "description": "The rules the browser enforces, and the headers and cookie attributes that tell it how: same-origin policy, CORS, CSP, SameSite, HSTS. Knowing what each one does not protect against matters as much as knowing what it does."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "csp-evaluator",
+        "url": "https://synt0x.com/tools/csp-evaluator/",
+        "json": "https://synt0x.com/data/tool/csp-evaluator.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "clickjacking",
+        "url": "https://synt0x.com/concepts/clickjacking/",
+        "json": "https://synt0x.com/data/concept/clickjacking.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "cors",
+        "url": "https://synt0x.com/concepts/cors/",
+        "json": "https://synt0x.com/data/concept/cors.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "csrf",
+        "url": "https://synt0x.com/concepts/csrf/",
+        "json": "https://synt0x.com/data/concept/csrf.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "hsts",
+        "url": "https://synt0x.com/concepts/hsts/",
+        "json": "https://synt0x.com/data/concept/hsts.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "same-origin-policy",
+        "url": "https://synt0x.com/concepts/same-origin-policy/",
+        "json": "https://synt0x.com/data/concept/same-origin-policy.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "samesite",
+        "url": "https://synt0x.com/concepts/samesite/",
+        "json": "https://synt0x.com/data/concept/samesite.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

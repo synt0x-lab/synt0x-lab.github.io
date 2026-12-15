@@ -1,0 +1,58 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "csrf",
+  "url": "https://synt0x.com/concepts/csrf/",
+  "title": "Cross-site request forgery",
+  "data": {
+    "id": "csrf",
+    "name": "Cross-site request forgery",
+    "aka": [
+      "CSRF"
+    ],
+    "area": "browser-security",
+    "cwe": [
+      352
+    ],
+    "definition": "A forged cross-site request that the browser sends with the victim's cookies attached, performing an action the victim didn't intend.",
+    "ref": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

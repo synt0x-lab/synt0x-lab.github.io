@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A03:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a03/",
+  "title": "A03:2025 Software Supply Chain Failures",
+  "data": {
+    "id": "A03:2025",
+    "list": "top10-2025",
+    "name": "Software Supply Chain Failures",
+    "url": "https://top10.owasp.org/2025/A03_2025-Software_Supply_Chain_Failures/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

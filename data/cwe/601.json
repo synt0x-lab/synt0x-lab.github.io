@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "601",
+  "url": "https://synt0x.com/cwe/601/",
+  "title": "CWE-601",
+  "data": {
+    "id": 601,
+    "name": "URL Redirection to Untrusted Site",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "open-redirect",
+        "url": "https://synt0x.com/concepts/open-redirect/",
+        "json": "https://synt0x.com/data/concept/open-redirect.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

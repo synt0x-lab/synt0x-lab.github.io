@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "323",
+  "url": "https://synt0x.com/cwe/323/",
+  "title": "CWE-323",
+  "data": {
+    "id": 323,
+    "name": "Reusing a Nonce, Key Pair in Encryption",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

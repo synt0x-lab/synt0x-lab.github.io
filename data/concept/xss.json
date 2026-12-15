@@ -1,0 +1,58 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "xss",
+  "url": "https://synt0x.com/concepts/xss/",
+  "title": "Cross-site scripting",
+  "data": {
+    "id": "xss",
+    "name": "Cross-site scripting",
+    "aka": [
+      "XSS"
+    ],
+    "area": "untrusted-input",
+    "cwe": [
+      79
+    ],
+    "definition": "An attacker's script running in your origin, with everything the user's session can do there.",
+    "ref": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "79",
+        "url": "https://synt0x.com/cwe/79/",
+        "json": "https://synt0x.com/data/cwe/79.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "csp-evaluator",
+        "url": "https://synt0x.com/tools/csp-evaluator/",
+        "json": "https://synt0x.com/data/tool/csp-evaluator.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

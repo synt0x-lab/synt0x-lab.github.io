@@ -1,0 +1,139 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "security-headers-analyzer",
+  "url": "https://synt0x.com/tools/security-headers-analyzer/",
+  "title": "Security headers and cookie analyzer",
+  "data": {
+    "title": "Security headers and cookie analyzer",
+    "description": "Paste a response's headers and see what they protect against and what they don't: HSTS, CSP, clickjacking, nosniff, Referrer-Policy, COOP, CORS, and every Set-Cookie with its Secure, HttpOnly, SameSite and __Host- rules. Runs entirely in your browser.",
+    "date": "2026-11-30",
+    "status": "published",
+    "area": "browser-security",
+    "areas": [],
+    "concepts": [
+      "hsts",
+      "csp",
+      "cookies",
+      "clickjacking",
+      "cors"
+    ],
+    "cwe": [
+      319,
+      1021,
+      942,
+      614,
+      1004,
+      1275
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "HSTS · CSP · CORS · Set-Cookie"
+    },
+    "evidence": [],
+    "widget": "headers"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "hsts",
+        "url": "https://synt0x.com/concepts/hsts/",
+        "json": "https://synt0x.com/data/concept/hsts.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "clickjacking",
+        "url": "https://synt0x.com/concepts/clickjacking/",
+        "json": "https://synt0x.com/data/concept/clickjacking.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cors",
+        "url": "https://synt0x.com/concepts/cors/",
+        "json": "https://synt0x.com/data/concept/cors.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "319",
+        "url": "https://synt0x.com/cwe/319/",
+        "json": "https://synt0x.com/data/cwe/319.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1021",
+        "url": "https://synt0x.com/cwe/1021/",
+        "json": "https://synt0x.com/data/cwe/1021.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "942",
+        "url": "https://synt0x.com/cwe/942/",
+        "json": "https://synt0x.com/data/cwe/942.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "614",
+        "url": "https://synt0x.com/cwe/614/",
+        "json": "https://synt0x.com/data/cwe/614.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1004",
+        "url": "https://synt0x.com/cwe/1004/",
+        "json": "https://synt0x.com/data/cwe/1004.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1275",
+        "url": "https://synt0x.com/cwe/1275/",
+        "json": "https://synt0x.com/data/cwe/1275.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

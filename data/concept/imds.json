@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "imds",
+  "url": "https://synt0x.com/concepts/imds/",
+  "title": "Instance metadata service",
+  "data": {
+    "id": "imds",
+    "name": "Instance metadata service",
+    "aka": [
+      "IMDS"
+    ],
+    "area": "infrastructure",
+    "definition": "The cloud endpoint at 169.254.169.254 that gives an instance its configuration and temporary credentials, and a prime SSRF target."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

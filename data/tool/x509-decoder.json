@@ -1,0 +1,66 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "x509-decoder",
+  "url": "https://synt0x.com/tools/x509-decoder/",
+  "title": "X.509 certificate and CSR decoder",
+  "data": {
+    "title": "X.509 certificate and CSR decoder",
+    "description": "Decode a certificate, a whole chain or a certificate signing request: names, SANs, validity, key and signature algorithms, extensions and fingerprints. Weak keys, SHA-1, over-long lifetimes, CA flags in the wrong place and broken chains are flagged, and the signatures between the pasted certificates are checked. Runs entirely in your browser.",
+    "date": "2026-12-04",
+    "status": "published",
+    "area": "cryptography",
+    "areas": [],
+    "concepts": [
+      "x509",
+      "pki",
+      "tls"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "X.509 v3 · PKCS#10 · PKCS#7"
+    },
+    "evidence": [],
+    "widget": "x509"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "x509",
+        "url": "https://synt0x.com/concepts/x509/",
+        "json": "https://synt0x.com/data/concept/x509.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "pki",
+        "url": "https://synt0x.com/concepts/pki/",
+        "json": "https://synt0x.com/data/concept/pki.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

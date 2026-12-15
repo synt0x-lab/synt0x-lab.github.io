@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://synt0x.com/data/schema/concept.v1.json",
+  "title": "synt0x concept (v1)",
+  "type": "object",
+  "required": [
+    "$schema",
+    "entity",
+    "id",
+    "url",
+    "title",
+    "data",
+    "links"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://synt0x.com/data/schema/concept.v1.json"
+    },
+    "entity": {
+      "const": "concept"
+    },
+    "id": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "title": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aka": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "area": {
+          "type": "string"
+        },
+        "cwe": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ref": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "area",
+        "definition"
+      ],
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "required": [
+        "to",
+        "from"
+      ],
+      "properties": {
+        "to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "from": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity",
+              "id",
+              "url",
+              "json",
+              "via"
+            ],
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "via": {
+                "enum": [
+                  "meta",
+                  "text"
+                ]
+              },
+              "field": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

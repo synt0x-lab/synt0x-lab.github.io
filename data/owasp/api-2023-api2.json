@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API2:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api2/",
+  "title": "API2:2023 Broken Authentication",
+  "data": {
+    "id": "API2:2023",
+    "list": "api-2023",
+    "name": "Broken Authentication",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa2-broken-authentication/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

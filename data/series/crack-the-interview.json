@@ -1,0 +1,92 @@
+{
+  "$schema": "https://synt0x.com/data/schema/series.v1.json",
+  "entity": "series",
+  "id": "crack-the-interview",
+  "url": "https://synt0x.com/series/crack-the-interview/",
+  "title": "Crack the Interview",
+  "data": {
+    "id": "crack-the-interview",
+    "title": "Crack the Interview",
+    "description": "Security topics that come up in pentester, AppSec and security engineer interviews, one per part. Every part has the same shape: how the mechanism works, the questions with a short and a deep answer, the wrong answers that cost points, and questions to test yourself.",
+    "format": "interview",
+    "status": "ongoing",
+    "plannedParts": 15
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-threat-modeling",
+        "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ]
+  }
+}

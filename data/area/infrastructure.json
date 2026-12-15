@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "infrastructure",
+  "url": "https://synt0x.com/areas/infrastructure/",
+  "title": "Infrastructure",
+  "data": {
+    "id": "infrastructure",
+    "name": "Infrastructure",
+    "description": "The layers under the application: DNS, e-mail, networks, cloud accounts, containers and configuration. Misconfiguration here undoes the security of everything above it."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "dns",
+        "url": "https://synt0x.com/concepts/dns/",
+        "json": "https://synt0x.com/data/concept/dns.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "imds",
+        "url": "https://synt0x.com/concepts/imds/",
+        "json": "https://synt0x.com/data/concept/imds.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

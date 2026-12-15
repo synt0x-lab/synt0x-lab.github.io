@@ -1,0 +1,27 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "security-txt",
+  "url": "https://synt0x.com/concepts/security-txt/",
+  "title": "security.txt",
+  "data": {
+    "id": "security-txt",
+    "name": "security.txt",
+    "area": "vulnerability-management",
+    "definition": "A file at /.well-known/security.txt that tells researchers how to report a vulnerability to you.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc9116"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

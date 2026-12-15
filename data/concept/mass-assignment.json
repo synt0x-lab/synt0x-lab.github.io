@@ -1,0 +1,46 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "mass-assignment",
+  "url": "https://synt0x.com/concepts/mass-assignment/",
+  "title": "Mass assignment",
+  "data": {
+    "id": "mass-assignment",
+    "name": "Mass assignment",
+    "area": "access-control",
+    "cwe": [
+      915
+    ],
+    "definition": "Binding every field of a request onto an object, so a user can set fields they were never meant to control, such as a role or a tenant ID."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "915",
+        "url": "https://synt0x.com/cwe/915/",
+        "json": "https://synt0x.com/data/cwe/915.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

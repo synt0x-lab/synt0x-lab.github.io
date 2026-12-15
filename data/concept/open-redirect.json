@@ -1,0 +1,46 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "open-redirect",
+  "url": "https://synt0x.com/concepts/open-redirect/",
+  "title": "Open redirect",
+  "data": {
+    "id": "open-redirect",
+    "name": "Open redirect",
+    "area": "untrusted-input",
+    "cwe": [
+      601
+    ],
+    "definition": "An endpoint that redirects to any URL it is given, used for phishing and to steal OAuth codes and tokens."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "601",
+        "url": "https://synt0x.com/cwe/601/",
+        "json": "https://synt0x.com/data/cwe/601.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

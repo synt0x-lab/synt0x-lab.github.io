@@ -1,0 +1,47 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "cvss",
+  "url": "https://synt0x.com/concepts/cvss/",
+  "title": "CVSS",
+  "data": {
+    "id": "cvss",
+    "name": "CVSS",
+    "aka": [
+      "Common Vulnerability Scoring System"
+    ],
+    "area": "vulnerability-management",
+    "definition": "A standard for scoring the technical severity of a vulnerability; it measures severity, not risk.",
+    "ref": "https://www.first.org/cvss/"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "cvss-3-1-calculator",
+        "url": "https://synt0x.com/tools/cvss-3-1-calculator/",
+        "json": "https://synt0x.com/data/tool/cvss-3-1-calculator.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "cvss-4-0-calculator",
+        "url": "https://synt0x.com/tools/cvss-4-0-calculator/",
+        "json": "https://synt0x.com/data/tool/cvss-4-0-calculator.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

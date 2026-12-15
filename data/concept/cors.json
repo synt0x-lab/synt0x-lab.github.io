@@ -1,0 +1,55 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "cors",
+  "url": "https://synt0x.com/concepts/cors/",
+  "title": "Cross-origin resource sharing",
+  "data": {
+    "id": "cors",
+    "name": "Cross-origin resource sharing",
+    "aka": [
+      "CORS"
+    ],
+    "area": "browser-security",
+    "definition": "A way for a server to relax the same-origin policy and let other origins read its responses; it never adds protection.",
+    "ref": "https://fetch.spec.whatwg.org/#http-cors-protocol"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

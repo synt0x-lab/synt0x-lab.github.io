@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API8:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api8/",
+  "title": "API8:2023 Security Misconfiguration",
+  "data": {
+    "id": "API8:2023",
+    "list": "api-2023",
+    "name": "Security Misconfiguration",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa8-security-misconfiguration/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

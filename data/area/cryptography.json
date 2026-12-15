@@ -1,0 +1,89 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "cryptography",
+  "url": "https://synt0x.com/areas/cryptography/",
+  "title": "Cryptography",
+  "data": {
+    "id": "cryptography",
+    "name": "Cryptography",
+    "description": "Using cryptography correctly rather than inventing it: TLS and certificates, password storage, encryption with authenticated modes, and key management, which is where real systems usually fail."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "tool",
+        "id": "hash-identifier",
+        "url": "https://synt0x.com/tools/hash-identifier/",
+        "json": "https://synt0x.com/data/tool/hash-identifier.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "x509-decoder",
+        "url": "https://synt0x.com/tools/x509-decoder/",
+        "json": "https://synt0x.com/data/tool/x509-decoder.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "password-hashing",
+        "url": "https://synt0x.com/concepts/password-hashing/",
+        "json": "https://synt0x.com/data/concept/password-hashing.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "pki",
+        "url": "https://synt0x.com/concepts/pki/",
+        "json": "https://synt0x.com/data/concept/pki.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "x509",
+        "url": "https://synt0x.com/concepts/x509/",
+        "json": "https://synt0x.com/data/concept/x509.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

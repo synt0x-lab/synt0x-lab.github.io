@@ -1,0 +1,46 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "clickjacking",
+  "url": "https://synt0x.com/concepts/clickjacking/",
+  "title": "Clickjacking",
+  "data": {
+    "id": "clickjacking",
+    "name": "Clickjacking",
+    "area": "browser-security",
+    "cwe": [
+      1021
+    ],
+    "definition": "Framing a page invisibly so the user clicks on it while believing they click on something else; prevented with frame-ancestors or X-Frame-Options."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "1021",
+        "url": "https://synt0x.com/cwe/1021/",
+        "json": "https://synt0x.com/data/cwe/1021.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

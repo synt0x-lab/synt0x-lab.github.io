@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "798",
+  "url": "https://synt0x.com/cwe/798/",
+  "title": "CWE-798",
+  "data": {
+    "id": 798,
+    "name": "Use of Hard-coded Credentials",
+    "abstraction": "Base",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "secret-finder",
+        "url": "https://synt0x.com/tools/secret-finder/",
+        "json": "https://synt0x.com/data/tool/secret-finder.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

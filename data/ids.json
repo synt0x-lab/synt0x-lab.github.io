@@ -1,0 +1,754 @@
+{
+  "items": [
+    {
+      "id": "csp-evaluator",
+      "entity": "tool",
+      "title": "CSP evaluator",
+      "url": "/tools/csp-evaluator/"
+    },
+    {
+      "id": "cvss-3-1-calculator",
+      "entity": "tool",
+      "title": "CVSS 3.1 calculator",
+      "url": "/tools/cvss-3-1-calculator/"
+    },
+    {
+      "id": "cvss-4-0-calculator",
+      "entity": "tool",
+      "title": "CVSS 4.0 calculator",
+      "url": "/tools/cvss-4-0-calculator/"
+    },
+    {
+      "id": "har-sanitizer",
+      "entity": "tool",
+      "title": "HAR viewer and sanitizer",
+      "url": "/tools/har-sanitizer/"
+    },
+    {
+      "id": "hash-identifier",
+      "entity": "tool",
+      "title": "Hash identifier",
+      "url": "/tools/hash-identifier/"
+    },
+    {
+      "id": "jwt-inspector",
+      "entity": "tool",
+      "title": "JWT inspector",
+      "url": "/tools/jwt-inspector/"
+    },
+    {
+      "id": "oauth-oidc-analyzer",
+      "entity": "tool",
+      "title": "OAuth 2.0 and OIDC request analyzer",
+      "url": "/tools/oauth-oidc-analyzer/"
+    },
+    {
+      "id": "saml-decoder",
+      "entity": "tool",
+      "title": "SAML message decoder",
+      "url": "/tools/saml-decoder/"
+    },
+    {
+      "id": "scope-cidr-checker",
+      "entity": "tool",
+      "title": "Scope and CIDR checker",
+      "url": "/tools/scope-cidr-checker/"
+    },
+    {
+      "id": "secret-finder",
+      "entity": "tool",
+      "title": "Secret finder and redactor",
+      "url": "/tools/secret-finder/"
+    },
+    {
+      "id": "security-headers-analyzer",
+      "entity": "tool",
+      "title": "Security headers and cookie analyzer",
+      "url": "/tools/security-headers-analyzer/"
+    },
+    {
+      "id": "x509-decoder",
+      "entity": "tool",
+      "title": "X.509 certificate and CSR decoder",
+      "url": "/tools/x509-decoder/"
+    },
+    {
+      "id": "clickjacking",
+      "entity": "concept",
+      "title": "Clickjacking",
+      "url": "/concepts/clickjacking/"
+    },
+    {
+      "id": "csp",
+      "entity": "concept",
+      "title": "Content Security Policy",
+      "url": "/concepts/csp/"
+    },
+    {
+      "id": "cookies",
+      "entity": "concept",
+      "title": "Cookies",
+      "url": "/concepts/cookies/"
+    },
+    {
+      "id": "cvd",
+      "entity": "concept",
+      "title": "Coordinated vulnerability disclosure",
+      "url": "/concepts/cvd/"
+    },
+    {
+      "id": "cors",
+      "entity": "concept",
+      "title": "Cross-origin resource sharing",
+      "url": "/concepts/cors/"
+    },
+    {
+      "id": "csrf",
+      "entity": "concept",
+      "title": "Cross-site request forgery",
+      "url": "/concepts/csrf/"
+    },
+    {
+      "id": "xss",
+      "entity": "concept",
+      "title": "Cross-site scripting",
+      "url": "/concepts/xss/"
+    },
+    {
+      "id": "cvss",
+      "entity": "concept",
+      "title": "CVSS",
+      "url": "/concepts/cvss/"
+    },
+    {
+      "id": "dependency-confusion",
+      "entity": "concept",
+      "title": "Dependency confusion",
+      "url": "/concepts/dependency-confusion/"
+    },
+    {
+      "id": "dns",
+      "entity": "concept",
+      "title": "DNS",
+      "url": "/concepts/dns/"
+    },
+    {
+      "id": "dast",
+      "entity": "concept",
+      "title": "Dynamic application security testing",
+      "url": "/concepts/dast/"
+    },
+    {
+      "id": "epss",
+      "entity": "concept",
+      "title": "EPSS",
+      "url": "/concepts/epss/"
+    },
+    {
+      "id": "har",
+      "entity": "concept",
+      "title": "HAR file",
+      "url": "/concepts/har/"
+    },
+    {
+      "id": "hsts",
+      "entity": "concept",
+      "title": "HTTP Strict Transport Security",
+      "url": "/concepts/hsts/"
+    },
+    {
+      "id": "iam",
+      "entity": "concept",
+      "title": "Identity and access management",
+      "url": "/concepts/iam/"
+    },
+    {
+      "id": "incident-response",
+      "entity": "concept",
+      "title": "Incident response",
+      "url": "/concepts/incident-response/"
+    },
+    {
+      "id": "deserialization",
+      "entity": "concept",
+      "title": "Insecure deserialization",
+      "url": "/concepts/deserialization/"
+    },
+    {
+      "id": "idor",
+      "entity": "concept",
+      "title": "Insecure direct object reference",
+      "url": "/concepts/idor/"
+    },
+    {
+      "id": "imds",
+      "entity": "concept",
+      "title": "Instance metadata service",
+      "url": "/concepts/imds/"
+    },
+    {
+      "id": "jwt",
+      "entity": "concept",
+      "title": "JSON Web Token",
+      "url": "/concepts/jwt/"
+    },
+    {
+      "id": "kerberos",
+      "entity": "concept",
+      "title": "Kerberos",
+      "url": "/concepts/kerberos/"
+    },
+    {
+      "id": "kev",
+      "entity": "concept",
+      "title": "Known Exploited Vulnerabilities catalog",
+      "url": "/concepts/kev/"
+    },
+    {
+      "id": "mass-assignment",
+      "entity": "concept",
+      "title": "Mass assignment",
+      "url": "/concepts/mass-assignment/"
+    },
+    {
+      "id": "mfa",
+      "entity": "concept",
+      "title": "Multi-factor authentication",
+      "url": "/concepts/mfa/"
+    },
+    {
+      "id": "ntlm",
+      "entity": "concept",
+      "title": "NTLM",
+      "url": "/concepts/ntlm/"
+    },
+    {
+      "id": "oauth",
+      "entity": "concept",
+      "title": "OAuth 2.0",
+      "url": "/concepts/oauth/"
+    },
+    {
+      "id": "open-redirect",
+      "entity": "concept",
+      "title": "Open redirect",
+      "url": "/concepts/open-redirect/"
+    },
+    {
+      "id": "oidc",
+      "entity": "concept",
+      "title": "OpenID Connect",
+      "url": "/concepts/oidc/"
+    },
+    {
+      "id": "command-injection",
+      "entity": "concept",
+      "title": "OS command injection",
+      "url": "/concepts/command-injection/"
+    },
+    {
+      "id": "password-hashing",
+      "entity": "concept",
+      "title": "Password hashing",
+      "url": "/concepts/password-hashing/"
+    },
+    {
+      "id": "pkce",
+      "entity": "concept",
+      "title": "PKCE",
+      "url": "/concepts/pkce/"
+    },
+    {
+      "id": "pki",
+      "entity": "concept",
+      "title": "Public key infrastructure",
+      "url": "/concepts/pki/"
+    },
+    {
+      "id": "same-origin-policy",
+      "entity": "concept",
+      "title": "Same-origin policy",
+      "url": "/concepts/same-origin-policy/"
+    },
+    {
+      "id": "samesite",
+      "entity": "concept",
+      "title": "SameSite",
+      "url": "/concepts/samesite/"
+    },
+    {
+      "id": "saml",
+      "entity": "concept",
+      "title": "SAML 2.0",
+      "url": "/concepts/saml/"
+    },
+    {
+      "id": "sarif",
+      "entity": "concept",
+      "title": "SARIF",
+      "url": "/concepts/sarif/"
+    },
+    {
+      "id": "scope",
+      "entity": "concept",
+      "title": "Scope",
+      "url": "/concepts/scope/"
+    },
+    {
+      "id": "secrets",
+      "entity": "concept",
+      "title": "Secrets",
+      "url": "/concepts/secrets/"
+    },
+    {
+      "id": "logging",
+      "entity": "concept",
+      "title": "Security logging",
+      "url": "/concepts/logging/"
+    },
+    {
+      "id": "security-txt",
+      "entity": "concept",
+      "title": "security.txt",
+      "url": "/concepts/security-txt/"
+    },
+    {
+      "id": "ssrf",
+      "entity": "concept",
+      "title": "Server-side request forgery",
+      "url": "/concepts/ssrf/"
+    },
+    {
+      "id": "template-injection",
+      "entity": "concept",
+      "title": "Server-side template injection",
+      "url": "/concepts/template-injection/"
+    },
+    {
+      "id": "session",
+      "entity": "concept",
+      "title": "Session",
+      "url": "/concepts/session/"
+    },
+    {
+      "id": "sso",
+      "entity": "concept",
+      "title": "Single sign-on",
+      "url": "/concepts/sso/"
+    },
+    {
+      "id": "sbom",
+      "entity": "concept",
+      "title": "Software bill of materials",
+      "url": "/concepts/sbom/"
+    },
+    {
+      "id": "sca",
+      "entity": "concept",
+      "title": "Software composition analysis",
+      "url": "/concepts/sca/"
+    },
+    {
+      "id": "sql-injection",
+      "entity": "concept",
+      "title": "SQL injection",
+      "url": "/concepts/sql-injection/"
+    },
+    {
+      "id": "sast",
+      "entity": "concept",
+      "title": "Static application security testing",
+      "url": "/concepts/sast/"
+    },
+    {
+      "id": "taint-analysis",
+      "entity": "concept",
+      "title": "Taint analysis",
+      "url": "/concepts/taint-analysis/"
+    },
+    {
+      "id": "threat-modeling",
+      "entity": "concept",
+      "title": "Threat modeling",
+      "url": "/concepts/threat-modeling/"
+    },
+    {
+      "id": "tls",
+      "entity": "concept",
+      "title": "TLS",
+      "url": "/concepts/tls/"
+    },
+    {
+      "id": "vex",
+      "entity": "concept",
+      "title": "VEX",
+      "url": "/concepts/vex/"
+    },
+    {
+      "id": "x509",
+      "entity": "concept",
+      "title": "X.509 certificate",
+      "url": "/concepts/x509/"
+    },
+    {
+      "id": "xxe",
+      "entity": "concept",
+      "title": "XML external entities",
+      "url": "/concepts/xxe/"
+    },
+    {
+      "id": "A01:2025",
+      "entity": "owasp",
+      "title": "A01:2025 Broken Access Control",
+      "url": "/owasp/top10-2025/a01/"
+    },
+    {
+      "id": "A02:2025",
+      "entity": "owasp",
+      "title": "A02:2025 Security Misconfiguration",
+      "url": "/owasp/top10-2025/a02/"
+    },
+    {
+      "id": "A03:2025",
+      "entity": "owasp",
+      "title": "A03:2025 Software Supply Chain Failures",
+      "url": "/owasp/top10-2025/a03/"
+    },
+    {
+      "id": "A04:2025",
+      "entity": "owasp",
+      "title": "A04:2025 Cryptographic Failures",
+      "url": "/owasp/top10-2025/a04/"
+    },
+    {
+      "id": "A05:2025",
+      "entity": "owasp",
+      "title": "A05:2025 Injection",
+      "url": "/owasp/top10-2025/a05/"
+    },
+    {
+      "id": "A06:2025",
+      "entity": "owasp",
+      "title": "A06:2025 Insecure Design",
+      "url": "/owasp/top10-2025/a06/"
+    },
+    {
+      "id": "A07:2025",
+      "entity": "owasp",
+      "title": "A07:2025 Authentication Failures",
+      "url": "/owasp/top10-2025/a07/"
+    },
+    {
+      "id": "A08:2025",
+      "entity": "owasp",
+      "title": "A08:2025 Software or Data Integrity Failures",
+      "url": "/owasp/top10-2025/a08/"
+    },
+    {
+      "id": "A09:2025",
+      "entity": "owasp",
+      "title": "A09:2025 Security Logging and Alerting Failures",
+      "url": "/owasp/top10-2025/a09/"
+    },
+    {
+      "id": "A10:2025",
+      "entity": "owasp",
+      "title": "A10:2025 Mishandling of Exceptional Conditions",
+      "url": "/owasp/top10-2025/a10/"
+    },
+    {
+      "id": "API1:2023",
+      "entity": "owasp",
+      "title": "API1:2023 Broken Object Level Authorization",
+      "url": "/owasp/api-2023/api1/"
+    },
+    {
+      "id": "API10:2023",
+      "entity": "owasp",
+      "title": "API10:2023 Unsafe Consumption of APIs",
+      "url": "/owasp/api-2023/api10/"
+    },
+    {
+      "id": "API2:2023",
+      "entity": "owasp",
+      "title": "API2:2023 Broken Authentication",
+      "url": "/owasp/api-2023/api2/"
+    },
+    {
+      "id": "API3:2023",
+      "entity": "owasp",
+      "title": "API3:2023 Broken Object Property Level Authorization",
+      "url": "/owasp/api-2023/api3/"
+    },
+    {
+      "id": "API4:2023",
+      "entity": "owasp",
+      "title": "API4:2023 Unrestricted Resource Consumption",
+      "url": "/owasp/api-2023/api4/"
+    },
+    {
+      "id": "API5:2023",
+      "entity": "owasp",
+      "title": "API5:2023 Broken Function Level Authorization",
+      "url": "/owasp/api-2023/api5/"
+    },
+    {
+      "id": "API6:2023",
+      "entity": "owasp",
+      "title": "API6:2023 Unrestricted Access to Sensitive Business Flows",
+      "url": "/owasp/api-2023/api6/"
+    },
+    {
+      "id": "API7:2023",
+      "entity": "owasp",
+      "title": "API7:2023 Server Side Request Forgery",
+      "url": "/owasp/api-2023/api7/"
+    },
+    {
+      "id": "API8:2023",
+      "entity": "owasp",
+      "title": "API8:2023 Security Misconfiguration",
+      "url": "/owasp/api-2023/api8/"
+    },
+    {
+      "id": "API9:2023",
+      "entity": "owasp",
+      "title": "API9:2023 Improper Inventory Management",
+      "url": "/owasp/api-2023/api9/"
+    },
+    {
+      "id": "CWE-22",
+      "entity": "cwe",
+      "title": "CWE-22",
+      "url": "/cwe/22/"
+    },
+    {
+      "id": "CWE-78",
+      "entity": "cwe",
+      "title": "CWE-78",
+      "url": "/cwe/78/"
+    },
+    {
+      "id": "CWE-79",
+      "entity": "cwe",
+      "title": "CWE-79",
+      "url": "/cwe/79/"
+    },
+    {
+      "id": "CWE-89",
+      "entity": "cwe",
+      "title": "CWE-89",
+      "url": "/cwe/89/"
+    },
+    {
+      "id": "CWE-260",
+      "entity": "cwe",
+      "title": "CWE-260",
+      "url": "/cwe/260/"
+    },
+    {
+      "id": "CWE-285",
+      "entity": "cwe",
+      "title": "CWE-285",
+      "url": "/cwe/285/"
+    },
+    {
+      "id": "CWE-295",
+      "entity": "cwe",
+      "title": "CWE-295",
+      "url": "/cwe/295/"
+    },
+    {
+      "id": "CWE-299",
+      "entity": "cwe",
+      "title": "CWE-299",
+      "url": "/cwe/299/"
+    },
+    {
+      "id": "CWE-319",
+      "entity": "cwe",
+      "title": "CWE-319",
+      "url": "/cwe/319/"
+    },
+    {
+      "id": "CWE-323",
+      "entity": "cwe",
+      "title": "CWE-323",
+      "url": "/cwe/323/"
+    },
+    {
+      "id": "CWE-327",
+      "entity": "cwe",
+      "title": "CWE-327",
+      "url": "/cwe/327/"
+    },
+    {
+      "id": "CWE-347",
+      "entity": "cwe",
+      "title": "CWE-347",
+      "url": "/cwe/347/"
+    },
+    {
+      "id": "CWE-352",
+      "entity": "cwe",
+      "title": "CWE-352",
+      "url": "/cwe/352/"
+    },
+    {
+      "id": "CWE-384",
+      "entity": "cwe",
+      "title": "CWE-384",
+      "url": "/cwe/384/"
+    },
+    {
+      "id": "CWE-502",
+      "entity": "cwe",
+      "title": "CWE-502",
+      "url": "/cwe/502/"
+    },
+    {
+      "id": "CWE-598",
+      "entity": "cwe",
+      "title": "CWE-598",
+      "url": "/cwe/598/"
+    },
+    {
+      "id": "CWE-601",
+      "entity": "cwe",
+      "title": "CWE-601",
+      "url": "/cwe/601/"
+    },
+    {
+      "id": "CWE-611",
+      "entity": "cwe",
+      "title": "CWE-611",
+      "url": "/cwe/611/"
+    },
+    {
+      "id": "CWE-614",
+      "entity": "cwe",
+      "title": "CWE-614",
+      "url": "/cwe/614/"
+    },
+    {
+      "id": "CWE-639",
+      "entity": "cwe",
+      "title": "CWE-639",
+      "url": "/cwe/639/"
+    },
+    {
+      "id": "CWE-759",
+      "entity": "cwe",
+      "title": "CWE-759",
+      "url": "/cwe/759/"
+    },
+    {
+      "id": "CWE-798",
+      "entity": "cwe",
+      "title": "CWE-798",
+      "url": "/cwe/798/"
+    },
+    {
+      "id": "CWE-862",
+      "entity": "cwe",
+      "title": "CWE-862",
+      "url": "/cwe/862/"
+    },
+    {
+      "id": "CWE-863",
+      "entity": "cwe",
+      "title": "CWE-863",
+      "url": "/cwe/863/"
+    },
+    {
+      "id": "CWE-915",
+      "entity": "cwe",
+      "title": "CWE-915",
+      "url": "/cwe/915/"
+    },
+    {
+      "id": "CWE-916",
+      "entity": "cwe",
+      "title": "CWE-916",
+      "url": "/cwe/916/"
+    },
+    {
+      "id": "CWE-918",
+      "entity": "cwe",
+      "title": "CWE-918",
+      "url": "/cwe/918/"
+    },
+    {
+      "id": "CWE-922",
+      "entity": "cwe",
+      "title": "CWE-922",
+      "url": "/cwe/922/"
+    },
+    {
+      "id": "CWE-942",
+      "entity": "cwe",
+      "title": "CWE-942",
+      "url": "/cwe/942/"
+    },
+    {
+      "id": "CWE-943",
+      "entity": "cwe",
+      "title": "CWE-943",
+      "url": "/cwe/943/"
+    },
+    {
+      "id": "CWE-1004",
+      "entity": "cwe",
+      "title": "CWE-1004",
+      "url": "/cwe/1004/"
+    },
+    {
+      "id": "CWE-1021",
+      "entity": "cwe",
+      "title": "CWE-1021",
+      "url": "/cwe/1021/"
+    },
+    {
+      "id": "CWE-1104",
+      "entity": "cwe",
+      "title": "CWE-1104",
+      "url": "/cwe/1104/"
+    },
+    {
+      "id": "CWE-1275",
+      "entity": "cwe",
+      "title": "CWE-1275",
+      "url": "/cwe/1275/"
+    },
+    {
+      "id": "CWE-1329",
+      "entity": "cwe",
+      "title": "CWE-1329",
+      "url": "/cwe/1329/"
+    },
+    {
+      "id": "CWE-1336",
+      "entity": "cwe",
+      "title": "CWE-1336",
+      "url": "/cwe/1336/"
+    },
+    {
+      "id": "CWE-1395",
+      "entity": "cwe",
+      "title": "CWE-1395",
+      "url": "/cwe/1395/"
+    },
+    {
+      "id": "CWE-1463",
+      "entity": "cwe",
+      "title": "CWE-1463",
+      "url": "/cwe/1463/"
+    },
+    {
+      "id": "CWE-1464",
+      "entity": "cwe",
+      "title": "CWE-1464",
+      "url": "/cwe/1464/"
+    }
+  ]
+}

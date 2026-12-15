@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "598",
+  "url": "https://synt0x.com/cwe/598/",
+  "title": "CWE-598",
+  "data": {
+    "id": 598,
+    "name": "Use of HTTP Request With Sensitive Query String",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "oauth-oidc-analyzer",
+        "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+        "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

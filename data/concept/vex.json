@@ -1,0 +1,29 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "vex",
+  "url": "https://synt0x.com/concepts/vex/",
+  "title": "VEX",
+  "data": {
+    "id": "vex",
+    "name": "VEX",
+    "aka": [
+      "Vulnerability Exploitability eXchange"
+    ],
+    "area": "supply-chain",
+    "definition": "A statement from a supplier about whether a known vulnerability in a component actually affects their product."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

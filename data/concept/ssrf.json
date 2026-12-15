@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "ssrf",
+  "url": "https://synt0x.com/concepts/ssrf/",
+  "title": "Server-side request forgery",
+  "data": {
+    "id": "ssrf",
+    "name": "Server-side request forgery",
+    "aka": [
+      "SSRF"
+    ],
+    "area": "untrusted-input",
+    "cwe": [
+      918
+    ],
+    "definition": "Making a server send requests to a destination the attacker chooses, from the server's network position."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

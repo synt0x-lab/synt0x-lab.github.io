@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Crack the Interview · synt0x</title>
+    <link>https://synt0x.com/series/crack-the-interview/</link>
+    <description>The Crack the Interview series on synt0x.</description>
+    <language>en-US</language>
+    <atom:link href="https://synt0x.com/series/crack-the-interview/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: threat modeling in 45 minutes</title>
+      <link>https://synt0x.com/writing/crack-the-interview-threat-modeling/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-threat-modeling/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&quot;Here&apos;s a system, threat model it&quot; is the senior interview question that can&apos;t be memorized. The four questions, a data-flow diagram with trust boundaries, STRIDE applied to a concrete example, how to prioritize, and a minute-by-minute plan for doing it live on a whiteboard.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: TLS and PKI, one level deeper</title>
+      <link>https://synt0x.com/writing/crack-the-interview-tls-pki/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-tls-pki/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What a certificate chain really proves, who the CAs are and what happens when one fails, Certificate Transparency, why revocation never worked well and what replaced it, shrinking certificate lifetimes, mutual TLS and forward secrecy. The follow-up questions after &quot;explain the TLS handshake&quot;.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: password storage and cryptography basics</title>
+      <link>https://synt0x.com/writing/crack-the-interview-password-storage-crypto/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-password-storage-crypto/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hashing, encryption and encoding are three different things, and confusing them is the fastest way to lose an interviewer. How to store passwords (salts, Argon2id, bcrypt and their limits), what authenticated encryption is and why nonce reuse is fatal, and what &quot;don&apos;t roll your own crypto&quot; means in practice.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: SSRF and cloud metadata</title>
+      <link>https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Server-side request forgery turns your server into the attacker&apos;s proxy, inside your network and inside your cloud account. How SSRF works, why the metadata service makes it critical, what IMDSv2 changes, blind SSRF, why blocklists lose, DNS rebinding, and how to build a URL fetcher that holds.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: authorization and IDOR</title>
+      <link>https://synt0x.com/writing/crack-the-interview-authorization-idor/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-authorization-idor/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Broken access control is the most common serious web vulnerability, and the one scanners are worst at finding. Authentication vs. authorization, horizontal and vertical escalation, IDOR and its API names, why random IDs don&apos;t fix it, and how to design access control so the next endpoint isn&apos;t the next finding.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: SQL injection and its relatives</title>
+      <link>https://synt0x.com/writing/crack-the-interview-injection/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-injection/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>SQL, command, template and NoSQL injection share one root cause: data that ends up being parsed as code. Why parameterized queries work and escaping doesn&apos;t, what parameters can&apos;t cover, second-order injection, ORM traps, and the follow-up questions that test whether you understand the root cause.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: sessions vs. JWT, OAuth 2.0 and OpenID Connect</title>
+      <link>https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Where a login actually lives after the password check: server-side sessions, JWTs and their real pitfalls, where to store tokens in the browser, and why OAuth is not a login protocol. Authorization code with PKCE, state and nonce, and the follow-up questions that come with them.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: XSS, CSRF, CORS and SameSite</title>
+      <link>https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Four browser security mechanisms that interviewers love to mix up on purpose. What XSS, CSRF, CORS and SameSite actually do, how they relate, where each defense stops working, and the follow-up questions that separate a memorized answer from an understood one.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: what happens when you type a URL, security edition</title>
+      <link>https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The classic interview question, answered the way a security interviewer wants to hear it: every hop from the address bar to the rendered page is a trust decision. DNS, TLS, HSTS, cookies, the same-origin policy and response headers, what breaks at each step, and the follow-up questions to expect.</description>
+    </item>
+  </channel>
+</rss>

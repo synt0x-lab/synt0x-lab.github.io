@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API7:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api7/",
+  "title": "API7:2023 Server Side Request Forgery",
+  "data": {
+    "id": "API7:2023",
+    "list": "api-2023",
+    "name": "Server Side Request Forgery",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa7-server-side-request-forgery/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

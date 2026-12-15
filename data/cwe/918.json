@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "918",
+  "url": "https://synt0x.com/cwe/918/",
+  "title": "CWE-918",
+  "data": {
+    "id": 918,
+    "name": "Server-Side Request Forgery",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

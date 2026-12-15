@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A07:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a07/",
+  "title": "A07:2025 Authentication Failures",
+  "data": {
+    "id": "A07:2025",
+    "list": "top10-2025",
+    "name": "Authentication Failures",
+    "url": "https://top10.owasp.org/2025/A07_2025-Authentication_Failures/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

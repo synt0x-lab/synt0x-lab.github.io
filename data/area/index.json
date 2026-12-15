@@ -1,0 +1,79 @@
+{
+  "entity": "area",
+  "schema": "https://synt0x.com/data/schema/area.v1.json",
+  "count": 12,
+  "items": [
+    {
+      "id": "access-control",
+      "title": "Access control",
+      "url": "https://synt0x.com/areas/access-control/",
+      "json": "https://synt0x.com/data/area/access-control.json"
+    },
+    {
+      "id": "authentication",
+      "title": "Authentication",
+      "url": "https://synt0x.com/areas/authentication/",
+      "json": "https://synt0x.com/data/area/authentication.json"
+    },
+    {
+      "id": "browser-security",
+      "title": "Browser security",
+      "url": "https://synt0x.com/areas/browser-security/",
+      "json": "https://synt0x.com/data/area/browser-security.json"
+    },
+    {
+      "id": "code-analysis",
+      "title": "Code analysis",
+      "url": "https://synt0x.com/areas/code-analysis/",
+      "json": "https://synt0x.com/data/area/code-analysis.json"
+    },
+    {
+      "id": "cryptography",
+      "title": "Cryptography",
+      "url": "https://synt0x.com/areas/cryptography/",
+      "json": "https://synt0x.com/data/area/cryptography.json"
+    },
+    {
+      "id": "detection-response",
+      "title": "Detection & response",
+      "url": "https://synt0x.com/areas/detection-response/",
+      "json": "https://synt0x.com/data/area/detection-response.json"
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure",
+      "url": "https://synt0x.com/areas/infrastructure/",
+      "json": "https://synt0x.com/data/area/infrastructure.json"
+    },
+    {
+      "id": "pentesting",
+      "title": "Pentesting",
+      "url": "https://synt0x.com/areas/pentesting/",
+      "json": "https://synt0x.com/data/area/pentesting.json"
+    },
+    {
+      "id": "secure-design",
+      "title": "Secure design",
+      "url": "https://synt0x.com/areas/secure-design/",
+      "json": "https://synt0x.com/data/area/secure-design.json"
+    },
+    {
+      "id": "supply-chain",
+      "title": "Supply chain",
+      "url": "https://synt0x.com/areas/supply-chain/",
+      "json": "https://synt0x.com/data/area/supply-chain.json"
+    },
+    {
+      "id": "untrusted-input",
+      "title": "Untrusted input",
+      "url": "https://synt0x.com/areas/untrusted-input/",
+      "json": "https://synt0x.com/data/area/untrusted-input.json"
+    },
+    {
+      "id": "vulnerability-management",
+      "title": "Vulnerability management",
+      "url": "https://synt0x.com/areas/vulnerability-management/",
+      "json": "https://synt0x.com/data/area/vulnerability-management.json"
+    }
+  ]
+}

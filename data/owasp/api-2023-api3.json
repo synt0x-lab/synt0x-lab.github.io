@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API3:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api3/",
+  "title": "API3:2023 Broken Object Property Level Authorization",
+  "data": {
+    "id": "API3:2023",
+    "list": "api-2023",
+    "name": "Broken Object Property Level Authorization",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa3-broken-object-property-level-authorization/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

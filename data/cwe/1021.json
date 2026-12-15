@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "1021",
+  "url": "https://synt0x.com/cwe/1021/",
+  "title": "CWE-1021",
+  "data": {
+    "id": 1021,
+    "name": "Improper Restriction of Rendered UI Layers or Frames",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "clickjacking",
+        "url": "https://synt0x.com/concepts/clickjacking/",
+        "json": "https://synt0x.com/data/concept/clickjacking.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

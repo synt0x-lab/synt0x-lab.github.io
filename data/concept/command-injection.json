@@ -1,0 +1,46 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "command-injection",
+  "url": "https://synt0x.com/concepts/command-injection/",
+  "title": "OS command injection",
+  "data": {
+    "id": "command-injection",
+    "name": "OS command injection",
+    "area": "untrusted-input",
+    "cwe": [
+      78
+    ],
+    "definition": "Data that reaches a shell and is interpreted as part of the command; fixed by passing arguments as an array, never through a shell string."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "78",
+        "url": "https://synt0x.com/cwe/78/",
+        "json": "https://synt0x.com/data/cwe/78.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "untrusted-input",
+  "url": "https://synt0x.com/areas/untrusted-input/",
+  "title": "Untrusted input",
+  "data": {
+    "id": "untrusted-input",
+    "name": "Untrusted input",
+    "description": "Everything that happens when data from outside reaches an interpreter: SQL, shells, templates, XML parsers, URL fetchers, deserializers. The fix is almost always structural (keep data and code apart) rather than filtering."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "deserialization",
+        "url": "https://synt0x.com/concepts/deserialization/",
+        "json": "https://synt0x.com/data/concept/deserialization.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "open-redirect",
+        "url": "https://synt0x.com/concepts/open-redirect/",
+        "json": "https://synt0x.com/data/concept/open-redirect.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "command-injection",
+        "url": "https://synt0x.com/concepts/command-injection/",
+        "json": "https://synt0x.com/data/concept/command-injection.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "template-injection",
+        "url": "https://synt0x.com/concepts/template-injection/",
+        "json": "https://synt0x.com/data/concept/template-injection.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sql-injection",
+        "url": "https://synt0x.com/concepts/sql-injection/",
+        "json": "https://synt0x.com/data/concept/sql-injection.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "xxe",
+        "url": "https://synt0x.com/concepts/xxe/",
+        "json": "https://synt0x.com/data/concept/xxe.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

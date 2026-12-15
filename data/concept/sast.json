@@ -1,0 +1,29 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "sast",
+  "url": "https://synt0x.com/concepts/sast/",
+  "title": "Static application security testing",
+  "data": {
+    "id": "sast",
+    "name": "Static application security testing",
+    "aka": [
+      "SAST"
+    ],
+    "area": "code-analysis",
+    "definition": "Finding vulnerabilities by analyzing source code without running it, usually by tracking untrusted data from sources to sinks."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

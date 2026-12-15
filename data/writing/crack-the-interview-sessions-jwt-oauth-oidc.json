@@ -1,0 +1,168 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+  "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+  "title": "Crack the Interview: sessions vs. JWT, OAuth 2.0 and OpenID Connect",
+  "data": {
+    "title": "Crack the Interview: sessions vs. JWT, OAuth 2.0 and OpenID Connect",
+    "description": "Where a login actually lives after the password check: server-side sessions, JWTs and their real pitfalls, where to store tokens in the browser, and why OAuth is not a login protocol. Authorization code with PKCE, state and nonce, and the follow-up questions that come with them.",
+    "date": "2026-11-27",
+    "status": "published",
+    "type": "explainer",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "session",
+      "jwt",
+      "oauth",
+      "oidc",
+      "pkce"
+    ],
+    "cwe": [
+      347,
+      384,
+      1464,
+      922,
+      352
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 3
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "oauth",
+        "url": "https://synt0x.com/concepts/oauth/",
+        "json": "https://synt0x.com/data/concept/oauth.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "oidc",
+        "url": "https://synt0x.com/concepts/oidc/",
+        "json": "https://synt0x.com/data/concept/oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "pkce",
+        "url": "https://synt0x.com/concepts/pkce/",
+        "json": "https://synt0x.com/data/concept/pkce.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "347",
+        "url": "https://synt0x.com/cwe/347/",
+        "json": "https://synt0x.com/data/cwe/347.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "384",
+        "url": "https://synt0x.com/cwe/384/",
+        "json": "https://synt0x.com/data/cwe/384.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1464",
+        "url": "https://synt0x.com/cwe/1464/",
+        "json": "https://synt0x.com/data/cwe/1464.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "922",
+        "url": "https://synt0x.com/cwe/922/",
+        "json": "https://synt0x.com/data/cwe/922.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "cookies",
+  "url": "https://synt0x.com/concepts/cookies/",
+  "title": "Cookies",
+  "data": {
+    "id": "cookies",
+    "name": "Cookies",
+    "area": "browser-security",
+    "definition": "Values the browser stores and sends back automatically; their attributes (Secure, HttpOnly, SameSite, Domain, Path) decide where they go and who can read them.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc6265"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "har-sanitizer",
+        "url": "https://synt0x.com/tools/har-sanitizer/",
+        "json": "https://synt0x.com/data/tool/har-sanitizer.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "security-headers-analyzer",
+        "url": "https://synt0x.com/tools/security-headers-analyzer/",
+        "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

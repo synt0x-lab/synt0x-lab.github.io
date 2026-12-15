@@ -1,0 +1,196 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-what-happens-when-you-type-a-url",
+  "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+  "title": "Crack the Interview: what happens when you type a URL, security edition",
+  "data": {
+    "title": "Crack the Interview: what happens when you type a URL, security edition",
+    "description": "The classic interview question, answered the way a security interviewer wants to hear it: every hop from the address bar to the rendered page is a trust decision. DNS, TLS, HSTS, cookies, the same-origin policy and response headers, what breaks at each step, and the follow-up questions to expect.",
+    "date": "2026-11-25",
+    "status": "published",
+    "type": "explainer",
+    "area": "browser-security",
+    "areas": [
+      "infrastructure",
+      "cryptography"
+    ],
+    "concepts": [
+      "dns",
+      "tls",
+      "hsts",
+      "cookies",
+      "same-origin-policy",
+      "cors"
+    ],
+    "cwe": [
+      319,
+      614,
+      1004,
+      1275
+    ],
+    "owasp": [
+      "A02:2025",
+      "A04:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 1
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "dns",
+        "url": "https://synt0x.com/concepts/dns/",
+        "json": "https://synt0x.com/data/concept/dns.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "hsts",
+        "url": "https://synt0x.com/concepts/hsts/",
+        "json": "https://synt0x.com/data/concept/hsts.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "same-origin-policy",
+        "url": "https://synt0x.com/concepts/same-origin-policy/",
+        "json": "https://synt0x.com/data/concept/same-origin-policy.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cors",
+        "url": "https://synt0x.com/concepts/cors/",
+        "json": "https://synt0x.com/data/concept/cors.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "319",
+        "url": "https://synt0x.com/cwe/319/",
+        "json": "https://synt0x.com/data/cwe/319.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "614",
+        "url": "https://synt0x.com/cwe/614/",
+        "json": "https://synt0x.com/data/cwe/614.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1004",
+        "url": "https://synt0x.com/cwe/1004/",
+        "json": "https://synt0x.com/data/cwe/1004.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1275",
+        "url": "https://synt0x.com/cwe/1275/",
+        "json": "https://synt0x.com/data/cwe/1275.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      }
+    ]
+  }
+}

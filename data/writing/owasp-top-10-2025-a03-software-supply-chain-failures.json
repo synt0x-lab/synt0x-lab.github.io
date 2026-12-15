@@ -1,0 +1,110 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+  "title": "OWASP Top 10:2025 A03: Software Supply Chain Failures",
+  "data": {
+    "title": "OWASP Top 10:2025 A03: Software Supply Chain Failures",
+    "description": "The new #3, voted first by half the community survey: not just outdated libraries, but every failure in how software is built, distributed and updated. Dependency confusion, compromised maintainers, self-spreading npm worms, poisoned CI actions and backdoored releases, with the configuration that stops each one and what it costs.",
+    "date": "2026-12-07",
+    "status": "published",
+    "type": "reference",
+    "area": "supply-chain",
+    "areas": [],
+    "concepts": [
+      "sbom",
+      "sca",
+      "dependency-confusion"
+    ],
+    "cwe": [
+      1104,
+      1395,
+      1329
+    ],
+    "owasp": [
+      "A03:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 4
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "dependency-confusion",
+        "url": "https://synt0x.com/concepts/dependency-confusion/",
+        "json": "https://synt0x.com/data/concept/dependency-confusion.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "1104",
+        "url": "https://synt0x.com/cwe/1104/",
+        "json": "https://synt0x.com/data/cwe/1104.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1395",
+        "url": "https://synt0x.com/cwe/1395/",
+        "json": "https://synt0x.com/data/cwe/1395.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "1329",
+        "url": "https://synt0x.com/cwe/1329/",
+        "json": "https://synt0x.com/data/cwe/1329.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ],
+    "from": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "759",
+  "url": "https://synt0x.com/cwe/759/",
+  "title": "CWE-759",
+  "data": {
+    "id": 759,
+    "name": "Use of a One-Way Hash without a Salt",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

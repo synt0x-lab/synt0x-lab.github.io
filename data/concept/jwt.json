@@ -1,0 +1,47 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "jwt",
+  "url": "https://synt0x.com/concepts/jwt/",
+  "title": "JSON Web Token",
+  "data": {
+    "id": "jwt",
+    "name": "JSON Web Token",
+    "aka": [
+      "JWT"
+    ],
+    "area": "authentication",
+    "definition": "A signed (sometimes encrypted) set of claims that the receiver can verify without asking the issuer, which is also why it cannot simply be revoked.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc7519"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "jwt-inspector",
+        "url": "https://synt0x.com/tools/jwt-inspector/",
+        "json": "https://synt0x.com/data/tool/jwt-inspector.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

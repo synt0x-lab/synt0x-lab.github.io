@@ -1,0 +1,13 @@
+{
+  "entity": "project",
+  "schema": "https://synt0x.com/data/schema/project.v1.json",
+  "count": 1,
+  "items": [
+    {
+      "id": "pentmax",
+      "title": "Pentmax",
+      "url": "https://synt0x.com/projects/pentmax/",
+      "json": "https://synt0x.com/data/project/pentmax.json"
+    }
+  ]
+}

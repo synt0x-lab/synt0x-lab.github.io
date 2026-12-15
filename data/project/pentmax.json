@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "pentmax",
+  "url": "https://synt0x.com/projects/pentmax/",
+  "title": "Pentmax",
+  "data": {
+    "title": "Pentmax",
+    "description": "From Scope to Sign-off. A self-hosted penetration-test lifecycle and reporting platform for solo testers and small teams.",
+    "date": "2026-11-20",
+    "status": "published",
+    "area": "pentesting",
+    "areas": [],
+    "kind": "application",
+    "license": "AGPL-3.0-only (CLI: Apache-2.0)",
+    "language": "Go · TypeScript",
+    "version": "pre-release",
+    "projectStatus": "release preparation"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "pentmax-devlog-0",
+        "url": "https://synt0x.com/writing/pentmax-devlog-0/",
+        "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",
+        "via": "meta",
+        "field": "project"
+      }
+    ]
+  }
+}

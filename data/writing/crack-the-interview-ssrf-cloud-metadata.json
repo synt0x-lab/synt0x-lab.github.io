@@ -1,0 +1,134 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-ssrf-cloud-metadata",
+  "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+  "title": "Crack the Interview: SSRF and cloud metadata",
+  "data": {
+    "title": "Crack the Interview: SSRF and cloud metadata",
+    "description": "Server-side request forgery turns your server into the attacker's proxy, inside your network and inside your cloud account. How SSRF works, why the metadata service makes it critical, what IMDSv2 changes, blind SSRF, why blocklists lose, DNS rebinding, and how to build a URL fetcher that holds.",
+    "date": "2026-12-08",
+    "status": "published",
+    "type": "explainer",
+    "area": "untrusted-input",
+    "areas": [
+      "infrastructure"
+    ],
+    "concepts": [
+      "ssrf",
+      "imds",
+      "dns"
+    ],
+    "cwe": [
+      918
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "owaspApi": [
+      "API7:2023"
+    ],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 6
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "imds",
+        "url": "https://synt0x.com/concepts/imds/",
+        "json": "https://synt0x.com/data/concept/imds.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "dns",
+        "url": "https://synt0x.com/concepts/dns/",
+        "json": "https://synt0x.com/data/concept/dns.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "API7:2023",
+        "url": "https://synt0x.com/owasp/api-2023/api7/",
+        "json": "https://synt0x.com/data/owasp/api-2023-api7.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ]
+  }
+}

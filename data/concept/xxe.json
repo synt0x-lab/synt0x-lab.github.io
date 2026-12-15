@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "xxe",
+  "url": "https://synt0x.com/concepts/xxe/",
+  "title": "XML external entities",
+  "data": {
+    "id": "xxe",
+    "name": "XML external entities",
+    "aka": [
+      "XXE"
+    ],
+    "area": "untrusted-input",
+    "cwe": [
+      611
+    ],
+    "definition": "An XML parser that resolves external entities, letting a document read local files or make network requests."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "611",
+        "url": "https://synt0x.com/cwe/611/",
+        "json": "https://synt0x.com/data/cwe/611.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "saml-decoder",
+        "url": "https://synt0x.com/tools/saml-decoder/",
+        "json": "https://synt0x.com/data/tool/saml-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

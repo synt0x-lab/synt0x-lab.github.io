@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "sso",
+  "url": "https://synt0x.com/concepts/sso/",
+  "title": "Single sign-on",
+  "data": {
+    "id": "sso",
+    "name": "Single sign-on",
+    "aka": [
+      "SSO"
+    ],
+    "area": "authentication",
+    "definition": "One login at an identity provider that gives access to many applications, which concentrates both convenience and risk in one place."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "saml-decoder",
+        "url": "https://synt0x.com/tools/saml-decoder/",
+        "json": "https://synt0x.com/data/tool/saml-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

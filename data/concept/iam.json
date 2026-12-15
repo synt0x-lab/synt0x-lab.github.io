@@ -1,0 +1,29 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "iam",
+  "url": "https://synt0x.com/concepts/iam/",
+  "title": "Identity and access management",
+  "data": {
+    "id": "iam",
+    "name": "Identity and access management",
+    "aka": [
+      "IAM"
+    ],
+    "area": "access-control",
+    "definition": "The identities, roles and policies that decide who can do what in a cloud account or an organization."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

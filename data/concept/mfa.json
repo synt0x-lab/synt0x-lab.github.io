@@ -1,0 +1,30 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "mfa",
+  "url": "https://synt0x.com/concepts/mfa/",
+  "title": "Multi-factor authentication",
+  "data": {
+    "id": "mfa",
+    "name": "Multi-factor authentication",
+    "aka": [
+      "MFA",
+      "2FA"
+    ],
+    "area": "authentication",
+    "definition": "Requiring two or more independent kinds of proof (something you know, have or are) before a login succeeds."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

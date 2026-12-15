@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "611",
+  "url": "https://synt0x.com/cwe/611/",
+  "title": "CWE-611",
+  "data": {
+    "id": 611,
+    "name": "Improper Restriction of XML External Entity Reference",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "tool",
+        "id": "saml-decoder",
+        "url": "https://synt0x.com/tools/saml-decoder/",
+        "json": "https://synt0x.com/data/tool/saml-decoder.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "concept",
+        "id": "xxe",
+        "url": "https://synt0x.com/concepts/xxe/",
+        "json": "https://synt0x.com/data/concept/xxe.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

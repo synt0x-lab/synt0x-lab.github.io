@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "285",
+  "url": "https://synt0x.com/cwe/285/",
+  "title": "CWE-285",
+  "data": {
+    "id": 285,
+    "name": "Improper Authorization",
+    "abstraction": "Class",
+    "usage": "Discouraged"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

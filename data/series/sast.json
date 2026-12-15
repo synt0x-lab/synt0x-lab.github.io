@@ -1,0 +1,18 @@
+{
+  "$schema": "https://synt0x.com/data/schema/series.v1.json",
+  "entity": "series",
+  "id": "sast",
+  "url": "https://synt0x.com/series/sast/",
+  "title": "SAST",
+  "data": {
+    "id": "sast",
+    "title": "SAST",
+    "description": "Static application security testing from the inside: what it finds and what it can't, how an engine follows data through code, why secret scanning is a different problem, and, on a testbed with known answers, what free and paid tools actually find.",
+    "format": "standard",
+    "status": "ongoing"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

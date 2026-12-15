@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API6:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api6/",
+  "title": "API6:2023 Unrestricted Access to Sensitive Business Flows",
+  "data": {
+    "id": "API6:2023",
+    "list": "api-2023",
+    "name": "Unrestricted Access to Sensitive Business Flows",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

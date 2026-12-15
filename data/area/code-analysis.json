@@ -1,0 +1,65 @@
+{
+  "$schema": "https://synt0x.com/data/schema/area.v1.json",
+  "entity": "area",
+  "id": "code-analysis",
+  "url": "https://synt0x.com/areas/code-analysis/",
+  "title": "Code analysis",
+  "data": {
+    "id": "code-analysis",
+    "name": "Code analysis",
+    "description": "Finding vulnerabilities by reading code, by tools and by people: SAST, secret scanning and code review. What each finds, what it misses, and what its false positives cost."
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "secret-finder",
+        "url": "https://synt0x.com/tools/secret-finder/",
+        "json": "https://synt0x.com/data/tool/secret-finder.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "dast",
+        "url": "https://synt0x.com/concepts/dast/",
+        "json": "https://synt0x.com/data/concept/dast.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sarif",
+        "url": "https://synt0x.com/concepts/sarif/",
+        "json": "https://synt0x.com/data/concept/sarif.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "secrets",
+        "url": "https://synt0x.com/concepts/secrets/",
+        "json": "https://synt0x.com/data/concept/secrets.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sast",
+        "url": "https://synt0x.com/concepts/sast/",
+        "json": "https://synt0x.com/data/concept/sast.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "taint-analysis",
+        "url": "https://synt0x.com/concepts/taint-analysis/",
+        "json": "https://synt0x.com/data/concept/taint-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "threat-modeling",
+  "url": "https://synt0x.com/concepts/threat-modeling/",
+  "title": "Threat modeling",
+  "data": {
+    "id": "threat-modeling",
+    "name": "Threat modeling",
+    "area": "secure-design",
+    "definition": "Asking, before and while you build: what are we working on, what can go wrong, what are we going to do about it, and did we do a good job?",
+    "ref": "https://www.threatmodelingmanifesto.org/"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-threat-modeling",
+        "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-devlog-0",
+        "url": "https://synt0x.com/writing/pentmax-devlog-0/",
+        "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "saml",
+  "url": "https://synt0x.com/concepts/saml/",
+  "title": "SAML 2.0",
+  "data": {
+    "id": "saml",
+    "name": "SAML 2.0",
+    "area": "authentication",
+    "definition": "An XML-based standard for single sign-on in which an identity provider sends signed assertions about a user to a service provider.",
+    "ref": "https://docs.oasis-open.org/security/saml/v2.0/"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "saml-decoder",
+        "url": "https://synt0x.com/tools/saml-decoder/",
+        "json": "https://synt0x.com/data/tool/saml-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

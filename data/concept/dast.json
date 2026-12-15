@@ -1,0 +1,29 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "dast",
+  "url": "https://synt0x.com/concepts/dast/",
+  "title": "Dynamic application security testing",
+  "data": {
+    "id": "dast",
+    "name": "Dynamic application security testing",
+    "aka": [
+      "DAST"
+    ],
+    "area": "code-analysis",
+    "definition": "Testing a running application from the outside by sending it crafted requests and inspecting the responses."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

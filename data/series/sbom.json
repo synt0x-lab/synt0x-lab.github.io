@@ -1,0 +1,18 @@
+{
+  "$schema": "https://synt0x.com/data/schema/series.v1.json",
+  "entity": "series",
+  "id": "sbom",
+  "url": "https://synt0x.com/series/sbom/",
+  "title": "SBOM",
+  "data": {
+    "id": "sbom",
+    "title": "SBOM",
+    "description": "Software bills of materials from the question they answer (are we affected?) to the formats, how far generators disagree on the same project, vulnerability matching, VEX, CI and what regulation now requires.",
+    "format": "standard",
+    "status": "ongoing"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

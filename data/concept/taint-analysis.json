@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "taint-analysis",
+  "url": "https://synt0x.com/concepts/taint-analysis/",
+  "title": "Taint analysis",
+  "data": {
+    "id": "taint-analysis",
+    "name": "Taint analysis",
+    "area": "code-analysis",
+    "definition": "Following untrusted data through a program to see whether it reaches a dangerous operation without passing a sanitizer."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

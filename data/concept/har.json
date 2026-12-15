@@ -1,0 +1,35 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "har",
+  "url": "https://synt0x.com/concepts/har/",
+  "title": "HAR file",
+  "data": {
+    "id": "har",
+    "name": "HAR file",
+    "area": "pentesting",
+    "definition": "A JSON recording of a browser's network traffic, which often contains session cookies and tokens and has to be sanitized before sharing."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "har-sanitizer",
+        "url": "https://synt0x.com/tools/har-sanitizer/",
+        "json": "https://synt0x.com/data/tool/har-sanitizer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-authorization-idor",
+  "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+  "title": "Crack the Interview: authorization and IDOR",
+  "data": {
+    "title": "Crack the Interview: authorization and IDOR",
+    "description": "Broken access control is the most common serious web vulnerability, and the one scanners are worst at finding. Authentication vs. authorization, horizontal and vertical escalation, IDOR and its API names, why random IDs don't fix it, and how to design access control so the next endpoint isn't the next finding.",
+    "date": "2026-11-29",
+    "status": "published",
+    "type": "explainer",
+    "area": "access-control",
+    "areas": [],
+    "concepts": [
+      "idor",
+      "mass-assignment"
+    ],
+    "cwe": [
+      639,
+      862,
+      863,
+      285,
+      915
+    ],
+    "owasp": [
+      "A01:2025",
+      "A08:2025"
+    ],
+    "owaspApi": [
+      "API1:2023",
+      "API3:2023",
+      "API5:2023"
+    ],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 5
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "idor",
+        "url": "https://synt0x.com/concepts/idor/",
+        "json": "https://synt0x.com/data/concept/idor.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "mass-assignment",
+        "url": "https://synt0x.com/concepts/mass-assignment/",
+        "json": "https://synt0x.com/data/concept/mass-assignment.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "639",
+        "url": "https://synt0x.com/cwe/639/",
+        "json": "https://synt0x.com/data/cwe/639.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "862",
+        "url": "https://synt0x.com/cwe/862/",
+        "json": "https://synt0x.com/data/cwe/862.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "863",
+        "url": "https://synt0x.com/cwe/863/",
+        "json": "https://synt0x.com/data/cwe/863.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "285",
+        "url": "https://synt0x.com/cwe/285/",
+        "json": "https://synt0x.com/data/cwe/285.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "915",
+        "url": "https://synt0x.com/cwe/915/",
+        "json": "https://synt0x.com/data/cwe/915.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "API1:2023",
+        "url": "https://synt0x.com/owasp/api-2023/api1/",
+        "json": "https://synt0x.com/data/owasp/api-2023-api1.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "API3:2023",
+        "url": "https://synt0x.com/owasp/api-2023/api3/",
+        "json": "https://synt0x.com/data/owasp/api-2023-api3.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "owasp",
+        "id": "API5:2023",
+        "url": "https://synt0x.com/owasp/api-2023/api5/",
+        "json": "https://synt0x.com/data/owasp/api-2023-api5.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ]
+  }
+}

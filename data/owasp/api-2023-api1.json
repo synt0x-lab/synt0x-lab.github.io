@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "API1:2023",
+  "url": "https://synt0x.com/owasp/api-2023/api1/",
+  "title": "API1:2023 Broken Object Level Authorization",
+  "data": {
+    "id": "API1:2023",
+    "list": "api-2023",
+    "name": "Broken Object Level Authorization",
+    "url": "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
+  }
+}

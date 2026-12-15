@@ -1,0 +1,85 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "saml-decoder",
+  "url": "https://synt0x.com/tools/saml-decoder/",
+  "title": "SAML message decoder",
+  "data": {
+    "title": "SAML message decoder",
+    "description": "Decode a SAMLResponse or SAMLRequest from the POST or Redirect binding, read its assertions, conditions and attributes, and see where signature wrapping, missing audience or recipient checks and long validity windows would let an attacker in. Runs entirely in your browser.",
+    "date": "2026-12-01",
+    "status": "published",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "saml",
+      "sso",
+      "xxe"
+    ],
+    "cwe": [
+      347,
+      611
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "SAML 2.0 · POST · Redirect"
+    },
+    "evidence": [],
+    "widget": "saml"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "saml",
+        "url": "https://synt0x.com/concepts/saml/",
+        "json": "https://synt0x.com/data/concept/saml.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sso",
+        "url": "https://synt0x.com/concepts/sso/",
+        "json": "https://synt0x.com/data/concept/sso.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "xxe",
+        "url": "https://synt0x.com/concepts/xxe/",
+        "json": "https://synt0x.com/data/concept/xxe.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "347",
+        "url": "https://synt0x.com/cwe/347/",
+        "json": "https://synt0x.com/data/cwe/347.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "611",
+        "url": "https://synt0x.com/cwe/611/",
+        "json": "https://synt0x.com/data/cwe/611.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

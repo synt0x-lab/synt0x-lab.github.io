@@ -1,0 +1,37 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "deserialization",
+  "url": "https://synt0x.com/concepts/deserialization/",
+  "title": "Insecure deserialization",
+  "data": {
+    "id": "deserialization",
+    "name": "Insecure deserialization",
+    "area": "untrusted-input",
+    "cwe": [
+      502
+    ],
+    "definition": "Turning untrusted bytes back into objects with a format that can instantiate arbitrary types, which can run code during parsing."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "502",
+        "url": "https://synt0x.com/cwe/502/",
+        "json": "https://synt0x.com/data/cwe/502.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ],
+    "from": []
+  }
+}

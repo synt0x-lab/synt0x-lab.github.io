@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "entity": "owasp",
+  "id": "A10:2025",
+  "url": "https://synt0x.com/owasp/top10-2025/a10/",
+  "title": "A10:2025 Mishandling of Exceptional Conditions",
+  "data": {
+    "id": "A10:2025",
+    "list": "top10-2025",
+    "name": "Mishandling of Exceptional Conditions",
+    "url": "https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

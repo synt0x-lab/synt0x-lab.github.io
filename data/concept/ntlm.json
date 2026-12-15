@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "ntlm",
+  "url": "https://synt0x.com/concepts/ntlm/",
+  "title": "NTLM",
+  "data": {
+    "id": "ntlm",
+    "name": "NTLM",
+    "area": "authentication",
+    "definition": "A legacy Windows challenge-response protocol whose authentication is not bound to the target server, which makes relay attacks possible."
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "kerberos",
+  "url": "https://synt0x.com/concepts/kerberos/",
+  "title": "Kerberos",
+  "data": {
+    "id": "kerberos",
+    "name": "Kerberos",
+    "area": "authentication",
+    "definition": "The ticket-based authentication protocol of Active Directory, in which service tickets are encrypted with a key derived from the service account's password.",
+    "ref": "https://www.rfc-editor.org/rfc/rfc4120"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

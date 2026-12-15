@@ -1,0 +1,127 @@
+{
+  "entity": "owasp",
+  "schema": "https://synt0x.com/data/schema/owasp.v1.json",
+  "count": 20,
+  "items": [
+    {
+      "id": "A01:2025",
+      "title": "A01:2025 Broken Access Control",
+      "url": "https://synt0x.com/owasp/top10-2025/a01/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a01.json"
+    },
+    {
+      "id": "A02:2025",
+      "title": "A02:2025 Security Misconfiguration",
+      "url": "https://synt0x.com/owasp/top10-2025/a02/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a02.json"
+    },
+    {
+      "id": "A03:2025",
+      "title": "A03:2025 Software Supply Chain Failures",
+      "url": "https://synt0x.com/owasp/top10-2025/a03/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a03.json"
+    },
+    {
+      "id": "A04:2025",
+      "title": "A04:2025 Cryptographic Failures",
+      "url": "https://synt0x.com/owasp/top10-2025/a04/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a04.json"
+    },
+    {
+      "id": "A05:2025",
+      "title": "A05:2025 Injection",
+      "url": "https://synt0x.com/owasp/top10-2025/a05/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a05.json"
+    },
+    {
+      "id": "A06:2025",
+      "title": "A06:2025 Insecure Design",
+      "url": "https://synt0x.com/owasp/top10-2025/a06/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a06.json"
+    },
+    {
+      "id": "A07:2025",
+      "title": "A07:2025 Authentication Failures",
+      "url": "https://synt0x.com/owasp/top10-2025/a07/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a07.json"
+    },
+    {
+      "id": "A08:2025",
+      "title": "A08:2025 Software or Data Integrity Failures",
+      "url": "https://synt0x.com/owasp/top10-2025/a08/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a08.json"
+    },
+    {
+      "id": "A09:2025",
+      "title": "A09:2025 Security Logging and Alerting Failures",
+      "url": "https://synt0x.com/owasp/top10-2025/a09/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a09.json"
+    },
+    {
+      "id": "A10:2025",
+      "title": "A10:2025 Mishandling of Exceptional Conditions",
+      "url": "https://synt0x.com/owasp/top10-2025/a10/",
+      "json": "https://synt0x.com/data/owasp/top10-2025-a10.json"
+    },
+    {
+      "id": "API1:2023",
+      "title": "API1:2023 Broken Object Level Authorization",
+      "url": "https://synt0x.com/owasp/api-2023/api1/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api1.json"
+    },
+    {
+      "id": "API10:2023",
+      "title": "API10:2023 Unsafe Consumption of APIs",
+      "url": "https://synt0x.com/owasp/api-2023/api10/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api10.json"
+    },
+    {
+      "id": "API2:2023",
+      "title": "API2:2023 Broken Authentication",
+      "url": "https://synt0x.com/owasp/api-2023/api2/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api2.json"
+    },
+    {
+      "id": "API3:2023",
+      "title": "API3:2023 Broken Object Property Level Authorization",
+      "url": "https://synt0x.com/owasp/api-2023/api3/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api3.json"
+    },
+    {
+      "id": "API4:2023",
+      "title": "API4:2023 Unrestricted Resource Consumption",
+      "url": "https://synt0x.com/owasp/api-2023/api4/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api4.json"
+    },
+    {
+      "id": "API5:2023",
+      "title": "API5:2023 Broken Function Level Authorization",
+      "url": "https://synt0x.com/owasp/api-2023/api5/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api5.json"
+    },
+    {
+      "id": "API6:2023",
+      "title": "API6:2023 Unrestricted Access to Sensitive Business Flows",
+      "url": "https://synt0x.com/owasp/api-2023/api6/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api6.json"
+    },
+    {
+      "id": "API7:2023",
+      "title": "API7:2023 Server Side Request Forgery",
+      "url": "https://synt0x.com/owasp/api-2023/api7/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api7.json"
+    },
+    {
+      "id": "API8:2023",
+      "title": "API8:2023 Security Misconfiguration",
+      "url": "https://synt0x.com/owasp/api-2023/api8/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api8.json"
+    },
+    {
+      "id": "API9:2023",
+      "title": "API9:2023 Improper Inventory Management",
+      "url": "https://synt0x.com/owasp/api-2023/api9/",
+      "json": "https://synt0x.com/data/owasp/api-2023-api9.json"
+    }
+  ]
+}

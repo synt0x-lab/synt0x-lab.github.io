@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>synt0x</title>
+    <link>https://synt0x.com/</link>
+    <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
+    <language>en-US</language>
+    <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: threat modeling in 45 minutes</title>
+      <link>https://synt0x.com/writing/crack-the-interview-threat-modeling/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-threat-modeling/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>&quot;Here&apos;s a system, threat model it&quot; is the senior interview question that can&apos;t be memorized. The four questions, a data-flow diagram with trust boundaries, STRIDE applied to a concrete example, how to prioritize, and a minute-by-minute plan for doing it live on a whiteboard.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: TLS and PKI, one level deeper</title>
+      <link>https://synt0x.com/writing/crack-the-interview-tls-pki/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-tls-pki/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>What a certificate chain really proves, who the CAs are and what happens when one fails, Certificate Transparency, why revocation never worked well and what replaced it, shrinking certificate lifetimes, mutual TLS and forward secrecy. The follow-up questions after &quot;explain the TLS handshake&quot;.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: password storage and cryptography basics</title>
+      <link>https://synt0x.com/writing/crack-the-interview-password-storage-crypto/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-password-storage-crypto/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Hashing, encryption and encoding are three different things, and confusing them is the fastest way to lose an interviewer. How to store passwords (salts, Argon2id, bcrypt and their limits), what authenticated encryption is and why nonce reuse is fatal, and what &quot;don&apos;t roll your own crypto&quot; means in practice.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: SSRF and cloud metadata</title>
+      <link>https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Server-side request forgery turns your server into the attacker&apos;s proxy, inside your network and inside your cloud account. How SSRF works, why the metadata service makes it critical, what IMDSv2 changes, blind SSRF, why blocklists lose, DNS rebinding, and how to build a URL fetcher that holds.</description>
+    </item>
+    <item>
+      <title>OWASP Top 10:2025 A03: Software Supply Chain Failures</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The new #3, voted first by half the community survey: not just outdated libraries, but every failure in how software is built, distributed and updated. Dependency confusion, compromised maintainers, self-spreading npm worms, poisoned CI actions and backdoored releases, with the configuration that stops each one and what it costs.</description>
+    </item>
+    <item>
+      <title>OWASP Top 10:2025 A02: Security Misconfiguration</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Up from fifth to second place, because more of every application is now configuration. Debug endpoints, verbose errors, default credentials, XML parsers, public storage and missing headers, in Spring, Django, Express and Go; the incidents that were one setting; and how to make secure configuration the default that drift can&apos;t undo.</description>
+    </item>
+    <item>
+      <title>Hash identifier</title>
+      <link>https://synt0x.com/tools/hash-identifier/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/hash-identifier/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste password hashes and find out what they are: the likely algorithm, its parameters, the hashcat mode, and whether it&apos;s an acceptable way to store passwords by today&apos;s standards. Reads /etc/shadow, pwdump and user:hash lines. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>OAuth 2.0 and OIDC request analyzer</title>
+      <link>https://synt0x.com/tools/oauth-oidc-analyzer/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/oauth-oidc-analyzer/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste an authorization URL, a callback, a redirect chain or a token request and see what the flow does: implicit grants, missing or plain PKCE, weak state and nonce, risky redirect URIs, tokens in URLs. Paste the whole flow to check that state, nonce and the PKCE verifier match. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>X.509 certificate and CSR decoder</title>
+      <link>https://synt0x.com/tools/x509-decoder/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/x509-decoder/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Decode a certificate, a whole chain or a certificate signing request: names, SANs, validity, key and signature algorithms, extensions and fingerprints. Weak keys, SHA-1, over-long lifetimes, CA flags in the wrong place and broken chains are flagged, and the signatures between the pasted certificates are checked. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>OWASP Top 10:2025 A01: Broken Access Control</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Every tested application had some form of it. What Broken Access Control covers in 2025 (now including SSRF), how IDOR and missing function-level checks look in Go, TypeScript and Python, the breaches that were one changed number in a URL, why scanners can&apos;t find it, and how to make the safe query the default one.</description>
+    </item>
+    <item>
+      <title>OWASP Top 10:2025: what it is, and what it isn&apos;t</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The OWASP Top 10 is cited in contracts, audits and nearly every security interview, and misread in most of them. How the list is built from data and a community survey, what changed from 2021 to 2025, why it is not a standard or a checklist, and which other OWASP lists to use instead.</description>
+    </item>
+    <item>
+      <title>HAR viewer and sanitizer</title>
+      <link>https://synt0x.com/tools/har-sanitizer/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/har-sanitizer/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Open a HAR file and see which cookies, tokens, passwords and keys it carries, then download a sanitized copy that&apos;s safe to attach to a ticket. Also checks the security headers of every page in the recording. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>SAML message decoder</title>
+      <link>https://synt0x.com/tools/saml-decoder/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/saml-decoder/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Decode a SAMLResponse or SAMLRequest from the POST or Redirect binding, read its assertions, conditions and attributes, and see where signature wrapping, missing audience or recipient checks and long validity windows would let an attacker in. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Secret finder and redactor</title>
+      <link>https://synt0x.com/tools/secret-finder/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/secret-finder/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste a log, a config file or a stack trace and find the API keys, tokens, private keys and passwords in it, then copy a redacted version that&apos;s safe to paste into a ticket or a report. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>CSP evaluator</title>
+      <link>https://synt0x.com/tools/csp-evaluator/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/csp-evaluator/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste a Content-Security-Policy and see what it really allows: unsafe-inline and unsafe-eval, bypassable allowlists, missing object-src and base-uri, strict-dynamic without a nonce, and what a &lt;meta&gt; tag can&apos;t do. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Security headers and cookie analyzer</title>
+      <link>https://synt0x.com/tools/security-headers-analyzer/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/security-headers-analyzer/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste a response&apos;s headers and see what they protect against and what they don&apos;t: HSTS, CSP, clickjacking, nosniff, Referrer-Policy, COOP, CORS, and every Set-Cookie with its Secure, HttpOnly, SameSite and __Host- rules. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Scope and CIDR checker</title>
+      <link>https://synt0x.com/tools/scope-cidr-checker/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/scope-cidr-checker/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste an engagement&apos;s in-scope and out-of-scope lists: the checker normalizes every target, flags contradictions, typos and risky blocks, counts the addresses and tells you whether a given host is covered. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: authorization and IDOR</title>
+      <link>https://synt0x.com/writing/crack-the-interview-authorization-idor/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-authorization-idor/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Broken access control is the most common serious web vulnerability, and the one scanners are worst at finding. Authentication vs. authorization, horizontal and vertical escalation, IDOR and its API names, why random IDs don&apos;t fix it, and how to design access control so the next endpoint isn&apos;t the next finding.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: SQL injection and its relatives</title>
+      <link>https://synt0x.com/writing/crack-the-interview-injection/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-injection/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>SQL, command, template and NoSQL injection share one root cause: data that ends up being parsed as code. Why parameterized queries work and escaping doesn&apos;t, what parameters can&apos;t cover, second-order injection, ORM traps, and the follow-up questions that test whether you understand the root cause.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: sessions vs. JWT, OAuth 2.0 and OpenID Connect</title>
+      <link>https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Where a login actually lives after the password check: server-side sessions, JWTs and their real pitfalls, where to store tokens in the browser, and why OAuth is not a login protocol. Authorization code with PKCE, state and nonce, and the follow-up questions that come with them.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: XSS, CSRF, CORS and SameSite</title>
+      <link>https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Four browser security mechanisms that interviewers love to mix up on purpose. What XSS, CSRF, CORS and SameSite actually do, how they relate, where each defense stops working, and the follow-up questions that separate a memorized answer from an understood one.</description>
+    </item>
+    <item>
+      <title>CVSS 4.0 calculator</title>
+      <link>https://synt0x.com/tools/cvss-4-0-calculator/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/cvss-4-0-calculator/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Score a vulnerability with CVSS v4.0: base, threat, environmental and supplemental metrics, vector import and shareable links. Matches the official FIRST calculator. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Crack the Interview: what happens when you type a URL, security edition</title>
+      <link>https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The classic interview question, answered the way a security interviewer wants to hear it: every hop from the address bar to the rendered page is a trust decision. DNS, TLS, HSTS, cookies, the same-origin policy and response headers, what breaks at each step, and the follow-up questions to expect.</description>
+    </item>
+    <item>
+      <title>Pentmax project devlog #0: planning before the first line of code</title>
+      <link>https://synt0x.com/writing/pentmax-devlog-0/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/pentmax-devlog-0/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Why I&apos;m building a self-hosted pentest platform, who it is for, and the security and architecture decisions I made before writing any code, including the ones I threw away.</description>
+    </item>
+    <item>
+      <title>CVSS 3.1 calculator</title>
+      <link>https://synt0x.com/tools/cvss-3-1-calculator/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/cvss-3-1-calculator/</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Score a vulnerability with CVSS v3.1: base, temporal and environmental metrics, vector import and shareable links. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>JWT inspector</title>
+      <link>https://synt0x.com/tools/jwt-inspector/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/jwt-inspector/</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Decode a JSON Web Token, flag risky headers and claims, test it against well-known default secrets and verify its signature. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>Pentmax</title>
+      <link>https://synt0x.com/projects/pentmax/</link>
+      <guid isPermaLink="true">https://synt0x.com/projects/pentmax/</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>project</category>
+      <description>From Scope to Sign-off. A self-hosted penetration-test lifecycle and reporting platform for solo testers and small teams.</description>
+    </item>
+  </channel>
+</rss>

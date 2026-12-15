@@ -1,0 +1,48 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "cvss-4-0-calculator",
+  "url": "https://synt0x.com/tools/cvss-4-0-calculator/",
+  "title": "CVSS 4.0 calculator",
+  "data": {
+    "title": "CVSS 4.0 calculator",
+    "description": "Score a vulnerability with CVSS v4.0: base, threat, environmental and supplemental metrics, vector import and shareable links. Matches the official FIRST calculator. Runs entirely in your browser.",
+    "date": "2026-11-25",
+    "status": "published",
+    "area": "vulnerability-management",
+    "areas": [],
+    "concepts": [
+      "cvss"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "CVSS v4.0"
+    },
+    "evidence": [],
+    "widget": "cvss4"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "cvss",
+        "url": "https://synt0x.com/concepts/cvss/",
+        "json": "https://synt0x.com/data/concept/cvss.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

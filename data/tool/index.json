@@ -1,0 +1,79 @@
+{
+  "entity": "tool",
+  "schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "count": 12,
+  "items": [
+    {
+      "id": "csp-evaluator",
+      "title": "CSP evaluator",
+      "url": "https://synt0x.com/tools/csp-evaluator/",
+      "json": "https://synt0x.com/data/tool/csp-evaluator.json"
+    },
+    {
+      "id": "cvss-3-1-calculator",
+      "title": "CVSS 3.1 calculator",
+      "url": "https://synt0x.com/tools/cvss-3-1-calculator/",
+      "json": "https://synt0x.com/data/tool/cvss-3-1-calculator.json"
+    },
+    {
+      "id": "cvss-4-0-calculator",
+      "title": "CVSS 4.0 calculator",
+      "url": "https://synt0x.com/tools/cvss-4-0-calculator/",
+      "json": "https://synt0x.com/data/tool/cvss-4-0-calculator.json"
+    },
+    {
+      "id": "har-sanitizer",
+      "title": "HAR viewer and sanitizer",
+      "url": "https://synt0x.com/tools/har-sanitizer/",
+      "json": "https://synt0x.com/data/tool/har-sanitizer.json"
+    },
+    {
+      "id": "hash-identifier",
+      "title": "Hash identifier",
+      "url": "https://synt0x.com/tools/hash-identifier/",
+      "json": "https://synt0x.com/data/tool/hash-identifier.json"
+    },
+    {
+      "id": "jwt-inspector",
+      "title": "JWT inspector",
+      "url": "https://synt0x.com/tools/jwt-inspector/",
+      "json": "https://synt0x.com/data/tool/jwt-inspector.json"
+    },
+    {
+      "id": "oauth-oidc-analyzer",
+      "title": "OAuth 2.0 and OIDC request analyzer",
+      "url": "https://synt0x.com/tools/oauth-oidc-analyzer/",
+      "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json"
+    },
+    {
+      "id": "saml-decoder",
+      "title": "SAML message decoder",
+      "url": "https://synt0x.com/tools/saml-decoder/",
+      "json": "https://synt0x.com/data/tool/saml-decoder.json"
+    },
+    {
+      "id": "scope-cidr-checker",
+      "title": "Scope and CIDR checker",
+      "url": "https://synt0x.com/tools/scope-cidr-checker/",
+      "json": "https://synt0x.com/data/tool/scope-cidr-checker.json"
+    },
+    {
+      "id": "secret-finder",
+      "title": "Secret finder and redactor",
+      "url": "https://synt0x.com/tools/secret-finder/",
+      "json": "https://synt0x.com/data/tool/secret-finder.json"
+    },
+    {
+      "id": "security-headers-analyzer",
+      "title": "Security headers and cookie analyzer",
+      "url": "https://synt0x.com/tools/security-headers-analyzer/",
+      "json": "https://synt0x.com/data/tool/security-headers-analyzer.json"
+    },
+    {
+      "id": "x509-decoder",
+      "title": "X.509 certificate and CSR decoder",
+      "url": "https://synt0x.com/tools/x509-decoder/",
+      "json": "https://synt0x.com/data/tool/x509-decoder.json"
+    }
+  ]
+}

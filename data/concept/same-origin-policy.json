@@ -1,0 +1,47 @@
+{
+  "$schema": "https://synt0x.com/data/schema/concept.v1.json",
+  "entity": "concept",
+  "id": "same-origin-policy",
+  "url": "https://synt0x.com/concepts/same-origin-policy/",
+  "title": "Same-origin policy",
+  "data": {
+    "id": "same-origin-policy",
+    "name": "Same-origin policy",
+    "aka": [
+      "SOP"
+    ],
+    "area": "browser-security",
+    "definition": "The browser rule that stops a page from reading responses from another origin; it does not stop it from sending requests.",
+    "ref": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-what-happens-when-you-type-a-url",
+        "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
+  }
+}
