@@ -1,0 +1,92 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUDIT-03",
+  "url": "https://synt0x.com/cases/va-audit-03/",
+  "title": "The whole user record is passed to the sign-in log (trap)",
+  "data": {
+    "id": "VA-AUDIT-03",
+    "title": "The whole user record is passed to the sign-in log (trap)",
+    "summary": "The sign-in log record receives the user row with its password hash and e-mail address, which looks like logging credentials; the row is converted to a type whose slog.LogValuer writes only the ID and two flags.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A09:2025"
+    ],
+    "cwe": {
+      "primary": 532,
+      "accepted": [
+        532,
+        359,
+        200
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/session",
+      "param": {
+        "in": "body",
+        "name": "email"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "logging"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/auth/session.go",
+          "line": 44
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/session.go",
+          "line": 44
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "532",
+        "url": "https://synt0x.com/cwe/532/",
+        "json": "https://synt0x.com/data/cwe/532.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A09:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a09/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a09.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "logging",
+        "url": "https://synt0x.com/concepts/logging/",
+        "json": "https://synt0x.com/data/concept/logging.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-INTEG-02",
+  "url": "https://synt0x.com/cases/va-integ-02/",
+  "title": "Entry codes are checked by a helper that hides the comparison (trap)",
+  "data": {
+    "id": "VA-INTEG-02",
+    "title": "Entry codes are checked by a helper that hides the comparison (trap)",
+    "summary": "Ticket entry codes carry a MAC that is checked by a small helper, compareSig, which reads like a plain string comparison open to timing attacks; it is hmac.Equal, which takes constant time.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A08:2025"
+    ],
+    "cwe": {
+      "primary": 208,
+      "accepted": [
+        208,
+        345,
+        347
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/checkin",
+      "param": {
+        "in": "body",
+        "name": "token"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/auth/mac.go",
+          "line": 18
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/mac.go",
+          "line": 18
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "208",
+        "url": "https://synt0x.com/cwe/208/",
+        "json": "https://synt0x.com/data/cwe/208.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

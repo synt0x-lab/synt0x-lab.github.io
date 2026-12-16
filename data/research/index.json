@@ -1,6 +1,13 @@
 {
   "entity": "research",
   "schema": "https://synt0x.com/data/schema/research.v1.json",
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "id": "what-16-scanners-find-in-one-go-web-app",
+      "title": "What 16 scanners find in one Go web app",
+      "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+      "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json"
+    }
+  ]
 }

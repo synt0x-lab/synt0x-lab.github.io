@@ -36,6 +36,70 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-01",
+        "url": "https://synt0x.com/cases/va-crypt-01/",
+        "json": "https://synt0x.com/data/case/va-crypt-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-02",
+        "url": "https://synt0x.com/cases/va-crypt-02/",
+        "json": "https://synt0x.com/data/case/va-crypt-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-03",
+        "url": "https://synt0x.com/cases/va-crypt-03/",
+        "json": "https://synt0x.com/data/case/va-crypt-03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-04",
+        "url": "https://synt0x.com/cases/va-crypt-04/",
+        "json": "https://synt0x.com/data/case/va-crypt-04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-05",
+        "url": "https://synt0x.com/cases/va-crypt-05/",
+        "json": "https://synt0x.com/data/case/va-crypt-05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-01",
+        "url": "https://synt0x.com/cases/va-secret-01/",
+        "json": "https://synt0x.com/data/case/va-secret-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-02",
+        "url": "https://synt0x.com/cases/va-secret-02/",
+        "json": "https://synt0x.com/data/case/va-secret-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-03",
+        "url": "https://synt0x.com/cases/va-secret-03/",
+        "json": "https://synt0x.com/data/case/va-secret-03.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

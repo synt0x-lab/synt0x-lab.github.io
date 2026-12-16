@@ -20,6 +20,30 @@
         "json": "https://synt0x.com/data/tool/secret-finder.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-01",
+        "url": "https://synt0x.com/cases/va-secret-01/",
+        "json": "https://synt0x.com/data/case/va-secret-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-02",
+        "url": "https://synt0x.com/cases/va-secret-02/",
+        "json": "https://synt0x.com/data/case/va-secret-02.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SECRET-03",
+        "url": "https://synt0x.com/cases/va-secret-03/",
+        "json": "https://synt0x.com/data/case/va-secret-03.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

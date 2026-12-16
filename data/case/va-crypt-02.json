@@ -1,0 +1,92 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CRYPT-02",
+  "url": "https://synt0x.com/cases/va-crypt-02/",
+  "title": "Predictable password-reset codes",
+  "data": {
+    "id": "VA-CRYPT-02",
+    "title": "Predictable password-reset codes",
+    "summary": "Password-reset codes come from math/rand seeded with the current Unix time in seconds, so the code can be computed from the time of the request.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A04:2025"
+    ],
+    "cwe": {
+      "primary": 338,
+      "accepted": [
+        338,
+        330,
+        331,
+        335,
+        337,
+        340
+      ]
+    },
+    "asvs": [
+      "v5.0.0-11.5.1"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/password-reset/confirm",
+      "param": {
+        "in": "body",
+        "name": "token"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": "internal/auth/resettoken.go",
+          "line": 5
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/resettoken.go",
+          "line": 12
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/resettoken.go",
+          "line": 8
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "338",
+        "url": "https://synt0x.com/cwe/338/",
+        "json": "https://synt0x.com/data/cwe/338.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

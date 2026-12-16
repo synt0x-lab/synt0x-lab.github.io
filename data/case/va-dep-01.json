@@ -1,0 +1,100 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-DEP-01",
+  "url": "https://synt0x.com/cases/va-dep-01/",
+  "title": "A jwt release with unbounded header parsing",
+  "data": {
+    "id": "VA-DEP-01",
+    "title": "A jwt release with unbounded header parsing",
+    "summary": "The tree requires github.com/golang-jwt/jwt/v5 v5.2.1, affected by GO-2025-3553 (CVE-2025-30204); the API token check passes every bearer token to the affected parser, so anonymous requests make the server allocate memory in proportion to the number of dots in a token.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 1395,
+      "accepted": [
+        1395,
+        1104,
+        937,
+        405,
+        770
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.2.1"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sca"
+    ],
+    "links": {
+      "checks": [
+        "JWT-08"
+      ],
+      "concepts": [
+        "sca",
+        "jwt"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 8,
+          "module": "github.com/golang-jwt/jwt/v5"
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 8,
+          "module": "github.com/golang-jwt/jwt/v5"
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1395",
+        "url": "https://synt0x.com/cwe/1395/",
+        "json": "https://synt0x.com/data/cwe/1395.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

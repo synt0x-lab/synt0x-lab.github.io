@@ -51,6 +51,30 @@
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-01",
+        "url": "https://synt0x.com/cases/va-ssrf-01/",
+        "json": "https://synt0x.com/data/case/va-ssrf-01.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-02",
+        "url": "https://synt0x.com/cases/va-ssrf-02/",
+        "json": "https://synt0x.com/data/case/va-ssrf-02.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-03",
+        "url": "https://synt0x.com/cases/va-ssrf-03/",
+        "json": "https://synt0x.com/data/case/va-ssrf-03.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

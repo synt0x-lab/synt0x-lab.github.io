@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "770",
+  "url": "https://synt0x.com/cwe/770/",
+  "title": "CWE-770",
+  "data": {
+    "id": 770,
+    "name": "Allocation of Resources Without Limits or Throttling",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-EXC-03",
+        "url": "https://synt0x.com/cases/va-exc-03/",
+        "json": "https://synt0x.com/data/case/va-exc-03.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

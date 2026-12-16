@@ -1,0 +1,122 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-DESER-01",
+  "url": "https://synt0x.com/cases/va-deser-01/",
+  "title": "An organization backup can carry account records",
+  "data": {
+    "id": "VA-DESER-01",
+    "title": "An organization backup can carry account records",
+    "summary": "Backup files are gob streams of an interface slice, and gob creates any registered type for an interface value; the organization restore applies every record it decodes, so an owner adds an account record from the administrators' backup format and makes themselves a platform administrator.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A08:2025"
+    ],
+    "cwe": {
+      "primary": 502,
+      "accepted": [
+        502,
+        470,
+        915,
+        269
+      ]
+    },
+    "asvs": [
+      "v5.0.0-1.5.2"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "PUT",
+      "path": "/api/v1/orgs/{org}/backup",
+      "param": {
+        "in": "body",
+        "name": "body"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "deserialization"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/backup/backup.go",
+          "line": 193
+        },
+        {
+          "role": "hop1",
+          "file": "internal/backup/accepts.go",
+          "line": 7
+        },
+        {
+          "role": "sink",
+          "file": "internal/backup/backup.go",
+          "line": 214
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/backup/backup.go",
+          "line": 193
+        },
+        {
+          "role": "hop1",
+          "file": "internal/backup/accepts.go",
+          "line": 8
+        },
+        {
+          "role": "sink",
+          "file": "internal/backup/backup.go",
+          "line": 214
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "502",
+        "url": "https://synt0x.com/cwe/502/",
+        "json": "https://synt0x.com/data/cwe/502.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "deserialization",
+        "url": "https://synt0x.com/concepts/deserialization/",
+        "json": "https://synt0x.com/data/concept/deserialization.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

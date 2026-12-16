@@ -1,0 +1,42 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "362",
+  "url": "https://synt0x.com/cwe/362/",
+  "title": "CWE-362",
+  "data": {
+    "id": 362,
+    "name": "Concurrent Execution using Shared Resource with Improper Synchronization",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-RACE-01",
+        "url": "https://synt0x.com/cases/va-race-01/",
+        "json": "https://synt0x.com/data/case/va-race-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-02",
+        "url": "https://synt0x.com/cases/va-race-02/",
+        "json": "https://synt0x.com/data/case/va-race-02.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-03",
+        "url": "https://synt0x.com/cases/va-race-03/",
+        "json": "https://synt0x.com/data/case/va-race-03.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-RACE-01",
+  "url": "https://synt0x.com/cases/va-race-01/",
+  "title": "The last seat can be sold more than once",
+  "data": {
+    "id": "VA-RACE-01",
+    "title": "The last seat can be sold more than once",
+    "summary": "Buying a ticket counts the sold tickets and inserts the new one in separate statements without a transaction or lock, so parallel orders oversell an event.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A06:2025"
+    ],
+    "cwe": {
+      "primary": 362,
+      "accepted": [
+        362,
+        367,
+        820,
+        821
+      ]
+    },
+    "asvs": [
+      "v5.0.0-2.3.4",
+      "v5.0.0-15.4.2"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/events/{eventId}/tickets"
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/tickets/reserve.go",
+          "line": 13
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/reserve.go",
+          "line": 24
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/tickets/reserve.go",
+          "line": 20
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/reserve.go",
+          "line": 31
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "362",
+        "url": "https://synt0x.com/cwe/362/",
+        "json": "https://synt0x.com/data/cwe/362.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A06:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a06/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a06.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

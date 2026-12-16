@@ -16,6 +16,60 @@
   <url><loc>https://synt0x.com/areas/vulnerability-management/</loc></url>
   <url><loc>https://synt0x.com/blogroll/</loc></url>
   <url><loc>https://synt0x.com/build/</loc></url>
+  <url><loc>https://synt0x.com/cases/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-audit-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-audit-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-audit-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-auth-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-auth-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-auth-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ci-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ci-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ci-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-cors-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-crypt-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-crypt-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-crypt-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-crypt-04/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-crypt-05/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-csrf-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-dep-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-dep-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-dep-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-deser-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-exc-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-exc-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-exc-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-iac-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-iac-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-idor-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-integ-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-integ-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-jwt-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-logic-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-mass-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-misc-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-misc-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-misc-05/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-race-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-race-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-race-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-redos-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-secret-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-secret-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-secret-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-sqli-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-sqli-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-sqli-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-sqli-04/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ssrf-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ssrf-02/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ssrf-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-ssti-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-trav-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-trav-03/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-xss-01/</loc></url>
+  <url><loc>https://synt0x.com/cases/va-xss-02/</loc></url>
   <url><loc>https://synt0x.com/colophon/</loc></url>
   <url><loc>https://synt0x.com/concepts/clickjacking/</loc></url>
   <url><loc>https://synt0x.com/concepts/command-injection/</loc></url>
@@ -77,31 +131,48 @@
   <url><loc>https://synt0x.com/cwe/1104/</loc></url>
   <url><loc>https://synt0x.com/cwe/1275/</loc></url>
   <url><loc>https://synt0x.com/cwe/1329/</loc></url>
+  <url><loc>https://synt0x.com/cwe/1333/</loc></url>
   <url><loc>https://synt0x.com/cwe/1336/</loc></url>
   <url><loc>https://synt0x.com/cwe/1395/</loc></url>
   <url><loc>https://synt0x.com/cwe/1463/</loc></url>
   <url><loc>https://synt0x.com/cwe/1464/</loc></url>
+  <url><loc>https://synt0x.com/cwe/204/</loc></url>
+  <url><loc>https://synt0x.com/cwe/208/</loc></url>
+  <url><loc>https://synt0x.com/cwe/209/</loc></url>
   <url><loc>https://synt0x.com/cwe/22/</loc></url>
+  <url><loc>https://synt0x.com/cwe/250/</loc></url>
   <url><loc>https://synt0x.com/cwe/260/</loc></url>
   <url><loc>https://synt0x.com/cwe/285/</loc></url>
+  <url><loc>https://synt0x.com/cwe/287/</loc></url>
   <url><loc>https://synt0x.com/cwe/295/</loc></url>
   <url><loc>https://synt0x.com/cwe/299/</loc></url>
   <url><loc>https://synt0x.com/cwe/319/</loc></url>
   <url><loc>https://synt0x.com/cwe/323/</loc></url>
   <url><loc>https://synt0x.com/cwe/327/</loc></url>
+  <url><loc>https://synt0x.com/cwe/338/</loc></url>
+  <url><loc>https://synt0x.com/cwe/345/</loc></url>
   <url><loc>https://synt0x.com/cwe/347/</loc></url>
   <url><loc>https://synt0x.com/cwe/352/</loc></url>
+  <url><loc>https://synt0x.com/cwe/362/</loc></url>
   <url><loc>https://synt0x.com/cwe/384/</loc></url>
+  <url><loc>https://synt0x.com/cwe/472/</loc></url>
+  <url><loc>https://synt0x.com/cwe/489/</loc></url>
+  <url><loc>https://synt0x.com/cwe/494/</loc></url>
   <url><loc>https://synt0x.com/cwe/502/</loc></url>
+  <url><loc>https://synt0x.com/cwe/532/</loc></url>
   <url><loc>https://synt0x.com/cwe/598/</loc></url>
   <url><loc>https://synt0x.com/cwe/601/</loc></url>
   <url><loc>https://synt0x.com/cwe/611/</loc></url>
   <url><loc>https://synt0x.com/cwe/614/</loc></url>
+  <url><loc>https://synt0x.com/cwe/636/</loc></url>
   <url><loc>https://synt0x.com/cwe/639/</loc></url>
   <url><loc>https://synt0x.com/cwe/759/</loc></url>
+  <url><loc>https://synt0x.com/cwe/770/</loc></url>
+  <url><loc>https://synt0x.com/cwe/778/</loc></url>
   <url><loc>https://synt0x.com/cwe/78/</loc></url>
   <url><loc>https://synt0x.com/cwe/79/</loc></url>
   <url><loc>https://synt0x.com/cwe/798/</loc></url>
+  <url><loc>https://synt0x.com/cwe/829/</loc></url>
   <url><loc>https://synt0x.com/cwe/862/</loc></url>
   <url><loc>https://synt0x.com/cwe/863/</loc></url>
   <url><loc>https://synt0x.com/cwe/89/</loc></url>
@@ -109,9 +180,27 @@
   <url><loc>https://synt0x.com/cwe/916/</loc></url>
   <url><loc>https://synt0x.com/cwe/918/</loc></url>
   <url><loc>https://synt0x.com/cwe/922/</loc></url>
+  <url><loc>https://synt0x.com/cwe/94/</loc></url>
   <url><loc>https://synt0x.com/cwe/942/</loc></url>
   <url><loc>https://synt0x.com/cwe/943/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-actionlint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-checkov/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gitleaks/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-govulncheck/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-hadolint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-nuclei/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-osv-scanner/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trivy-config/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trivy-fs/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trufflehog/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zizmor/</loc></url>
   <url><loc>https://synt0x.com/learn/</loc></url>
+  <url><loc>https://synt0x.com/methodology/</loc></url>
   <url><loc>https://synt0x.com/owasp/api-2023/api1/</loc></url>
   <url><loc>https://synt0x.com/owasp/api-2023/api10/</loc></url>
   <url><loc>https://synt0x.com/owasp/api-2023/api2/</loc></url>
@@ -132,8 +221,12 @@
   <url><loc>https://synt0x.com/owasp/top10-2025/a08/</loc></url>
   <url><loc>https://synt0x.com/owasp/top10-2025/a09/</loc></url>
   <url><loc>https://synt0x.com/owasp/top10-2025/a10/</loc></url>
+  <url><loc>https://synt0x.com/projects/gobreakx/</loc></url>
   <url><loc>https://synt0x.com/projects/pentmax/</loc></url>
   <url><loc>https://synt0x.com/prove/</loc></url>
+  <url><loc>https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</loc></url>
+  <url><loc>https://synt0x.com/results/gobreakx/</loc></url>
+  <url><loc>https://synt0x.com/results/gobreakx/0.1.2/</loc></url>
   <url><loc>https://synt0x.com/search/</loc></url>
   <url><loc>https://synt0x.com/series/</loc></url>
   <url><loc>https://synt0x.com/series/crack-the-interview/</loc></url>
@@ -162,6 +255,7 @@
   <url><loc>https://synt0x.com/writing/crack-the-interview-tls-pki/</loc></url>
   <url><loc>https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</loc></url>
   <url><loc>https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</loc></url>
+  <url><loc>https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</loc></url>

@@ -1,0 +1,114 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-XSS-02",
+  "url": "https://synt0x.com/cases/va-xss-02/",
+  "title": "Stored XSS through the speaker bio in the web app",
+  "data": {
+    "id": "VA-XSS-02",
+    "title": "Stored XSS through the speaker bio in the web app",
+    "summary": "Speakers write a bio that the event page of the single-page app inserts with dangerouslySetInnerHTML, so a speaker's markup runs as script in the browser of every visitor of the event, organizers and administrators included.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A05:2025"
+    ],
+    "cwe": {
+      "primary": 79,
+      "accepted": [
+        79,
+        80,
+        116
+      ]
+    },
+    "asvs": [
+      "v5.0.0-3.2.2",
+      "v5.0.0-1.2.1",
+      "v5.0.0-1.3.1"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "PUT",
+      "path": "/api/v1/me/bio",
+      "param": {
+        "in": "body",
+        "name": "bio"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "xss"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/auth/bio.go",
+          "line": 26
+        },
+        {
+          "role": "sink",
+          "file": "web/src/SpeakerBio.tsx",
+          "line": 4
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/auth/bio.go",
+          "line": 26
+        },
+        {
+          "role": "sink",
+          "file": "web/src/SpeakerBio.tsx",
+          "line": 4
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "79",
+        "url": "https://synt0x.com/cwe/79/",
+        "json": "https://synt0x.com/data/cwe/79.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

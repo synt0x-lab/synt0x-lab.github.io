@@ -52,6 +52,14 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CSRF-01",
+        "url": "https://synt0x.com/cases/va-csrf-01/",
+        "json": "https://synt0x.com/data/case/va-csrf-01.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

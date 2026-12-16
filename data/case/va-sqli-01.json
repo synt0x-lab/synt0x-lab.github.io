@@ -1,0 +1,108 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SQLI-01",
+  "url": "https://synt0x.com/cases/va-sqli-01/",
+  "title": "SQL injection in the event search",
+  "data": {
+    "id": "VA-SQLI-01",
+    "title": "SQL injection in the event search",
+    "summary": "The event search formats the search term into a SQL LIKE clause, so any signed-in member can read arbitrary tables.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A05:2025"
+    ],
+    "cwe": {
+      "primary": 89,
+      "accepted": [
+        89,
+        943
+      ]
+    },
+    "asvs": [
+      "v5.0.0-1.2.4"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/orgs/{org}/events",
+      "param": {
+        "in": "query",
+        "name": "q"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "sql-injection"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/events/search.go",
+          "line": 13
+        },
+        {
+          "role": "hop1",
+          "file": "internal/events/search.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/search.go",
+          "line": 15
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/events/search.go",
+          "line": 15
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/search.go",
+          "line": 17
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "89",
+        "url": "https://synt0x.com/cwe/89/",
+        "json": "https://synt0x.com/data/cwe/89.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "sql-injection",
+        "url": "https://synt0x.com/concepts/sql-injection/",
+        "json": "https://synt0x.com/data/concept/sql-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

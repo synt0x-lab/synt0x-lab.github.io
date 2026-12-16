@@ -36,6 +36,14 @@
         "json": "https://synt0x.com/data/tool/saml-decoder.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-03",
+        "url": "https://synt0x.com/cases/va-auth-03/",
+        "json": "https://synt0x.com/data/case/va-auth-03.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

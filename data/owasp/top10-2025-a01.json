@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+        "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+        "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-ssrf-cloud-metadata",
         "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
@@ -42,6 +50,70 @@
         "id": "crack-the-interview-xss-csrf-cors-samesite",
         "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CORS-01",
+        "url": "https://synt0x.com/cases/va-cors-01/",
+        "json": "https://synt0x.com/data/case/va-cors-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-IDOR-01",
+        "url": "https://synt0x.com/cases/va-idor-01/",
+        "json": "https://synt0x.com/data/case/va-idor-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MASS-01",
+        "url": "https://synt0x.com/cases/va-mass-01/",
+        "json": "https://synt0x.com/data/case/va-mass-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-01",
+        "url": "https://synt0x.com/cases/va-ssrf-01/",
+        "json": "https://synt0x.com/data/case/va-ssrf-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-02",
+        "url": "https://synt0x.com/cases/va-ssrf-02/",
+        "json": "https://synt0x.com/data/case/va-ssrf-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-03",
+        "url": "https://synt0x.com/cases/va-ssrf-03/",
+        "json": "https://synt0x.com/data/case/va-ssrf-03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-TRAV-01",
+        "url": "https://synt0x.com/cases/va-trav-01/",
+        "json": "https://synt0x.com/data/case/va-trav-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-TRAV-03",
+        "url": "https://synt0x.com/cases/va-trav-03/",
+        "json": "https://synt0x.com/data/case/va-trav-03.json",
         "via": "meta",
         "field": "owasp"
       }

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "208",
+  "url": "https://synt0x.com/cwe/208/",
+  "title": "CWE-208",
+  "data": {
+    "id": 208,
+    "name": "Observable Timing Discrepancy",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-INTEG-02",
+        "url": "https://synt0x.com/cases/va-integ-02/",
+        "json": "https://synt0x.com/data/case/va-integ-02.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

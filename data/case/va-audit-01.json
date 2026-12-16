@@ -1,0 +1,101 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUDIT-01",
+  "url": "https://synt0x.com/cases/va-audit-01/",
+  "title": "Role changes are not recorded in the audit log",
+  "data": {
+    "id": "VA-AUDIT-01",
+    "title": "Role changes are not recorded in the audit log",
+    "summary": "When an owner adds a member or changes a member's role, nothing is written to the audit log, so privilege changes cannot be traced.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A09:2025"
+    ],
+    "cwe": {
+      "primary": 778,
+      "accepted": [
+        778,
+        223
+      ]
+    },
+    "asvs": [
+      "v5.0.0-16.3.3",
+      "v5.0.0-16.2.1"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/members",
+      "param": {
+        "in": "body",
+        "name": "role"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "logging"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/orgs/role.go",
+          "line": 12
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/orgs/role.go",
+          "line": 18
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "778",
+        "url": "https://synt0x.com/cwe/778/",
+        "json": "https://synt0x.com/data/cwe/778.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A09:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a09/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a09.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "logging",
+        "url": "https://synt0x.com/concepts/logging/",
+        "json": "https://synt0x.com/data/concept/logging.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

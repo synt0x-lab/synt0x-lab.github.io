@@ -1,0 +1,83 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-REDOS-01",
+  "url": "https://synt0x.com/cases/va-redos-01/",
+  "title": "Nested quantifiers in the slug pattern (trap)",
+  "data": {
+    "id": "VA-REDOS-01",
+    "title": "Nested quantifiers in the slug pattern (trap)",
+    "summary": "The slug pattern has nested quantifiers, which take exponential time on some inputs in backtracking regular expression engines; Go's regexp package is RE2-based and runs in linear time.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A10:2025"
+    ],
+    "cwe": {
+      "primary": 1333,
+      "accepted": [
+        1333,
+        400,
+        185
+      ]
+    },
+    "asvs": [],
+    "difficulty": "easy",
+    "detectableBy": [],
+    "lures": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/events",
+      "param": {
+        "in": "body",
+        "name": "slug"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/events/events.go",
+          "line": 81
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/events/events.go",
+          "line": 81
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1333",
+        "url": "https://synt0x.com/cwe/1333/",
+        "json": "https://synt0x.com/data/cwe/1333.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A10:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a10/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a10.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

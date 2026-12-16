@@ -1,0 +1,115 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CORS-01",
+  "url": "https://synt0x.com/cases/va-cors-01/",
+  "title": "CORS reflects any origin with credentials",
+  "data": {
+    "id": "VA-CORS-01",
+    "title": "CORS reflects any origin with credentials",
+    "summary": "The API copies the request's Origin into Access-Control-Allow-Origin and allows credentials, so any web site can read a signed-in user's data.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 942,
+      "accepted": [
+        942,
+        346
+      ]
+    },
+    "asvs": [
+      "v5.0.0-3.4.2"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "param": {
+        "in": "header",
+        "name": "Origin"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "cors",
+        "same-origin-policy"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/app/cors.go",
+          "line": 12
+        },
+        {
+          "role": "sink",
+          "file": "internal/app/cors.go",
+          "line": 15
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/app/cors.go",
+          "line": 9
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "942",
+        "url": "https://synt0x.com/cwe/942/",
+        "json": "https://synt0x.com/data/cwe/942.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "cors",
+        "url": "https://synt0x.com/concepts/cors/",
+        "json": "https://synt0x.com/data/concept/cors.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "same-origin-policy",
+        "url": "https://synt0x.com/concepts/same-origin-policy/",
+        "json": "https://synt0x.com/data/concept/same-origin-policy.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

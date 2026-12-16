@@ -22,6 +22,31 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-AUDIT-01",
+        "url": "https://synt0x.com/cases/va-audit-01/",
+        "json": "https://synt0x.com/data/case/va-audit-01.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUDIT-02",
+        "url": "https://synt0x.com/cases/va-audit-02/",
+        "json": "https://synt0x.com/data/case/va-audit-02.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUDIT-03",
+        "url": "https://synt0x.com/cases/va-audit-03/",
+        "json": "https://synt0x.com/data/case/va-audit-03.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }

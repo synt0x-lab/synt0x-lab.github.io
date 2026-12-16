@@ -49,6 +49,14 @@
         "json": "https://synt0x.com/data/tool/x509-decoder.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-03",
+        "url": "https://synt0x.com/cases/va-crypt-03/",
+        "json": "https://synt0x.com/data/case/va-crypt-03.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

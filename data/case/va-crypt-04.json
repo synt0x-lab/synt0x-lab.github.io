@@ -1,0 +1,98 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CRYPT-04",
+  "url": "https://synt0x.com/cases/va-crypt-04/",
+  "title": "MD5 as an HTTP cache validator (trap)",
+  "data": {
+    "id": "VA-CRYPT-04",
+    "title": "MD5 as an HTTP cache validator (trap)",
+    "summary": "The public event list uses MD5 to compute its ETag; MD5 is broken for security uses, but a cache validator needs no collision resistance.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A04:2025"
+    ],
+    "cwe": {
+      "primary": 327,
+      "accepted": [
+        327,
+        328,
+        916
+      ]
+    },
+    "asvs": [
+      "v5.0.0-11.4.1"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/events"
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": "internal/events/public.go",
+          "line": 5
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/public.go",
+          "line": 63
+        }
+      ],
+      "secure": [
+        {
+          "role": "hop1",
+          "file": "internal/events/public.go",
+          "line": 5
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/public.go",
+          "line": 63
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "327",
+        "url": "https://synt0x.com/cwe/327/",
+        "json": "https://synt0x.com/data/cwe/327.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

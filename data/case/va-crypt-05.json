@@ -1,0 +1,81 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CRYPT-05",
+  "url": "https://synt0x.com/cases/va-crypt-05/",
+  "title": "Ticket references from math/rand (trap)",
+  "data": {
+    "id": "VA-CRYPT-05",
+    "title": "Ticket references from math/rand (trap)",
+    "summary": "Ticket references such as BP-7K3QXW come from math/rand/v2, which is not a cryptographic generator; but the reference is only a printed label, and nothing accepts it as an entry code or a lookup key.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A04:2025"
+    ],
+    "cwe": {
+      "primary": 338,
+      "accepted": [
+        338,
+        330
+      ]
+    },
+    "asvs": [],
+    "difficulty": "easy",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/reference.go",
+          "line": 17
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/reference.go",
+          "line": 17
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "338",
+        "url": "https://synt0x.com/cwe/338/",
+        "json": "https://synt0x.com/data/cwe/338.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

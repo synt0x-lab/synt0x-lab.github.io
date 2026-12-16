@@ -22,6 +22,14 @@
         "field": "cwe"
       },
       {
+        "entity": "case",
+        "id": "VA-SSTI-01",
+        "url": "https://synt0x.com/cases/va-ssti-01/",
+        "json": "https://synt0x.com/data/case/va-ssti-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
         "entity": "concept",
         "id": "template-injection",
         "url": "https://synt0x.com/concepts/template-injection/",

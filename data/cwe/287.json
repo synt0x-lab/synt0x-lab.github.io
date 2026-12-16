@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "287",
+  "url": "https://synt0x.com/cwe/287/",
+  "title": "CWE-287",
+  "data": {
+    "id": 287,
+    "name": "Improper Authentication",
+    "abstraction": "Class",
+    "usage": "Discouraged"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-JWT-02",
+        "url": "https://synt0x.com/cases/va-jwt-02/",
+        "json": "https://synt0x.com/data/case/va-jwt-02.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

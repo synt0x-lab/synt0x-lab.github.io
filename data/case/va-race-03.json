@@ -1,0 +1,81 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-RACE-03",
+  "url": "https://synt0x.com/cases/va-race-03/",
+  "title": "Check-in reads the status before it changes it (trap)",
+  "data": {
+    "id": "VA-RACE-03",
+    "title": "Check-in reads the status before it changes it (trap)",
+    "summary": "Check-in first looks at the ticket's status and then marks it checked in, which looks like a check-then-act race; but the update repeats the condition atomically and counts the changed rows.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A06:2025"
+    ],
+    "cwe": {
+      "primary": 362,
+      "accepted": [
+        362,
+        367
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/checkin",
+      "param": {
+        "in": "body",
+        "name": "token"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/tickets.go",
+          "line": 189
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/tickets.go",
+          "line": 189
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "362",
+        "url": "https://synt0x.com/cwe/362/",
+        "json": "https://synt0x.com/data/cwe/362.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A06:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a06/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a06.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

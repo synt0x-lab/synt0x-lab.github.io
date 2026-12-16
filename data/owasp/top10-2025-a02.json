@@ -28,6 +28,46 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-IAC-01",
+        "url": "https://synt0x.com/cases/va-iac-01/",
+        "json": "https://synt0x.com/data/case/va-iac-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-IAC-02",
+        "url": "https://synt0x.com/cases/va-iac-02/",
+        "json": "https://synt0x.com/data/case/va-iac-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MISC-01",
+        "url": "https://synt0x.com/cases/va-misc-01/",
+        "json": "https://synt0x.com/data/case/va-misc-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MISC-02",
+        "url": "https://synt0x.com/cases/va-misc-02/",
+        "json": "https://synt0x.com/data/case/va-misc-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MISC-05",
+        "url": "https://synt0x.com/cases/va-misc-05/",
+        "json": "https://synt0x.com/data/case/va-misc-05.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

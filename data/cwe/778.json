@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "778",
+  "url": "https://synt0x.com/cwe/778/",
+  "title": "CWE-778",
+  "data": {
+    "id": 778,
+    "name": "Insufficient Logging",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-AUDIT-01",
+        "url": "https://synt0x.com/cases/va-audit-01/",
+        "json": "https://synt0x.com/data/case/va-audit-01.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

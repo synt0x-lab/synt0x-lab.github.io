@@ -20,6 +20,14 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-04",
+        "url": "https://synt0x.com/cases/va-crypt-04/",
+        "json": "https://synt0x.com/data/case/va-crypt-04.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

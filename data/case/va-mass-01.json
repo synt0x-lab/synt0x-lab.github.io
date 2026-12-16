@@ -1,0 +1,115 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-MASS-01",
+  "url": "https://synt0x.com/cases/va-mass-01/",
+  "title": "Users can make themselves platform administrators",
+  "data": {
+    "id": "VA-MASS-01",
+    "title": "Users can make themselves platform administrators",
+    "summary": "The profile endpoint decodes the request into the administrators' user-update type, so a user can set platformAdmin on their own account.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 915,
+      "accepted": [
+        915,
+        269,
+        284,
+        285,
+        863
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.3.3",
+      "v5.0.0-8.2.3"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "manual"
+    ],
+    "http": {
+      "method": "PATCH",
+      "path": "/api/v1/me",
+      "param": {
+        "in": "body",
+        "name": "platformAdmin"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "mass-assignment"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/auth/updateme.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/updateme.go",
+          "line": 23
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/auth/updateme.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/updateme.go",
+          "line": 22
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "915",
+        "url": "https://synt0x.com/cwe/915/",
+        "json": "https://synt0x.com/data/cwe/915.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "mass-assignment",
+        "url": "https://synt0x.com/concepts/mass-assignment/",
+        "json": "https://synt0x.com/data/concept/mass-assignment.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

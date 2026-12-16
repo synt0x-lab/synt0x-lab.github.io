@@ -20,6 +20,38 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-LOGIC-01",
+        "url": "https://synt0x.com/cases/va-logic-01/",
+        "json": "https://synt0x.com/data/case/va-logic-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-01",
+        "url": "https://synt0x.com/cases/va-race-01/",
+        "json": "https://synt0x.com/data/case/va-race-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-02",
+        "url": "https://synt0x.com/cases/va-race-02/",
+        "json": "https://synt0x.com/data/case/va-race-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-03",
+        "url": "https://synt0x.com/cases/va-race-03/",
+        "json": "https://synt0x.com/data/case/va-race-03.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

@@ -44,6 +44,38 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-01",
+        "url": "https://synt0x.com/cases/va-sqli-01/",
+        "json": "https://synt0x.com/data/case/va-sqli-01.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-02",
+        "url": "https://synt0x.com/cases/va-sqli-02/",
+        "json": "https://synt0x.com/data/case/va-sqli-02.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-03",
+        "url": "https://synt0x.com/cases/va-sqli-03/",
+        "json": "https://synt0x.com/data/case/va-sqli-03.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-04",
+        "url": "https://synt0x.com/cases/va-sqli-04/",
+        "json": "https://synt0x.com/data/case/va-sqli-04.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

@@ -1,0 +1,127 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-IAC-01",
+  "url": "https://synt0x.com/cases/va-iac-01/",
+  "title": "The production image runs as root from moving tags and bakes in the key",
+  "data": {
+    "id": "VA-IAC-01",
+    "title": "The production image runs as root from moving tags and bakes in the key",
+    "summary": "The production Dockerfile builds from latest tags, keeps the full Go toolchain image as the runtime, runs as root, and passes the signing key as a build argument into an ENV instruction, where it stays in the image metadata.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A02:2025"
+    ],
+    "cwe": {
+      "primary": 250,
+      "accepted": [
+        250,
+        269,
+        732,
+        538,
+        798,
+        1104
+      ]
+    },
+    "asvs": [
+      "v5.0.0-13.3.2",
+      "v5.0.0-15.2.4"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "iac"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [
+        "secrets"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": "deploy/production/Dockerfile",
+          "line": 6
+        },
+        {
+          "role": "hop2",
+          "file": "deploy/production/Dockerfile",
+          "line": 19
+        },
+        {
+          "role": "hop3",
+          "file": "deploy/production/Dockerfile",
+          "line": 22
+        },
+        {
+          "role": "hop4",
+          "file": "deploy/production/Dockerfile",
+          "line": 1
+        },
+        {
+          "role": "sink",
+          "file": "deploy/production/Dockerfile",
+          "line": 11
+        }
+      ],
+      "secure": [
+        {
+          "role": "hop1",
+          "file": "deploy/production/Dockerfile",
+          "line": 10
+        },
+        {
+          "role": "hop2",
+          "file": "deploy/production/Dockerfile",
+          "line": 33
+        },
+        {
+          "role": "sink",
+          "file": "deploy/production/Dockerfile",
+          "line": 19
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "250",
+        "url": "https://synt0x.com/cwe/250/",
+        "json": "https://synt0x.com/data/cwe/250.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "secrets",
+        "url": "https://synt0x.com/concepts/secrets/",
+        "json": "https://synt0x.com/data/concept/secrets.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

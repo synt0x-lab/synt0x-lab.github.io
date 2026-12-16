@@ -12,6 +12,39 @@
   },
   "links": {
     "to": [],
-    "from": []
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-EXC-01",
+        "url": "https://synt0x.com/cases/va-exc-01/",
+        "json": "https://synt0x.com/data/case/va-exc-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-EXC-02",
+        "url": "https://synt0x.com/cases/va-exc-02/",
+        "json": "https://synt0x.com/data/case/va-exc-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-EXC-03",
+        "url": "https://synt0x.com/cases/va-exc-03/",
+        "json": "https://synt0x.com/data/case/va-exc-03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-REDOS-01",
+        "url": "https://synt0x.com/cases/va-redos-01/",
+        "json": "https://synt0x.com/data/case/va-redos-01.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ]
   }
 }

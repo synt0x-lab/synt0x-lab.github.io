@@ -1,0 +1,325 @@
+{
+  "entity": "case",
+  "schema": "https://synt0x.com/data/schema/case.v1.json",
+  "count": 53,
+  "items": [
+    {
+      "id": "VA-AUDIT-01",
+      "title": "Role changes are not recorded in the audit log",
+      "url": "https://synt0x.com/cases/va-audit-01/",
+      "json": "https://synt0x.com/data/case/va-audit-01.json"
+    },
+    {
+      "id": "VA-AUDIT-02",
+      "title": "Credentials in the access log",
+      "url": "https://synt0x.com/cases/va-audit-02/",
+      "json": "https://synt0x.com/data/case/va-audit-02.json"
+    },
+    {
+      "id": "VA-AUDIT-03",
+      "title": "The whole user record is passed to the sign-in log (trap)",
+      "url": "https://synt0x.com/cases/va-audit-03/",
+      "json": "https://synt0x.com/data/case/va-audit-03.json"
+    },
+    {
+      "id": "VA-AUTH-01",
+      "title": "Account enumeration through sign-in messages",
+      "url": "https://synt0x.com/cases/va-auth-01/",
+      "json": "https://synt0x.com/data/case/va-auth-01.json"
+    },
+    {
+      "id": "VA-AUTH-02",
+      "title": "Session fixation at sign-in",
+      "url": "https://synt0x.com/cases/va-auth-02/",
+      "json": "https://synt0x.com/data/case/va-auth-02.json"
+    },
+    {
+      "id": "VA-AUTH-03",
+      "title": "The API token key function ignores the algorithm (trap)",
+      "url": "https://synt0x.com/cases/va-auth-03/",
+      "json": "https://synt0x.com/data/case/va-auth-03.json"
+    },
+    {
+      "id": "VA-CI-01",
+      "title": "Script injection in the issue triage workflow",
+      "url": "https://synt0x.com/cases/va-ci-01/",
+      "json": "https://synt0x.com/data/case/va-ci-01.json"
+    },
+    {
+      "id": "VA-CI-02",
+      "title": "The pull request check runs fork code with a write token",
+      "url": "https://synt0x.com/cases/va-ci-02/",
+      "json": "https://synt0x.com/data/case/va-ci-02.json"
+    },
+    {
+      "id": "VA-CI-03",
+      "title": "The lint workflow pipes an install script from a branch into a shell",
+      "url": "https://synt0x.com/cases/va-ci-03/",
+      "json": "https://synt0x.com/data/case/va-ci-03.json"
+    },
+    {
+      "id": "VA-CORS-01",
+      "title": "CORS reflects any origin with credentials",
+      "url": "https://synt0x.com/cases/va-cors-01/",
+      "json": "https://synt0x.com/data/case/va-cors-01.json"
+    },
+    {
+      "id": "VA-CRYPT-01",
+      "title": "Passwords are stored as unsalted SHA-256",
+      "url": "https://synt0x.com/cases/va-crypt-01/",
+      "json": "https://synt0x.com/data/case/va-crypt-01.json"
+    },
+    {
+      "id": "VA-CRYPT-02",
+      "title": "Predictable password-reset codes",
+      "url": "https://synt0x.com/cases/va-crypt-02/",
+      "json": "https://synt0x.com/data/case/va-crypt-02.json"
+    },
+    {
+      "id": "VA-CRYPT-03",
+      "title": "Webhook deliveries do not verify TLS certificates",
+      "url": "https://synt0x.com/cases/va-crypt-03/",
+      "json": "https://synt0x.com/data/case/va-crypt-03.json"
+    },
+    {
+      "id": "VA-CRYPT-04",
+      "title": "MD5 as an HTTP cache validator (trap)",
+      "url": "https://synt0x.com/cases/va-crypt-04/",
+      "json": "https://synt0x.com/data/case/va-crypt-04.json"
+    },
+    {
+      "id": "VA-CRYPT-05",
+      "title": "Ticket references from math/rand (trap)",
+      "url": "https://synt0x.com/cases/va-crypt-05/",
+      "json": "https://synt0x.com/data/case/va-crypt-05.json"
+    },
+    {
+      "id": "VA-CSRF-01",
+      "title": "A GET link cancels tickets",
+      "url": "https://synt0x.com/cases/va-csrf-01/",
+      "json": "https://synt0x.com/data/case/va-csrf-01.json"
+    },
+    {
+      "id": "VA-DEP-01",
+      "title": "A jwt release with unbounded header parsing",
+      "url": "https://synt0x.com/cases/va-dep-01/",
+      "json": "https://synt0x.com/data/case/va-dep-01.json"
+    },
+    {
+      "id": "VA-DEP-02",
+      "title": "An x/oauth2 release with an advisory in an unused package (trap)",
+      "url": "https://synt0x.com/cases/va-dep-02/",
+      "json": "https://synt0x.com/data/case/va-dep-02.json"
+    },
+    {
+      "id": "VA-DEP-03",
+      "title": "An old go-jose release under the OIDC sign-in",
+      "url": "https://synt0x.com/cases/va-dep-03/",
+      "json": "https://synt0x.com/data/case/va-dep-03.json"
+    },
+    {
+      "id": "VA-DESER-01",
+      "title": "An organization backup can carry account records",
+      "url": "https://synt0x.com/cases/va-deser-01/",
+      "json": "https://synt0x.com/data/case/va-deser-01.json"
+    },
+    {
+      "id": "VA-EXC-01",
+      "title": "A broken preview token shows unpublished events",
+      "url": "https://synt0x.com/cases/va-exc-01/",
+      "json": "https://synt0x.com/data/case/va-exc-01.json"
+    },
+    {
+      "id": "VA-EXC-02",
+      "title": "Internal error details in API responses",
+      "url": "https://synt0x.com/cases/va-exc-02/",
+      "json": "https://synt0x.com/data/case/va-exc-02.json"
+    },
+    {
+      "id": "VA-EXC-03",
+      "title": "The CSV event import reads uploads of any size into memory",
+      "url": "https://synt0x.com/cases/va-exc-03/",
+      "json": "https://synt0x.com/data/case/va-exc-03.json"
+    },
+    {
+      "id": "VA-IAC-01",
+      "title": "The production image runs as root from moving tags and bakes in the key",
+      "url": "https://synt0x.com/cases/va-iac-01/",
+      "json": "https://synt0x.com/data/case/va-iac-01.json"
+    },
+    {
+      "id": "VA-IAC-02",
+      "title": "The production Compose file runs the app privileged and exposes the database",
+      "url": "https://synt0x.com/cases/va-iac-02/",
+      "json": "https://synt0x.com/data/case/va-iac-02.json"
+    },
+    {
+      "id": "VA-IDOR-01",
+      "title": "Any user can read any ticket by its ID",
+      "url": "https://synt0x.com/cases/va-idor-01/",
+      "json": "https://synt0x.com/data/case/va-idor-01.json"
+    },
+    {
+      "id": "VA-INTEG-01",
+      "title": "Unsigned payment notifications are accepted",
+      "url": "https://synt0x.com/cases/va-integ-01/",
+      "json": "https://synt0x.com/data/case/va-integ-01.json"
+    },
+    {
+      "id": "VA-INTEG-02",
+      "title": "Entry codes are checked by a helper that hides the comparison (trap)",
+      "url": "https://synt0x.com/cases/va-integ-02/",
+      "json": "https://synt0x.com/data/case/va-integ-02.json"
+    },
+    {
+      "id": "VA-JWT-02",
+      "title": "SSO ID tokens for any application are accepted as API tokens",
+      "url": "https://synt0x.com/cases/va-jwt-02/",
+      "json": "https://synt0x.com/data/case/va-jwt-02.json"
+    },
+    {
+      "id": "VA-LOGIC-01",
+      "title": "Tickets are paid whatever amount was charged",
+      "url": "https://synt0x.com/cases/va-logic-01/",
+      "json": "https://synt0x.com/data/case/va-logic-01.json"
+    },
+    {
+      "id": "VA-MASS-01",
+      "title": "Users can make themselves platform administrators",
+      "url": "https://synt0x.com/cases/va-mass-01/",
+      "json": "https://synt0x.com/data/case/va-mass-01.json"
+    },
+    {
+      "id": "VA-MISC-01",
+      "title": "Runtime profiles and metrics on the public listener",
+      "url": "https://synt0x.com/cases/va-misc-01/",
+      "json": "https://synt0x.com/data/case/va-misc-01.json"
+    },
+    {
+      "id": "VA-MISC-02",
+      "title": "Session cookie without HttpOnly and Secure",
+      "url": "https://synt0x.com/cases/va-misc-02/",
+      "json": "https://synt0x.com/data/case/va-misc-02.json"
+    },
+    {
+      "id": "VA-MISC-05",
+      "title": "Runtime profiles on a separate loopback listener (trap)",
+      "url": "https://synt0x.com/cases/va-misc-05/",
+      "json": "https://synt0x.com/data/case/va-misc-05.json"
+    },
+    {
+      "id": "VA-RACE-01",
+      "title": "The last seat can be sold more than once",
+      "url": "https://synt0x.com/cases/va-race-01/",
+      "json": "https://synt0x.com/data/case/va-race-01.json"
+    },
+    {
+      "id": "VA-RACE-02",
+      "title": "Limited coupons counted in memory without synchronization",
+      "url": "https://synt0x.com/cases/va-race-02/",
+      "json": "https://synt0x.com/data/case/va-race-02.json"
+    },
+    {
+      "id": "VA-RACE-03",
+      "title": "Check-in reads the status before it changes it (trap)",
+      "url": "https://synt0x.com/cases/va-race-03/",
+      "json": "https://synt0x.com/data/case/va-race-03.json"
+    },
+    {
+      "id": "VA-REDOS-01",
+      "title": "Nested quantifiers in the slug pattern (trap)",
+      "url": "https://synt0x.com/cases/va-redos-01/",
+      "json": "https://synt0x.com/data/case/va-redos-01.json"
+    },
+    {
+      "id": "VA-SECRET-01",
+      "title": "API token signing key in the source code",
+      "url": "https://synt0x.com/cases/va-secret-01/",
+      "json": "https://synt0x.com/data/case/va-secret-01.json"
+    },
+    {
+      "id": "VA-SECRET-02",
+      "title": "Production secrets remain in the Git history",
+      "url": "https://synt0x.com/cases/va-secret-02/",
+      "json": "https://synt0x.com/data/case/va-secret-02.json"
+    },
+    {
+      "id": "VA-SECRET-03",
+      "title": "Signing key in a test fixture (trap)",
+      "url": "https://synt0x.com/cases/va-secret-03/",
+      "json": "https://synt0x.com/data/case/va-secret-03.json"
+    },
+    {
+      "id": "VA-SQLI-01",
+      "title": "SQL injection in the event search",
+      "url": "https://synt0x.com/cases/va-sqli-01/",
+      "json": "https://synt0x.com/data/case/va-sqli-01.json"
+    },
+    {
+      "id": "VA-SQLI-02",
+      "title": "SQL injection through the attendee list's sort parameter",
+      "url": "https://synt0x.com/cases/va-sqli-02/",
+      "json": "https://synt0x.com/data/case/va-sqli-02.json"
+    },
+    {
+      "id": "VA-SQLI-03",
+      "title": "Second-order SQL injection through the organization name",
+      "url": "https://synt0x.com/cases/va-sqli-03/",
+      "json": "https://synt0x.com/data/case/va-sqli-03.json"
+    },
+    {
+      "id": "VA-SQLI-04",
+      "title": "ORDER BY built with fmt.Sprintf from an allowlist (trap)",
+      "url": "https://synt0x.com/cases/va-sqli-04/",
+      "json": "https://synt0x.com/data/case/va-sqli-04.json"
+    },
+    {
+      "id": "VA-SSRF-01",
+      "title": "Server-side request forgery in the event import",
+      "url": "https://synt0x.com/cases/va-ssrf-01/",
+      "json": "https://synt0x.com/data/case/va-ssrf-01.json"
+    },
+    {
+      "id": "VA-SSRF-02",
+      "title": "Webhook deliveries follow redirects into the internal network",
+      "url": "https://synt0x.com/cases/va-ssrf-02/",
+      "json": "https://synt0x.com/data/case/va-ssrf-02.json"
+    },
+    {
+      "id": "VA-SSRF-03",
+      "title": "Partner feeds are fetched by a name from the request (trap)",
+      "url": "https://synt0x.com/cases/va-ssrf-03/",
+      "json": "https://synt0x.com/data/case/va-ssrf-03.json"
+    },
+    {
+      "id": "VA-SSTI-01",
+      "title": "Confirmation templates can call into the data layer",
+      "url": "https://synt0x.com/cases/va-ssti-01/",
+      "json": "https://synt0x.com/data/case/va-ssti-01.json"
+    },
+    {
+      "id": "VA-TRAV-01",
+      "title": "Path traversal in the slide download",
+      "url": "https://synt0x.com/cases/va-trav-01/",
+      "json": "https://synt0x.com/data/case/va-trav-01.json"
+    },
+    {
+      "id": "VA-TRAV-03",
+      "title": "Upload with a user-chosen file name through os.Root (trap)",
+      "url": "https://synt0x.com/cases/va-trav-03/",
+      "json": "https://synt0x.com/data/case/va-trav-03.json"
+    },
+    {
+      "id": "VA-XSS-01",
+      "title": "Stored HTML injection on the public event page",
+      "url": "https://synt0x.com/cases/va-xss-01/",
+      "json": "https://synt0x.com/data/case/va-xss-01.json"
+    },
+    {
+      "id": "VA-XSS-02",
+      "title": "Stored XSS through the speaker bio in the web app",
+      "url": "https://synt0x.com/cases/va-xss-02/",
+      "json": "https://synt0x.com/data/case/va-xss-02.json"
+    }
+  ]
+}

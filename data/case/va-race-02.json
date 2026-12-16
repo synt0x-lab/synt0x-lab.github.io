@@ -1,0 +1,105 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-RACE-02",
+  "url": "https://synt0x.com/cases/va-race-02/",
+  "title": "Limited coupons counted in memory without synchronization",
+  "data": {
+    "id": "VA-RACE-02",
+    "title": "Limited coupons counted in memory without synchronization",
+    "summary": "Uses of a limited coupon are counted in an in-memory integer that is read when the order starts and incremented after the ticket is stored, without a lock, so parallel orders all pass the check and a coupon for three gives many free tickets.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A06:2025"
+    ],
+    "cwe": {
+      "primary": 362,
+      "accepted": [
+        362,
+        367,
+        820,
+        821,
+        366
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.4.1",
+      "v5.0.0-15.4.2",
+      "v5.0.0-2.3.2"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/events/{eventId}/tickets",
+      "param": {
+        "in": "body",
+        "name": "coupon"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/tickets/redemptions.go",
+          "line": 34
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/redemptions.go",
+          "line": 39
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/tickets/redemptions.go",
+          "line": 18
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/redemptions.go",
+          "line": 27
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "362",
+        "url": "https://synt0x.com/cwe/362/",
+        "json": "https://synt0x.com/data/cwe/362.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A06:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a06/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a06.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

@@ -517,6 +517,324 @@
       "url": "/owasp/api-2023/api9/"
     },
     {
+      "id": "VA-AUDIT-01",
+      "entity": "case",
+      "title": "Role changes are not recorded in the audit log",
+      "url": "/cases/va-audit-01/"
+    },
+    {
+      "id": "VA-AUDIT-02",
+      "entity": "case",
+      "title": "Credentials in the access log",
+      "url": "/cases/va-audit-02/"
+    },
+    {
+      "id": "VA-AUDIT-03",
+      "entity": "case",
+      "title": "The whole user record is passed to the sign-in log (trap)",
+      "url": "/cases/va-audit-03/"
+    },
+    {
+      "id": "VA-AUTH-01",
+      "entity": "case",
+      "title": "Account enumeration through sign-in messages",
+      "url": "/cases/va-auth-01/"
+    },
+    {
+      "id": "VA-AUTH-02",
+      "entity": "case",
+      "title": "Session fixation at sign-in",
+      "url": "/cases/va-auth-02/"
+    },
+    {
+      "id": "VA-AUTH-03",
+      "entity": "case",
+      "title": "The API token key function ignores the algorithm (trap)",
+      "url": "/cases/va-auth-03/"
+    },
+    {
+      "id": "VA-CI-01",
+      "entity": "case",
+      "title": "Script injection in the issue triage workflow",
+      "url": "/cases/va-ci-01/"
+    },
+    {
+      "id": "VA-CI-02",
+      "entity": "case",
+      "title": "The pull request check runs fork code with a write token",
+      "url": "/cases/va-ci-02/"
+    },
+    {
+      "id": "VA-CI-03",
+      "entity": "case",
+      "title": "The lint workflow pipes an install script from a branch into a shell",
+      "url": "/cases/va-ci-03/"
+    },
+    {
+      "id": "VA-CORS-01",
+      "entity": "case",
+      "title": "CORS reflects any origin with credentials",
+      "url": "/cases/va-cors-01/"
+    },
+    {
+      "id": "VA-CRYPT-01",
+      "entity": "case",
+      "title": "Passwords are stored as unsalted SHA-256",
+      "url": "/cases/va-crypt-01/"
+    },
+    {
+      "id": "VA-CRYPT-02",
+      "entity": "case",
+      "title": "Predictable password-reset codes",
+      "url": "/cases/va-crypt-02/"
+    },
+    {
+      "id": "VA-CRYPT-03",
+      "entity": "case",
+      "title": "Webhook deliveries do not verify TLS certificates",
+      "url": "/cases/va-crypt-03/"
+    },
+    {
+      "id": "VA-CRYPT-04",
+      "entity": "case",
+      "title": "MD5 as an HTTP cache validator (trap)",
+      "url": "/cases/va-crypt-04/"
+    },
+    {
+      "id": "VA-CRYPT-05",
+      "entity": "case",
+      "title": "Ticket references from math/rand (trap)",
+      "url": "/cases/va-crypt-05/"
+    },
+    {
+      "id": "VA-CSRF-01",
+      "entity": "case",
+      "title": "A GET link cancels tickets",
+      "url": "/cases/va-csrf-01/"
+    },
+    {
+      "id": "VA-DEP-01",
+      "entity": "case",
+      "title": "A jwt release with unbounded header parsing",
+      "url": "/cases/va-dep-01/"
+    },
+    {
+      "id": "VA-DEP-02",
+      "entity": "case",
+      "title": "An x/oauth2 release with an advisory in an unused package (trap)",
+      "url": "/cases/va-dep-02/"
+    },
+    {
+      "id": "VA-DEP-03",
+      "entity": "case",
+      "title": "An old go-jose release under the OIDC sign-in",
+      "url": "/cases/va-dep-03/"
+    },
+    {
+      "id": "VA-DESER-01",
+      "entity": "case",
+      "title": "An organization backup can carry account records",
+      "url": "/cases/va-deser-01/"
+    },
+    {
+      "id": "VA-EXC-01",
+      "entity": "case",
+      "title": "A broken preview token shows unpublished events",
+      "url": "/cases/va-exc-01/"
+    },
+    {
+      "id": "VA-EXC-02",
+      "entity": "case",
+      "title": "Internal error details in API responses",
+      "url": "/cases/va-exc-02/"
+    },
+    {
+      "id": "VA-EXC-03",
+      "entity": "case",
+      "title": "The CSV event import reads uploads of any size into memory",
+      "url": "/cases/va-exc-03/"
+    },
+    {
+      "id": "VA-IAC-01",
+      "entity": "case",
+      "title": "The production image runs as root from moving tags and bakes in the key",
+      "url": "/cases/va-iac-01/"
+    },
+    {
+      "id": "VA-IAC-02",
+      "entity": "case",
+      "title": "The production Compose file runs the app privileged and exposes the database",
+      "url": "/cases/va-iac-02/"
+    },
+    {
+      "id": "VA-IDOR-01",
+      "entity": "case",
+      "title": "Any user can read any ticket by its ID",
+      "url": "/cases/va-idor-01/"
+    },
+    {
+      "id": "VA-INTEG-01",
+      "entity": "case",
+      "title": "Unsigned payment notifications are accepted",
+      "url": "/cases/va-integ-01/"
+    },
+    {
+      "id": "VA-INTEG-02",
+      "entity": "case",
+      "title": "Entry codes are checked by a helper that hides the comparison (trap)",
+      "url": "/cases/va-integ-02/"
+    },
+    {
+      "id": "VA-JWT-02",
+      "entity": "case",
+      "title": "SSO ID tokens for any application are accepted as API tokens",
+      "url": "/cases/va-jwt-02/"
+    },
+    {
+      "id": "VA-LOGIC-01",
+      "entity": "case",
+      "title": "Tickets are paid whatever amount was charged",
+      "url": "/cases/va-logic-01/"
+    },
+    {
+      "id": "VA-MASS-01",
+      "entity": "case",
+      "title": "Users can make themselves platform administrators",
+      "url": "/cases/va-mass-01/"
+    },
+    {
+      "id": "VA-MISC-01",
+      "entity": "case",
+      "title": "Runtime profiles and metrics on the public listener",
+      "url": "/cases/va-misc-01/"
+    },
+    {
+      "id": "VA-MISC-02",
+      "entity": "case",
+      "title": "Session cookie without HttpOnly and Secure",
+      "url": "/cases/va-misc-02/"
+    },
+    {
+      "id": "VA-MISC-05",
+      "entity": "case",
+      "title": "Runtime profiles on a separate loopback listener (trap)",
+      "url": "/cases/va-misc-05/"
+    },
+    {
+      "id": "VA-RACE-01",
+      "entity": "case",
+      "title": "The last seat can be sold more than once",
+      "url": "/cases/va-race-01/"
+    },
+    {
+      "id": "VA-RACE-02",
+      "entity": "case",
+      "title": "Limited coupons counted in memory without synchronization",
+      "url": "/cases/va-race-02/"
+    },
+    {
+      "id": "VA-RACE-03",
+      "entity": "case",
+      "title": "Check-in reads the status before it changes it (trap)",
+      "url": "/cases/va-race-03/"
+    },
+    {
+      "id": "VA-REDOS-01",
+      "entity": "case",
+      "title": "Nested quantifiers in the slug pattern (trap)",
+      "url": "/cases/va-redos-01/"
+    },
+    {
+      "id": "VA-SECRET-01",
+      "entity": "case",
+      "title": "API token signing key in the source code",
+      "url": "/cases/va-secret-01/"
+    },
+    {
+      "id": "VA-SECRET-02",
+      "entity": "case",
+      "title": "Production secrets remain in the Git history",
+      "url": "/cases/va-secret-02/"
+    },
+    {
+      "id": "VA-SECRET-03",
+      "entity": "case",
+      "title": "Signing key in a test fixture (trap)",
+      "url": "/cases/va-secret-03/"
+    },
+    {
+      "id": "VA-SQLI-01",
+      "entity": "case",
+      "title": "SQL injection in the event search",
+      "url": "/cases/va-sqli-01/"
+    },
+    {
+      "id": "VA-SQLI-02",
+      "entity": "case",
+      "title": "SQL injection through the attendee list's sort parameter",
+      "url": "/cases/va-sqli-02/"
+    },
+    {
+      "id": "VA-SQLI-03",
+      "entity": "case",
+      "title": "Second-order SQL injection through the organization name",
+      "url": "/cases/va-sqli-03/"
+    },
+    {
+      "id": "VA-SQLI-04",
+      "entity": "case",
+      "title": "ORDER BY built with fmt.Sprintf from an allowlist (trap)",
+      "url": "/cases/va-sqli-04/"
+    },
+    {
+      "id": "VA-SSRF-01",
+      "entity": "case",
+      "title": "Server-side request forgery in the event import",
+      "url": "/cases/va-ssrf-01/"
+    },
+    {
+      "id": "VA-SSRF-02",
+      "entity": "case",
+      "title": "Webhook deliveries follow redirects into the internal network",
+      "url": "/cases/va-ssrf-02/"
+    },
+    {
+      "id": "VA-SSRF-03",
+      "entity": "case",
+      "title": "Partner feeds are fetched by a name from the request (trap)",
+      "url": "/cases/va-ssrf-03/"
+    },
+    {
+      "id": "VA-SSTI-01",
+      "entity": "case",
+      "title": "Confirmation templates can call into the data layer",
+      "url": "/cases/va-ssti-01/"
+    },
+    {
+      "id": "VA-TRAV-01",
+      "entity": "case",
+      "title": "Path traversal in the slide download",
+      "url": "/cases/va-trav-01/"
+    },
+    {
+      "id": "VA-TRAV-03",
+      "entity": "case",
+      "title": "Upload with a user-chosen file name through os.Root (trap)",
+      "url": "/cases/va-trav-03/"
+    },
+    {
+      "id": "VA-XSS-01",
+      "entity": "case",
+      "title": "Stored HTML injection on the public event page",
+      "url": "/cases/va-xss-01/"
+    },
+    {
+      "id": "VA-XSS-02",
+      "entity": "case",
+      "title": "Stored XSS through the speaker bio in the web app",
+      "url": "/cases/va-xss-02/"
+    },
+    {
       "id": "CWE-22",
       "entity": "cwe",
       "title": "CWE-22",
@@ -541,6 +859,36 @@
       "url": "/cwe/89/"
     },
     {
+      "id": "CWE-94",
+      "entity": "cwe",
+      "title": "CWE-94",
+      "url": "/cwe/94/"
+    },
+    {
+      "id": "CWE-204",
+      "entity": "cwe",
+      "title": "CWE-204",
+      "url": "/cwe/204/"
+    },
+    {
+      "id": "CWE-208",
+      "entity": "cwe",
+      "title": "CWE-208",
+      "url": "/cwe/208/"
+    },
+    {
+      "id": "CWE-209",
+      "entity": "cwe",
+      "title": "CWE-209",
+      "url": "/cwe/209/"
+    },
+    {
+      "id": "CWE-250",
+      "entity": "cwe",
+      "title": "CWE-250",
+      "url": "/cwe/250/"
+    },
+    {
       "id": "CWE-260",
       "entity": "cwe",
       "title": "CWE-260",
@@ -551,6 +899,12 @@
       "entity": "cwe",
       "title": "CWE-285",
       "url": "/cwe/285/"
+    },
+    {
+      "id": "CWE-287",
+      "entity": "cwe",
+      "title": "CWE-287",
+      "url": "/cwe/287/"
     },
     {
       "id": "CWE-295",
@@ -583,6 +937,18 @@
       "url": "/cwe/327/"
     },
     {
+      "id": "CWE-338",
+      "entity": "cwe",
+      "title": "CWE-338",
+      "url": "/cwe/338/"
+    },
+    {
+      "id": "CWE-345",
+      "entity": "cwe",
+      "title": "CWE-345",
+      "url": "/cwe/345/"
+    },
+    {
       "id": "CWE-347",
       "entity": "cwe",
       "title": "CWE-347",
@@ -595,16 +961,46 @@
       "url": "/cwe/352/"
     },
     {
+      "id": "CWE-362",
+      "entity": "cwe",
+      "title": "CWE-362",
+      "url": "/cwe/362/"
+    },
+    {
       "id": "CWE-384",
       "entity": "cwe",
       "title": "CWE-384",
       "url": "/cwe/384/"
     },
     {
+      "id": "CWE-472",
+      "entity": "cwe",
+      "title": "CWE-472",
+      "url": "/cwe/472/"
+    },
+    {
+      "id": "CWE-489",
+      "entity": "cwe",
+      "title": "CWE-489",
+      "url": "/cwe/489/"
+    },
+    {
+      "id": "CWE-494",
+      "entity": "cwe",
+      "title": "CWE-494",
+      "url": "/cwe/494/"
+    },
+    {
       "id": "CWE-502",
       "entity": "cwe",
       "title": "CWE-502",
       "url": "/cwe/502/"
+    },
+    {
+      "id": "CWE-532",
+      "entity": "cwe",
+      "title": "CWE-532",
+      "url": "/cwe/532/"
     },
     {
       "id": "CWE-598",
@@ -631,6 +1027,12 @@
       "url": "/cwe/614/"
     },
     {
+      "id": "CWE-636",
+      "entity": "cwe",
+      "title": "CWE-636",
+      "url": "/cwe/636/"
+    },
+    {
       "id": "CWE-639",
       "entity": "cwe",
       "title": "CWE-639",
@@ -643,10 +1045,28 @@
       "url": "/cwe/759/"
     },
     {
+      "id": "CWE-770",
+      "entity": "cwe",
+      "title": "CWE-770",
+      "url": "/cwe/770/"
+    },
+    {
+      "id": "CWE-778",
+      "entity": "cwe",
+      "title": "CWE-778",
+      "url": "/cwe/778/"
+    },
+    {
       "id": "CWE-798",
       "entity": "cwe",
       "title": "CWE-798",
       "url": "/cwe/798/"
+    },
+    {
+      "id": "CWE-829",
+      "entity": "cwe",
+      "title": "CWE-829",
+      "url": "/cwe/829/"
     },
     {
       "id": "CWE-862",
@@ -725,6 +1145,12 @@
       "entity": "cwe",
       "title": "CWE-1329",
       "url": "/cwe/1329/"
+    },
+    {
+      "id": "CWE-1333",
+      "entity": "cwe",
+      "title": "CWE-1333",
+      "url": "/cwe/1333/"
     },
     {
       "id": "CWE-1336",

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUTH-02",
+  "url": "https://synt0x.com/cases/va-auth-02/",
+  "title": "Session fixation at sign-in",
+  "data": {
+    "id": "VA-AUTH-02",
+    "title": "Session fixation at sign-in",
+    "summary": "Sign-in keeps the session ID that the browser already sends, so an attacker who plants a session cookie is signed in as the victim once the victim signs in.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A07:2025"
+    ],
+    "cwe": {
+      "primary": 384,
+      "accepted": [
+        384,
+        287
+      ]
+    },
+    "asvs": [
+      "v5.0.0-7.2.4"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "dast",
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/session",
+      "param": {
+        "in": "cookie",
+        "name": "session"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "session",
+        "cookies"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/auth/sessionid.go",
+          "line": 9
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/sessionid.go",
+          "line": 10
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/auth/sessionid.go",
+          "line": 10
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/sessionid.go",
+          "line": 15
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "384",
+        "url": "https://synt0x.com/cwe/384/",
+        "json": "https://synt0x.com/data/cwe/384.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

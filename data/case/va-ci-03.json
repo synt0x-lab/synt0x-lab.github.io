@@ -1,0 +1,84 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CI-03",
+  "url": "https://synt0x.com/cases/va-ci-03/",
+  "title": "The lint workflow pipes an install script from a branch into a shell",
+  "data": {
+    "id": "VA-CI-03",
+    "title": "The lint workflow pipes an install script from a branch into a shell",
+    "summary": "The lint workflow installs golangci-lint by downloading install.sh from the tool's default branch and piping it straight into sh, without a pinned version or any checksum.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 494,
+      "accepted": [
+        494,
+        829,
+        353
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.2.4"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "ci",
+      "iac"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": ".github/workflows/lint.yml",
+          "line": 23
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": ".github/workflows/lint.yml",
+          "line": 24
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "494",
+        "url": "https://synt0x.com/cwe/494/",
+        "json": "https://synt0x.com/data/cwe/494.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

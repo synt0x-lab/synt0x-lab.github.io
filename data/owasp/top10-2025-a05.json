@@ -28,6 +28,62 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-01",
+        "url": "https://synt0x.com/cases/va-sqli-01/",
+        "json": "https://synt0x.com/data/case/va-sqli-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-02",
+        "url": "https://synt0x.com/cases/va-sqli-02/",
+        "json": "https://synt0x.com/data/case/va-sqli-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-03",
+        "url": "https://synt0x.com/cases/va-sqli-03/",
+        "json": "https://synt0x.com/data/case/va-sqli-03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SQLI-04",
+        "url": "https://synt0x.com/cases/va-sqli-04/",
+        "json": "https://synt0x.com/data/case/va-sqli-04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSTI-01",
+        "url": "https://synt0x.com/cases/va-ssti-01/",
+        "json": "https://synt0x.com/data/case/va-ssti-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-XSS-01",
+        "url": "https://synt0x.com/cases/va-xss-01/",
+        "json": "https://synt0x.com/data/case/va-xss-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-XSS-02",
+        "url": "https://synt0x.com/cases/va-xss-02/",
+        "json": "https://synt0x.com/data/case/va-xss-02.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-INTEG-01",
+  "url": "https://synt0x.com/cases/va-integ-01/",
+  "title": "Unsigned payment notifications are accepted",
+  "data": {
+    "id": "VA-INTEG-01",
+    "title": "Unsigned payment notifications are accepted",
+    "summary": "The payment notification endpoint skips the signature check when the X-Signature header is missing, so anyone can mark a ticket as paid.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A08:2025"
+    ],
+    "cwe": {
+      "primary": 345,
+      "accepted": [
+        345,
+        347,
+        290,
+        287
+      ]
+    },
+    "asvs": [
+      "v5.0.0-4.1.5"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "sast",
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/payments/notify",
+      "param": {
+        "in": "header",
+        "name": "X-Signature"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/signature.go",
+          "line": 12
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/tickets/signature.go",
+          "line": 19
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "345",
+        "url": "https://synt0x.com/cwe/345/",
+        "json": "https://synt0x.com/data/cwe/345.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUTH-01",
+  "url": "https://synt0x.com/cases/va-auth-01/",
+  "title": "Account enumeration through sign-in messages",
+  "data": {
+    "id": "VA-AUTH-01",
+    "title": "Account enumeration through sign-in messages",
+    "summary": "A failed sign-in says whether the e-mail address has an account, so anyone can check which addresses are registered.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A07:2025"
+    ],
+    "cwe": {
+      "primary": 204,
+      "accepted": [
+        204,
+        203,
+        200
+      ]
+    },
+    "asvs": [
+      "v5.0.0-6.3.8"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "dast",
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/session",
+      "param": {
+        "in": "body",
+        "name": "email"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/auth/reject.go",
+          "line": 13
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/reject.go",
+          "line": 12
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "204",
+        "url": "https://synt0x.com/cwe/204/",
+        "json": "https://synt0x.com/data/cwe/204.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

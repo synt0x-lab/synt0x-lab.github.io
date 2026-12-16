@@ -20,6 +20,38 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-01",
+        "url": "https://synt0x.com/cases/va-auth-01/",
+        "json": "https://synt0x.com/data/case/va-auth-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-02",
+        "url": "https://synt0x.com/cases/va-auth-02/",
+        "json": "https://synt0x.com/data/case/va-auth-02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-03",
+        "url": "https://synt0x.com/cases/va-auth-03/",
+        "json": "https://synt0x.com/data/case/va-auth-03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-JWT-02",
+        "url": "https://synt0x.com/cases/va-jwt-02/",
+        "json": "https://synt0x.com/data/case/va-jwt-02.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

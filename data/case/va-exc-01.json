@@ -1,0 +1,104 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-EXC-01",
+  "url": "https://synt0x.com/cases/va-exc-01/",
+  "title": "A broken preview token shows unpublished events",
+  "data": {
+    "id": "VA-EXC-01",
+    "title": "A broken preview token shows unpublished events",
+    "summary": "The public event page hides drafts unless the request has a valid preview token, but when the token cannot be decoded the error is only logged and the page is shown, so any malformed token reveals every draft.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A10:2025"
+    ],
+    "cwe": {
+      "primary": 636,
+      "accepted": [
+        636,
+        755,
+        754,
+        280,
+        285
+      ]
+    },
+    "asvs": [
+      "v5.0.0-16.5.3"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "manual",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/e/{org}/{slug}",
+      "param": {
+        "in": "query",
+        "name": "preview"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/events/visible.go",
+          "line": 13
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/visible.go",
+          "line": 15
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/events/visible.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/visible.go",
+          "line": 16
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "636",
+        "url": "https://synt0x.com/cwe/636/",
+        "json": "https://synt0x.com/data/cwe/636.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A10:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a10/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a10.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

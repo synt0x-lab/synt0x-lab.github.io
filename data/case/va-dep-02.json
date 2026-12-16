@@ -1,0 +1,94 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-DEP-02",
+  "url": "https://synt0x.com/cases/va-dep-02/",
+  "title": "An x/oauth2 release with an advisory in an unused package (trap)",
+  "data": {
+    "id": "VA-DEP-02",
+    "title": "An x/oauth2 release with an advisory in an unused package (trap)",
+    "summary": "The tree requires golang.org/x/oauth2 v0.26.0, which is affected by GO-2025-3488; the advisory is in the package golang.org/x/oauth2/jws, which the program does not import, so module-level scanners report it and reachability analysis does not.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 1395,
+      "accepted": [
+        1395,
+        1104,
+        937
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sca"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [
+        "sca"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 12,
+          "module": "golang.org/x/oauth2"
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 13,
+          "module": "golang.org/x/oauth2"
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1395",
+        "url": "https://synt0x.com/cwe/1395/",
+        "json": "https://synt0x.com/data/cwe/1395.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

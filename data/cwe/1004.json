@@ -28,6 +28,14 @@
         "json": "https://synt0x.com/data/tool/security-headers-analyzer.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MISC-02",
+        "url": "https://synt0x.com/cases/va-misc-02/",
+        "json": "https://synt0x.com/data/case/va-misc-02.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

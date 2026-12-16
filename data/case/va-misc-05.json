@@ -1,0 +1,75 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-MISC-05",
+  "url": "https://synt0x.com/cases/va-misc-05/",
+  "title": "Runtime profiles on a separate loopback listener (trap)",
+  "data": {
+    "id": "VA-MISC-05",
+    "title": "Runtime profiles on a separate loopback listener (trap)",
+    "summary": "The application registers the net/http/pprof handlers, which scanners report as an exposed debug endpoint; but they live on a mux of their own, served only on a separate listener that must be a loopback address, and every request needs a platform administrator.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A02:2025"
+    ],
+    "cwe": {
+      "primary": 489,
+      "accepted": [
+        489,
+        215,
+        200
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast",
+      "dast"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/app/ops.go",
+          "line": 16
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/app/ops.go",
+          "line": 16
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "489",
+        "url": "https://synt0x.com/cwe/489/",
+        "json": "https://synt0x.com/data/cwe/489.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

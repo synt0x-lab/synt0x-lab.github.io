@@ -1,0 +1,102 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SSRF-03",
+  "url": "https://synt0x.com/cases/va-ssrf-03/",
+  "title": "Partner feeds are fetched by a name from the request (trap)",
+  "data": {
+    "id": "VA-SSRF-03",
+    "title": "Partner feeds are fetched by a name from the request (trap)",
+    "summary": "The partner feed import builds an internal URL from a name in the request, which looks like server-side request forgery; but the host is configured, the name must match a strict pattern and becomes one escaped path segment, and redirects are not followed.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 918,
+      "accepted": [
+        918,
+        22
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/events/import-partner",
+      "param": {
+        "in": "body",
+        "name": "feed"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "ssrf"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/events/partner.go",
+          "line": 33
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/partner.go",
+          "line": 48
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/events/partner.go",
+          "line": 33
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/partner.go",
+          "line": 48
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

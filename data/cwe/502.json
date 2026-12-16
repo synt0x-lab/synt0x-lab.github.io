@@ -14,6 +14,14 @@
     "to": [],
     "from": [
       {
+        "entity": "case",
+        "id": "VA-DESER-01",
+        "url": "https://synt0x.com/cases/va-deser-01/",
+        "json": "https://synt0x.com/data/case/va-deser-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
         "entity": "concept",
         "id": "deserialization",
         "url": "https://synt0x.com/concepts/deserialization/",

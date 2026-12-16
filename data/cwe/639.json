@@ -15,6 +15,21 @@
     "from": [
       {
         "entity": "writing",
+        "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+        "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+        "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+        "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+        "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a01-broken-access-control",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
@@ -26,6 +41,14 @@
         "id": "crack-the-interview-authorization-idor",
         "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-IDOR-01",
+        "url": "https://synt0x.com/cases/va-idor-01/",
+        "json": "https://synt0x.com/data/case/va-idor-01.json",
         "via": "meta",
         "field": "cwe"
       },

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SSRF-01",
+  "url": "https://synt0x.com/cases/va-ssrf-01/",
+  "title": "Server-side request forgery in the event import",
+  "data": {
+    "id": "VA-SSRF-01",
+    "title": "Server-side request forgery in the event import",
+    "summary": "Importing an event from a URL fetches any address, including internal services, and shows the beginning of the answer when it is not an event description.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 918,
+      "accepted": [
+        918
+      ]
+    },
+    "asvs": [
+      "v5.0.0-1.3.6"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/events/import",
+      "param": {
+        "in": "body",
+        "name": "url"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "ssrf"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/events/import.go",
+          "line": 41
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/fetch.go",
+          "line": 17
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/events/import.go",
+          "line": 41
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/fetch.go",
+          "line": 22
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

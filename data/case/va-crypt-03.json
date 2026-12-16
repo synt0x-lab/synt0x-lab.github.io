@@ -1,0 +1,85 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CRYPT-03",
+  "url": "https://synt0x.com/cases/va-crypt-03/",
+  "title": "Webhook deliveries do not verify TLS certificates",
+  "data": {
+    "id": "VA-CRYPT-03",
+    "title": "Webhook deliveries do not verify TLS certificates",
+    "summary": "The webhook client only verifies server certificates when an environment variable switches verification on, which is off by default, so deliveries go to anyone who can present any certificate on the network path.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A04:2025"
+    ],
+    "cwe": {
+      "primary": 295,
+      "accepted": [
+        295,
+        297,
+        599
+      ]
+    },
+    "asvs": [
+      "v5.0.0-12.3.2"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "sast"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [
+        "tls"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/webhooks/tls.go",
+          "line": 13
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/webhooks/tls.go",
+          "line": 10
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "295",
+        "url": "https://synt0x.com/cwe/295/",
+        "json": "https://synt0x.com/data/cwe/295.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

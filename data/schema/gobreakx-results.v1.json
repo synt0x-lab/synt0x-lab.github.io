@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://synt0x.com/schemas/gobreakx/results-1.json",
+  "title": "gobreakx scanner results (gobreakx-results-<version>-<date>.json, written by gbx-score)",
+  "description": "Scores of scanner runs against one gobreakx release, by the rules of MATCH-POLICY.md.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "gobreakx",
+    "date",
+    "matchPolicy",
+    "tools"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "gobreakx": {
+      "type": "object",
+      "required": [
+        "version",
+        "commit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string"
+        }
+      }
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "matchPolicy": {
+      "type": "string",
+      "description": "One-line summary; MATCH-POLICY.md in the ground truth is the full text."
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tool"
+      }
+    }
+  },
+  "$defs": {
+    "class": {
+      "enum": [
+        "sast",
+        "dast",
+        "sca",
+        "secret",
+        "iac",
+        "ci"
+      ]
+    },
+    "variantOrCombined": {
+      "enum": [
+        "vulnerable",
+        "secure",
+        "combined"
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "TP",
+        "FN",
+        "FP",
+        "TN",
+        "NA"
+      ]
+    },
+    "rate": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Null when the denominator is zero."
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "tp",
+        "fn",
+        "fp",
+        "tn",
+        "precision",
+        "recall",
+        "f1",
+        "fpr",
+        "youdenJ"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fn": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tn": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "precision": {
+          "$ref": "#/$defs/rate"
+        },
+        "recall": {
+          "$ref": "#/$defs/rate"
+        },
+        "f1": {
+          "$ref": "#/$defs/rate"
+        },
+        "fpr": {
+          "$ref": "#/$defs/rate"
+        },
+        "youdenJ": {
+          "$ref": "#/$defs/rate"
+        }
+      }
+    },
+    "metricsByVariant": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/variantOrCombined"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/metrics"
+      }
+    },
+    "finding": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/findingFields"
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "located": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/findingFields"
+        }
+      ],
+      "type": "object",
+      "required": [
+        "variant"
+      ],
+      "unevaluatedProperties": false,
+      "properties": {
+        "variant": {
+          "enum": [
+            "vulnerable",
+            "secure"
+          ]
+        },
+        "case": {
+          "type": "string",
+          "pattern": "^VA-[A-Z]+-[0-9]{2,}$"
+        },
+        "knownNoise": {
+          "type": "string",
+          "description": "Id of the known-noise.yaml entry that explains this unclassified finding; absent: not reviewed."
+        }
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": [
+        "id",
+        "trap",
+        "outcome",
+        "inScope"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^VA-[A-Z]+-[0-9]{2,}$"
+        },
+        "trap": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "type": "object",
+          "required": [
+            "vulnerable",
+            "secure"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "vulnerable": {
+              "$ref": "#/$defs/outcome"
+            },
+            "secure": {
+              "$ref": "#/$defs/outcome"
+            }
+          }
+        },
+        "inScope": {
+          "type": "boolean",
+          "description": "False: outside the tool class's scope; the outcome is NA and outcomeAllCases says what it would be."
+        },
+        "outcomeAllCases": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "vulnerable": {
+              "$ref": "#/$defs/outcome"
+            },
+            "secure": {
+              "$ref": "#/$defs/outcome"
+            }
+          }
+        },
+        "hits": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "vulnerable": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/finding"
+              }
+            },
+            "secure": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/finding"
+              }
+            }
+          }
+        },
+        "extraFindings": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "vulnerable": {
+              "type": "integer"
+            },
+            "secure": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "tool": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "digest",
+        "command",
+        "durationSeconds",
+        "cases",
+        "metrics",
+        "metricsAllCases",
+        "breakdown",
+        "locationOnly",
+        "unclassified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "class": {
+          "$ref": "#/$defs/class"
+        },
+        "version": {
+          "type": "string"
+        },
+        "digest": {
+          "type": "string",
+          "description": "Image digest, release asset checksum or Go module hash of the tool."
+        },
+        "image": {
+          "type": "string",
+          "description": "Pinned container image, when the tool ran from one."
+        },
+        "config": {
+          "type": "string",
+          "description": "Rule pack, query suite or database snapshot."
+        },
+        "format": {
+          "type": "string"
+        },
+        "command": {
+          "type": "string"
+        },
+        "durationSeconds": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "vulnerable": {
+              "type": "number"
+            },
+            "secure": {
+              "type": "number"
+            }
+          }
+        },
+        "ruleCWE": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          }
+        },
+        "defaultCWE": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "minLevel": {
+          "enum": [
+            "note",
+            "warning",
+            "error"
+          ]
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          }
+        },
+        "metrics": {
+          "$ref": "#/$defs/metricsByVariant"
+        },
+        "metricsAllCases": {
+          "$ref": "#/$defs/metricsByVariant"
+        },
+        "breakdown": {
+          "type": "object",
+          "description": "Metrics over both variants by OWASP category, primary CWE, difficulty and detector class (traps under \"trap\").",
+          "propertyNames": {
+            "enum": [
+              "owasp",
+              "cwe",
+              "difficulty",
+              "detector"
+            ]
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/metrics"
+            }
+          }
+        },
+        "locationOnly": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/located"
+          }
+        },
+        "unclassified": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/located"
+          }
+        }
+      }
+    },
+    "findingFields": {
+      "type": "object",
+      "required": [
+        "rule",
+        "cwe"
+      ],
+      "properties": {
+        "rule": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "file": {
+          "type": "string",
+          "description": "Source findings: slash path relative to the root of the scanned tree."
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "method": {
+          "type": "string",
+          "description": "Request findings: HTTP method."
+        },
+        "url": {
+          "type": "string",
+          "description": "Request findings: escaped path without the query."
+        },
+        "param": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string"
+        },
+        "cwe": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "cweSource": {
+          "enum": [
+            "rule-map",
+            "class-default"
+          ],
+          "description": "Set when the tool gave no CWE (MATCH-POLICY.md, rule 2)."
+        }
+      }
+    }
+  }
+}

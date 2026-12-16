@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 14,
+  "count": 15,
   "items": [
+    {
+      "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+      "title": "gobreakx: a vulnerable Go web app that knows its own answers",
+      "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+      "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json"
+    },
     {
       "id": "crack-the-interview-threat-modeling",
       "title": "Crack the Interview: threat modeling in 45 minutes",

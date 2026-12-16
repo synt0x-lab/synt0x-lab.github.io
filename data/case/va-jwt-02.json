@@ -1,0 +1,139 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-JWT-02",
+  "url": "https://synt0x.com/cases/va-jwt-02/",
+  "title": "SSO ID tokens for any application are accepted as API tokens",
+  "data": {
+    "id": "VA-JWT-02",
+    "title": "SSO ID tokens for any application are accepted as API tokens",
+    "summary": "Bearer tokens may also be ID tokens from the identity provider, but the verifier skips the audience and expiry checks, so an ID token that the provider issued to any other application, even long expired, signs its user in here.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A07:2025"
+    ],
+    "cwe": {
+      "primary": 287,
+      "accepted": [
+        287,
+        345,
+        347,
+        613,
+        1390
+      ]
+    },
+    "asvs": [
+      "v5.0.0-9.2.3",
+      "v5.0.0-9.2.1",
+      "v5.0.0-10.5.4"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "param": {
+        "in": "header",
+        "name": "Authorization"
+      }
+    },
+    "links": {
+      "checks": [
+        "JWT-16",
+        "JWT-19",
+        "JWT-20",
+        "OAUTH-38",
+        "OAUTH-41"
+      ],
+      "concepts": [
+        "jwt",
+        "oidc",
+        "sso"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/auth/oidc.go",
+          "line": 166
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/bearer.go",
+          "line": 10
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/auth/oidc.go",
+          "line": 166
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/bearer.go",
+          "line": 11
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "287",
+        "url": "https://synt0x.com/cwe/287/",
+        "json": "https://synt0x.com/data/cwe/287.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "oidc",
+        "url": "https://synt0x.com/concepts/oidc/",
+        "json": "https://synt0x.com/data/concept/oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sso",
+        "url": "https://synt0x.com/concepts/sso/",
+        "json": "https://synt0x.com/data/concept/sso.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

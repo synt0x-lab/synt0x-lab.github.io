@@ -41,6 +41,22 @@
         "json": "https://synt0x.com/data/tool/oauth-oidc-analyzer.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-DEP-03",
+        "url": "https://synt0x.com/cases/va-dep-03/",
+        "json": "https://synt0x.com/data/case/va-dep-03.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-JWT-02",
+        "url": "https://synt0x.com/cases/va-jwt-02/",
+        "json": "https://synt0x.com/data/case/va-jwt-02.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

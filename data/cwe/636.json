@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "636",
+  "url": "https://synt0x.com/cwe/636/",
+  "title": "CWE-636",
+  "data": {
+    "id": 636,
+    "name": "Not Failing Securely",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-EXC-01",
+        "url": "https://synt0x.com/cases/va-exc-01/",
+        "json": "https://synt0x.com/data/case/va-exc-01.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

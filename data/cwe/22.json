@@ -20,6 +20,22 @@
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-TRAV-01",
+        "url": "https://synt0x.com/cases/va-trav-01/",
+        "json": "https://synt0x.com/data/case/va-trav-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-TRAV-03",
+        "url": "https://synt0x.com/cases/va-trav-03/",
+        "json": "https://synt0x.com/data/case/va-trav-03.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SSRF-02",
+  "url": "https://synt0x.com/cases/va-ssrf-02/",
+  "title": "Webhook deliveries follow redirects into the internal network",
+  "data": {
+    "id": "VA-SSRF-02",
+    "title": "Webhook deliveries follow redirects into the internal network",
+    "summary": "The webhook URL's host is checked once, at registration, but deliveries use a plain HTTP client that follows redirects and resolves the host again, so a public endpoint can send the request to internal services.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 918,
+      "accepted": [
+        918,
+        367,
+        350
+      ]
+    },
+    "asvs": [
+      "v5.0.0-1.3.6"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/webhooks",
+      "param": {
+        "in": "body",
+        "name": "url"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "ssrf"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/webhooks/webhooks.go",
+          "line": 74
+        },
+        {
+          "role": "sink",
+          "file": "internal/webhooks/webhooks.go",
+          "line": 144
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/webhooks/webhooks.go",
+          "line": 74
+        },
+        {
+          "role": "sink",
+          "file": "internal/webhooks/webhooks.go",
+          "line": 144
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

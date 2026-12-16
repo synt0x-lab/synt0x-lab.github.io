@@ -1,0 +1,95 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUTH-03",
+  "url": "https://synt0x.com/cases/va-auth-03/",
+  "title": "The API token key function ignores the algorithm (trap)",
+  "data": {
+    "id": "VA-AUTH-03",
+    "title": "The API token key function ignores the algorithm (trap)",
+    "summary": "The key function for API tokens returns the HMAC key without looking at the token's alg header, the pattern behind alg none and algorithm confusion attacks; the parser option WithValidMethods refuses every algorithm but HS256 first.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A07:2025"
+    ],
+    "cwe": {
+      "primary": 347,
+      "accepted": [
+        347,
+        327,
+        287
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "param": {
+        "in": "header",
+        "name": "Authorization"
+      }
+    },
+    "links": {
+      "checks": [
+        "JWT-04",
+        "JWT-05"
+      ],
+      "concepts": [
+        "jwt"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/auth/token.go",
+          "line": 48
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/token.go",
+          "line": 48
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "347",
+        "url": "https://synt0x.com/cwe/347/",
+        "json": "https://synt0x.com/data/cwe/347.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

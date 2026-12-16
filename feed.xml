@@ -6,7 +6,31 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>gobreakx</title>
+      <link>https://synt0x.com/projects/gobreakx/</link>
+      <guid isPermaLink="true">https://synt0x.com/projects/gobreakx/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>project</category>
+      <description>gobreakx, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.</description>
+    </item>
+    <item>
+      <title>What 16 scanners find in one Go web app</title>
+      <link>https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</link>
+      <guid isPermaLink="true">https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>research</category>
+      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.2: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
+    </item>
+    <item>
+      <title>gobreakx: a vulnerable Go web app that knows its own answers</title>
+      <link>https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Why I built an insecure Go web app with a secure twin, traps and a machine-readable ground truth, how one case goes from the vulnerable line to the fix, and how to use it for practice or to measure a scanner.</description>
+    </item>
     <item>
       <title>Crack the Interview: threat modeling in 45 minutes</title>
       <link>https://synt0x.com/writing/crack-the-interview-threat-modeling/</link>

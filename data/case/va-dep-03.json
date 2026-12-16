@@ -1,0 +1,100 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-DEP-03",
+  "url": "https://synt0x.com/cases/va-dep-03/",
+  "title": "An old go-jose release under the OIDC sign-in",
+  "data": {
+    "id": "VA-DEP-03",
+    "title": "An old go-jose release under the OIDC sign-in",
+    "summary": "The tree holds github.com/coreos/go-oidc/v3 back to v3.12.0 and with it github.com/go-jose/go-jose/v4 v4.0.4, which is affected by several denial-of-service advisories; the OIDC callback verifies ID tokens with go-oidc, which calls the affected parsing and verification functions.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 1395,
+      "accepted": [
+        1395,
+        1104,
+        937,
+        400,
+        674
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.2.1"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "sca"
+    ],
+    "links": {
+      "checks": [
+        "JWT-08"
+      ],
+      "concepts": [
+        "sca",
+        "oidc"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 18,
+          "module": "github.com/go-jose/go-jose/v4"
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "go.mod",
+          "line": 19,
+          "module": "github.com/go-jose/go-jose/v4"
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1395",
+        "url": "https://synt0x.com/cwe/1395/",
+        "json": "https://synt0x.com/data/cwe/1395.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "oidc",
+        "url": "https://synt0x.com/concepts/oidc/",
+        "json": "https://synt0x.com/data/concept/oidc.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

@@ -40,6 +40,14 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MASS-01",
+        "url": "https://synt0x.com/cases/va-mass-01/",
+        "json": "https://synt0x.com/data/case/va-mass-01.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

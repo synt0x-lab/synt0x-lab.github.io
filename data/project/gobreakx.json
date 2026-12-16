@@ -1,0 +1,185 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "gobreakx",
+  "url": "https://synt0x.com/projects/gobreakx/",
+  "title": "gobreakx",
+  "data": {
+    "title": "gobreakx",
+    "description": "gobreakx, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.",
+    "date": "2026-12-16",
+    "status": "published",
+    "area": "code-analysis",
+    "areas": [],
+    "kind": "application",
+    "repo": "https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app",
+    "license": "Apache-2.0",
+    "language": "Go · TypeScript",
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+        "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+        "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-actionlint",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-actionlint/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-actionlint.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-checkov",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-checkov/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-checkov.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gitleaks",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gitleaks/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gitleaks.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-govulncheck",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-govulncheck/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-govulncheck.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-hadolint",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-hadolint/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-hadolint.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-nuclei.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-osv-scanner",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-osv-scanner/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-osv-scanner.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-trivy-config",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trivy-config/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-trivy-config.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-trivy-fs",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trivy-fs/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-trivy-fs.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-trufflehog",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trufflehog/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-trufflehog.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zap.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zizmor",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zizmor/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zizmor.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ]
+  }
+}

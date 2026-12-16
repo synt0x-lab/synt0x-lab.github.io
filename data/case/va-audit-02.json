@@ -1,0 +1,88 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-AUDIT-02",
+  "url": "https://synt0x.com/cases/va-audit-02/",
+  "title": "Credentials in the access log",
+  "data": {
+    "id": "VA-AUDIT-02",
+    "title": "Credentials in the access log",
+    "summary": "The request log records every header, so API tokens and session cookies end up in the log files.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A09:2025"
+    ],
+    "cwe": {
+      "primary": 532,
+      "accepted": [
+        532,
+        200,
+        359
+      ]
+    },
+    "asvs": [
+      "v5.0.0-16.2.5"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "manual"
+    ],
+    "links": {
+      "checks": [
+        "JWT-32"
+      ],
+      "concepts": [
+        "logging"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/app/accesslog.go",
+          "line": 16
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/app/accesslog.go",
+          "line": 17
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "532",
+        "url": "https://synt0x.com/cwe/532/",
+        "json": "https://synt0x.com/data/cwe/532.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A09:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a09/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a09.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "logging",
+        "url": "https://synt0x.com/concepts/logging/",
+        "json": "https://synt0x.com/data/concept/logging.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

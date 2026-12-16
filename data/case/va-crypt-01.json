@@ -1,0 +1,87 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CRYPT-01",
+  "url": "https://synt0x.com/cases/va-crypt-01/",
+  "title": "Passwords are stored as unsalted SHA-256",
+  "data": {
+    "id": "VA-CRYPT-01",
+    "title": "Passwords are stored as unsalted SHA-256",
+    "summary": "Passwords are stored as a single unsalted SHA-256 digest, so a leaked users table can be cracked at billions of guesses per second, and equal passwords have equal hashes.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A04:2025"
+    ],
+    "cwe": {
+      "primary": 916,
+      "accepted": [
+        916,
+        759,
+        760,
+        328,
+        327
+      ]
+    },
+    "asvs": [
+      "v5.0.0-11.4.2"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [
+        "password-hashing"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/auth/passwordhash.go",
+          "line": 15
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/auth/passwordhash.go",
+          "line": 31
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "916",
+        "url": "https://synt0x.com/cwe/916/",
+        "json": "https://synt0x.com/data/cwe/916.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "password-hashing",
+        "url": "https://synt0x.com/concepts/password-hashing/",
+        "json": "https://synt0x.com/data/concept/password-hashing.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

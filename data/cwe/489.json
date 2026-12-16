@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "489",
+  "url": "https://synt0x.com/cwe/489/",
+  "title": "CWE-489",
+  "data": {
+    "id": 489,
+    "name": "Active Debug Code",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-MISC-01",
+        "url": "https://synt0x.com/cases/va-misc-01/",
+        "json": "https://synt0x.com/data/case/va-misc-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MISC-05",
+        "url": "https://synt0x.com/cases/va-misc-05/",
+        "json": "https://synt0x.com/data/case/va-misc-05.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

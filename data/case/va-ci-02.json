@@ -1,0 +1,94 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CI-02",
+  "url": "https://synt0x.com/cases/va-ci-02/",
+  "title": "The pull request check runs fork code with a write token",
+  "data": {
+    "id": "VA-CI-02",
+    "title": "The pull request check runs fork code with a write token",
+    "summary": "The pull request workflow is triggered by pull_request_target, which runs in the base repository's context with a token that can write, and it checks out and tests the pull request's own code; its actions are also pinned by moving tags.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 829,
+      "accepted": [
+        829,
+        94,
+        1395,
+        494,
+        1357,
+        353,
+        522
+      ]
+    },
+    "asvs": [
+      "v5.0.0-15.2.4"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "ci"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": ".github/workflows/pr-check.yml",
+          "line": 6
+        },
+        {
+          "role": "hop2",
+          "file": ".github/workflows/pr-check.yml",
+          "line": 20
+        },
+        {
+          "role": "sink",
+          "file": ".github/workflows/pr-check.yml",
+          "line": 17
+        }
+      ],
+      "secure": [
+        {
+          "role": "hop1",
+          "file": ".github/workflows/pr-check.yml",
+          "line": 7
+        },
+        {
+          "role": "sink",
+          "file": ".github/workflows/pr-check.yml",
+          "line": 17
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "829",
+        "url": "https://synt0x.com/cwe/829/",
+        "json": "https://synt0x.com/data/cwe/829.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

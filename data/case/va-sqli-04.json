@@ -1,0 +1,92 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SQLI-04",
+  "url": "https://synt0x.com/cases/va-sqli-04/",
+  "title": "ORDER BY built with fmt.Sprintf from an allowlist (trap)",
+  "data": {
+    "id": "VA-SQLI-04",
+    "title": "ORDER BY built with fmt.Sprintf from an allowlist (trap)",
+    "summary": "The public event list puts its ORDER BY clause into the query with fmt.Sprintf, which looks like SQL injection, but the clause always comes from a fixed map and unknown sort names are refused.",
+    "status": "v1",
+    "trap": true,
+    "owasp": [
+      "A05:2025"
+    ],
+    "cwe": {
+      "primary": 89,
+      "accepted": [
+        89,
+        943
+      ]
+    },
+    "asvs": [],
+    "difficulty": "medium",
+    "detectableBy": [],
+    "lures": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/events",
+      "param": {
+        "in": "query",
+        "name": "sort"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "sql-injection"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/events/public.go",
+          "line": 33
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/events/public.go",
+          "line": 33
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "89",
+        "url": "https://synt0x.com/cwe/89/",
+        "json": "https://synt0x.com/data/cwe/89.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "sql-injection",
+        "url": "https://synt0x.com/concepts/sql-injection/",
+        "json": "https://synt0x.com/data/concept/sql-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

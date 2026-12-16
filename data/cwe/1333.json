@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "1333",
+  "url": "https://synt0x.com/cwe/1333/",
+  "title": "CWE-1333",
+  "data": {
+    "id": 1333,
+    "name": "Inefficient Regular Expression Complexity",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-REDOS-01",
+        "url": "https://synt0x.com/cases/va-redos-01/",
+        "json": "https://synt0x.com/data/case/va-redos-01.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

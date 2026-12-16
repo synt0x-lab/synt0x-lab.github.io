@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "209",
+  "url": "https://synt0x.com/cwe/209/",
+  "title": "CWE-209",
+  "data": {
+    "id": 209,
+    "name": "Generation of Error Message Containing Sensitive Information",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-EXC-02",
+        "url": "https://synt0x.com/cases/va-exc-02/",
+        "json": "https://synt0x.com/data/case/va-exc-02.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

@@ -13,10 +13,34 @@
     "to": [],
     "from": [
       {
+        "entity": "writing",
+        "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
+        "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
+        "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
         "entity": "tool",
         "id": "secret-finder",
         "url": "https://synt0x.com/tools/secret-finder/",
         "json": "https://synt0x.com/data/tool/secret-finder.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
         "via": "meta",
         "field": "area"
       },

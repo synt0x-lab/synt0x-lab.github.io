@@ -20,6 +20,14 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CRYPT-03",
+        "url": "https://synt0x.com/cases/va-crypt-03/",
+        "json": "https://synt0x.com/data/case/va-crypt-03.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

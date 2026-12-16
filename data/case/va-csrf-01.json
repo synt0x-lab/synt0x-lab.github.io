@@ -1,0 +1,121 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CSRF-01",
+  "url": "https://synt0x.com/cases/va-csrf-01/",
+  "title": "A GET link cancels tickets",
+  "data": {
+    "id": "VA-CSRF-01",
+    "title": "A GET link cancels tickets",
+    "summary": "The cancel link in the confirmation mail cancels the ticket on a plain GET request with the session cookie, so any web page can cancel a signed-in attendee's tickets by sending the browser to the link.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A08:2025"
+    ],
+    "cwe": {
+      "primary": 352,
+      "accepted": [
+        352,
+        650
+      ]
+    },
+    "asvs": [
+      "v5.0.0-3.5.3",
+      "v5.0.0-3.5.1"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "manual",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/t/{ticketId}/cancel",
+      "param": {
+        "in": "path",
+        "name": "ticketId"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "csrf",
+        "samesite"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/tickets/cancellink.go",
+          "line": 16
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/cancellink.go",
+          "line": 21
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/tickets/cancellink.go",
+          "line": 17
+        },
+        {
+          "role": "sink",
+          "file": "internal/tickets/cancellink.go",
+          "line": 22
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "csrf",
+        "url": "https://synt0x.com/concepts/csrf/",
+        "json": "https://synt0x.com/data/concept/csrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "samesite",
+        "url": "https://synt0x.com/concepts/samesite/",
+        "json": "https://synt0x.com/data/concept/samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

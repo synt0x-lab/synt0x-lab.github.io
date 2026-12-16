@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "94",
+  "url": "https://synt0x.com/cwe/94/",
+  "title": "CWE-94",
+  "data": {
+    "id": 94,
+    "name": "Improper Control of Generation of Code",
+    "abstraction": "Base",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "case",
+        "id": "VA-CI-01",
+        "url": "https://synt0x.com/cases/va-ci-01/",
+        "json": "https://synt0x.com/data/case/va-ci-01.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

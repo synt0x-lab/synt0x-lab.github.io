@@ -20,6 +20,38 @@
         "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
         "via": "meta",
         "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CSRF-01",
+        "url": "https://synt0x.com/cases/va-csrf-01/",
+        "json": "https://synt0x.com/data/case/va-csrf-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-DESER-01",
+        "url": "https://synt0x.com/cases/va-deser-01/",
+        "json": "https://synt0x.com/data/case/va-deser-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-INTEG-01",
+        "url": "https://synt0x.com/cases/va-integ-01/",
+        "json": "https://synt0x.com/data/case/va-integ-01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "case",
+        "id": "VA-INTEG-02",
+        "url": "https://synt0x.com/cases/va-integ-02/",
+        "json": "https://synt0x.com/data/case/va-integ-02.json",
+        "via": "meta",
+        "field": "owasp"
       }
     ]
   }

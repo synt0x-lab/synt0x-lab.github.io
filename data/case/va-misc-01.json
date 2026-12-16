@@ -1,0 +1,95 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-MISC-01",
+  "url": "https://synt0x.com/cases/va-misc-01/",
+  "title": "Runtime profiles and metrics on the public listener",
+  "data": {
+    "id": "VA-MISC-01",
+    "title": "Runtime profiles and metrics on the public listener",
+    "summary": "The pprof and expvar handlers that Go registers on http.DefaultServeMux are mounted on the public server without authentication.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A02:2025"
+    ],
+    "cwe": {
+      "primary": 489,
+      "accepted": [
+        489,
+        215,
+        200,
+        497
+      ]
+    },
+    "asvs": [
+      "v5.0.0-13.4.2",
+      "v5.0.0-13.4.5"
+    ],
+    "difficulty": "medium",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/debug/"
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": "internal/app/debug.go",
+          "line": 6
+        },
+        {
+          "role": "sink",
+          "file": "internal/app/debug.go",
+          "line": 13
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/app/debug.go",
+          "line": 7
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "489",
+        "url": "https://synt0x.com/cwe/489/",
+        "json": "https://synt0x.com/data/cwe/489.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

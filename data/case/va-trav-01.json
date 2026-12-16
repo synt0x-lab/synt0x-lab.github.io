@@ -1,0 +1,95 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-TRAV-01",
+  "url": "https://synt0x.com/cases/va-trav-01/",
+  "title": "Path traversal in the slide download",
+  "data": {
+    "id": "VA-TRAV-01",
+    "title": "Path traversal in the slide download",
+    "summary": "The slide download joins the requested file name to the storage directory, so an encoded \"../\" reads any file the server can read.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A01:2025"
+    ],
+    "cwe": {
+      "primary": 22,
+      "accepted": [
+        22,
+        23,
+        36,
+        73
+      ]
+    },
+    "asvs": [
+      "v5.0.0-5.3.2"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/orgs/{org}/events/{eventId}/slides/{name}",
+      "param": {
+        "in": "path",
+        "name": "name"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/slides/download.go",
+          "line": 15
+        },
+        {
+          "role": "sink",
+          "file": "internal/slides/download.go",
+          "line": 21
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/slides/download.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/slides/download.go",
+          "line": 20
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "22",
+        "url": "https://synt0x.com/cwe/22/",
+        "json": "https://synt0x.com/data/cwe/22.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": []
+  }
+}

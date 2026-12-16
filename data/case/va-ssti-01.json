@@ -1,0 +1,123 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-SSTI-01",
+  "url": "https://synt0x.com/cases/va-ssti-01/",
+  "title": "Confirmation templates can call into the data layer",
+  "data": {
+    "id": "VA-SSTI-01",
+    "title": "Confirmation templates can call into the data layer",
+    "summary": "Organizers write the ticket confirmation as a Go text/template, and the template's data includes the application's query object, so a template can call any query and read every organization's data.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A05:2025"
+    ],
+    "cwe": {
+      "primary": 1336,
+      "accepted": [
+        1336,
+        94,
+        74,
+        200,
+        668
+      ]
+    },
+    "asvs": [
+      "v5.0.0-1.3.7"
+    ],
+    "difficulty": "hard",
+    "detectableBy": [
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/events/{eventId}/confirmation-mail/preview",
+      "param": {
+        "in": "body",
+        "name": "template"
+      }
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "template-injection"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "source",
+          "file": "internal/events/confirmation.go",
+          "line": 131
+        },
+        {
+          "role": "hop1",
+          "file": "internal/events/maildata.go",
+          "line": 23
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/confirmation.go",
+          "line": 70
+        }
+      ],
+      "secure": [
+        {
+          "role": "source",
+          "file": "internal/events/confirmation.go",
+          "line": 131
+        },
+        {
+          "role": "hop1",
+          "file": "internal/events/maildata.go",
+          "line": 14
+        },
+        {
+          "role": "sink",
+          "file": "internal/events/confirmation.go",
+          "line": 70
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1336",
+        "url": "https://synt0x.com/cwe/1336/",
+        "json": "https://synt0x.com/data/cwe/1336.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "template-injection",
+        "url": "https://synt0x.com/concepts/template-injection/",
+        "json": "https://synt0x.com/data/concept/template-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

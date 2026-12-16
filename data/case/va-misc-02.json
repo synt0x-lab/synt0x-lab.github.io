@@ -1,0 +1,128 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-MISC-02",
+  "url": "https://synt0x.com/cases/va-misc-02/",
+  "title": "Session cookie without HttpOnly and Secure",
+  "data": {
+    "id": "VA-MISC-02",
+    "title": "Session cookie without HttpOnly and Secure",
+    "summary": "The session cookie is readable by scripts on the page and is also sent over plain HTTP.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A02:2025"
+    ],
+    "cwe": {
+      "primary": 1004,
+      "accepted": [
+        1004,
+        614,
+        1275
+      ]
+    },
+    "asvs": [
+      "v5.0.0-3.3.1",
+      "v5.0.0-3.3.4"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "sast",
+      "dast"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/session"
+    },
+    "links": {
+      "checks": [],
+      "concepts": [
+        "cookies",
+        "session"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": "internal/auth/auth.go",
+          "line": 223
+        },
+        {
+          "role": "hop2",
+          "file": "internal/auth/session.go",
+          "line": 56
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/cookie.go",
+          "line": 8
+        }
+      ],
+      "secure": [
+        {
+          "role": "hop1",
+          "file": "internal/auth/auth.go",
+          "line": 223
+        },
+        {
+          "role": "hop2",
+          "file": "internal/auth/session.go",
+          "line": 56
+        },
+        {
+          "role": "sink",
+          "file": "internal/auth/cookie.go",
+          "line": 8
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "1004",
+        "url": "https://synt0x.com/cwe/1004/",
+        "json": "https://synt0x.com/data/cwe/1004.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A02:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a02/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a02.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

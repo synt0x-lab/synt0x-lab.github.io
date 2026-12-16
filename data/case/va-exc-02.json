@@ -1,0 +1,89 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-EXC-02",
+  "url": "https://synt0x.com/cases/va-exc-02/",
+  "title": "Internal error details in API responses",
+  "data": {
+    "id": "VA-EXC-02",
+    "title": "Internal error details in API responses",
+    "summary": "When a request fails inside the server, the API answers with the raw error message, which exposes database and schema details.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A10:2025"
+    ],
+    "cwe": {
+      "primary": 209,
+      "accepted": [
+        209,
+        200,
+        210,
+        497
+      ]
+    },
+    "asvs": [
+      "v5.0.0-16.5.1"
+    ],
+    "difficulty": "easy",
+    "detectableBy": [
+      "dast",
+      "manual"
+    ],
+    "http": {
+      "method": "POST",
+      "path": "/api/v1/orgs/{org}/events"
+    },
+    "links": {
+      "checks": [],
+      "concepts": [],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "sink",
+          "file": "internal/httpx/internal.go",
+          "line": 12
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": "internal/httpx/internal.go",
+          "line": 11
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "209",
+        "url": "https://synt0x.com/cwe/209/",
+        "json": "https://synt0x.com/data/cwe/209.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A10:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a10/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a10.json",
+        "via": "meta",
+        "field": "owasp"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

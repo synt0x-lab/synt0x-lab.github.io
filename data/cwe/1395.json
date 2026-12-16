@@ -20,6 +20,30 @@
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
         "via": "meta",
         "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-DEP-01",
+        "url": "https://synt0x.com/cases/va-dep-01/",
+        "json": "https://synt0x.com/data/case/va-dep-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-DEP-02",
+        "url": "https://synt0x.com/cases/va-dep-02/",
+        "json": "https://synt0x.com/data/case/va-dep-02.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "case",
+        "id": "VA-DEP-03",
+        "url": "https://synt0x.com/cases/va-dep-03/",
+        "json": "https://synt0x.com/data/case/va-dep-03.json",
+        "via": "meta",
+        "field": "cwe"
       }
     ]
   }

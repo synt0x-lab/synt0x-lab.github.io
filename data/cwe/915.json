@@ -22,6 +22,14 @@
         "field": "cwe"
       },
       {
+        "entity": "case",
+        "id": "VA-MASS-01",
+        "url": "https://synt0x.com/cases/va-mass-01/",
+        "json": "https://synt0x.com/data/case/va-mass-01.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
         "entity": "concept",
         "id": "mass-assignment",
         "url": "https://synt0x.com/concepts/mass-assignment/",

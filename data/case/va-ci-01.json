@@ -1,0 +1,90 @@
+{
+  "$schema": "https://synt0x.com/data/schema/case.v1.json",
+  "entity": "case",
+  "id": "VA-CI-01",
+  "url": "https://synt0x.com/cases/va-ci-01/",
+  "title": "Script injection in the issue triage workflow",
+  "data": {
+    "id": "VA-CI-01",
+    "title": "Script injection in the issue triage workflow",
+    "summary": "A GitHub Actions workflow puts the issue title into its shell script with an expression, so the title becomes part of the script.",
+    "status": "v1",
+    "trap": false,
+    "owasp": [
+      "A03:2025"
+    ],
+    "cwe": {
+      "primary": 94,
+      "accepted": [
+        94,
+        77,
+        78,
+        95
+      ]
+    },
+    "asvs": [],
+    "difficulty": "easy",
+    "detectableBy": [
+      "ci",
+      "sast"
+    ],
+    "links": {
+      "checks": [],
+      "concepts": [
+        "command-injection"
+      ],
+      "articles": []
+    },
+    "locations": {
+      "vulnerable": [
+        {
+          "role": "hop1",
+          "file": ".github/workflows/triage.yml",
+          "line": 15
+        },
+        {
+          "role": "sink",
+          "file": ".github/workflows/triage.yml",
+          "line": 19
+        }
+      ],
+      "secure": [
+        {
+          "role": "sink",
+          "file": ".github/workflows/triage.yml",
+          "line": 22
+        }
+      ]
+    },
+    "version": "0.1.2"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "cwe",
+        "id": "94",
+        "url": "https://synt0x.com/cwe/94/",
+        "json": "https://synt0x.com/data/cwe/94.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "concept",
+        "id": "command-injection",
+        "url": "https://synt0x.com/concepts/command-injection/",
+        "json": "https://synt0x.com/data/concept/command-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}
