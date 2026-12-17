@@ -149,6 +149,7 @@
   <url><loc>https://synt0x.com/cwe/319/</loc></url>
   <url><loc>https://synt0x.com/cwe/323/</loc></url>
   <url><loc>https://synt0x.com/cwe/327/</loc></url>
+  <url><loc>https://synt0x.com/cwe/331/</loc></url>
   <url><loc>https://synt0x.com/cwe/338/</loc></url>
   <url><loc>https://synt0x.com/cwe/345/</loc></url>
   <url><loc>https://synt0x.com/cwe/347/</loc></url>
@@ -259,6 +260,7 @@
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</loc></url>
+  <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-devlog-0/</loc></url>
 </urlset>

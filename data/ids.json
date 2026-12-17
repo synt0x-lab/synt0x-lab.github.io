@@ -937,6 +937,12 @@
       "url": "/cwe/327/"
     },
     {
+      "id": "CWE-331",
+      "entity": "cwe",
+      "title": "CWE-331",
+      "url": "/cwe/331/"
+    },
+    {
       "id": "CWE-338",
       "entity": "cwe",
       "title": "CWE-338",

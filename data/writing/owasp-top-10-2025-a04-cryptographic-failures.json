@@ -1,0 +1,142 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a04-cryptographic-failures",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+  "title": "OWASP Top 10:2025 A04: Cryptographic Failures",
+  "data": {
+    "title": "OWASP Top 10:2025 A04: Cryptographic Failures",
+    "description": "Real cryptographic failures are almost never broken algorithms. They are missing encryption on internal links, hardcoded keys, ECB mode, reused nonces, predictable tokens and fast password hashes. What each looks like in Go, Python and TypeScript, the breaches they caused, and why key management is the part that decides the outcome.",
+    "date": "2026-12-17",
+    "status": "published",
+    "type": "reference",
+    "area": "cryptography",
+    "areas": [],
+    "concepts": [
+      "tls",
+      "password-hashing"
+    ],
+    "cwe": [
+      319,
+      327,
+      338,
+      331,
+      916,
+      295
+    ],
+    "owasp": [
+      "A04:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 5
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "tls",
+        "url": "https://synt0x.com/concepts/tls/",
+        "json": "https://synt0x.com/data/concept/tls.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "password-hashing",
+        "url": "https://synt0x.com/concepts/password-hashing/",
+        "json": "https://synt0x.com/data/concept/password-hashing.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "319",
+        "url": "https://synt0x.com/cwe/319/",
+        "json": "https://synt0x.com/data/cwe/319.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "327",
+        "url": "https://synt0x.com/cwe/327/",
+        "json": "https://synt0x.com/data/cwe/327.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "338",
+        "url": "https://synt0x.com/cwe/338/",
+        "json": "https://synt0x.com/data/cwe/338.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "331",
+        "url": "https://synt0x.com/cwe/331/",
+        "json": "https://synt0x.com/data/cwe/331.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "916",
+        "url": "https://synt0x.com/cwe/916/",
+        "json": "https://synt0x.com/data/cwe/916.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "295",
+        "url": "https://synt0x.com/cwe/295/",
+        "json": "https://synt0x.com/data/cwe/295.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A04:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a04/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a04.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-tls-pki",
+        "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a04-cryptographic-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-tls-pki",
         "url": "https://synt0x.com/writing/crack-the-interview-tls-pki/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-tls-pki.json",

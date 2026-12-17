@@ -6,7 +6,14 @@
     <description>The OWASP Top 10:2025 series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/owasp-top-10-2025/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OWASP Top 10:2025 A04: Cryptographic Failures</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Real cryptographic failures are almost never broken algorithms. They are missing encryption on internal links, hardcoded keys, ECB mode, reused nonces, predictable tokens and fast password hashes. What each looks like in Go, Python and TypeScript, the breaches they caused, and why key management is the part that decides the outcome.</description>
+    </item>
     <item>
       <title>OWASP Top 10:2025 A03: Software Supply Chain Failures</title>
       <link>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</link>

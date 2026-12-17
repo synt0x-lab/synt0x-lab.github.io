@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 15,
+  "count": 16,
   "items": [
+    {
+      "id": "owasp-top-10-2025-a04-cryptographic-failures",
+      "title": "OWASP Top 10:2025 A04: Cryptographic Failures",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json"
+    },
     {
       "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
       "title": "gobreakx: a vulnerable Go web app that knows its own answers",
