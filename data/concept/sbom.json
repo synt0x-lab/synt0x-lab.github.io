@@ -33,6 +33,14 @@
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "tool",
+        "id": "sbom-viewer",
+        "url": "https://synt0x.com/tools/sbom-viewer/",
+        "json": "https://synt0x.com/data/tool/sbom-viewer.json",
+        "via": "meta",
+        "field": "concepts"
       }
     ]
   }

@@ -14,6 +14,22 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-03-last-seat",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-03-last-seat.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-04-payment-notification",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-04-payment-notification.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-threat-modeling",
         "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
@@ -27,6 +43,14 @@
         "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",
         "via": "meta",
         "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "owasp-risk-rating-calculator",
+        "url": "https://synt0x.com/tools/owasp-risk-rating-calculator/",
+        "json": "https://synt0x.com/data/tool/owasp-risk-rating-calculator.json",
+        "via": "meta",
+        "field": "areas"
       },
       {
         "entity": "concept",

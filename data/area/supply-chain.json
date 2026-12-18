@@ -14,9 +14,25 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-05-issue-triage-workflow",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
+        "id": "sbom-viewer",
+        "url": "https://synt0x.com/tools/sbom-viewer/",
+        "json": "https://synt0x.com/data/tool/sbom-viewer.json",
         "via": "meta",
         "field": "area"
       },

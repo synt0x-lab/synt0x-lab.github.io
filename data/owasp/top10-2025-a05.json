@@ -15,6 +15,22 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-injection",
         "url": "https://synt0x.com/writing/crack-the-interview-injection/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",

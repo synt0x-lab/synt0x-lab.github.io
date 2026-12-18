@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Spot the bug: Go · synt0x</title>
+    <link>https://synt0x.com/series/spot-the-bug-go/</link>
+    <description>The Spot the bug: Go series on synt0x.</description>
+    <language>en-US</language>
+    <atom:link href="https://synt0x.com/series/spot-the-bug-go/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Spot the bug: Go 01: the event search</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-01-event-search/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-01-event-search/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>An organization&apos;s event search in Go: a handler that passes its organization ID as a query parameter. Is there a security bug in it, and who could use it?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 02: sorting the public event list</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The public event list in Go builds its ORDER BY clause with fmt.Sprintf from a query parameter. Injection, or not? Trace the value before you answer.</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 03: the last seat</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-03-last-seat/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-03-last-seat/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Buying a ticket in Go: count the sold seats, compare with the capacity, insert the ticket, update the counter. Each step is correct. Is the whole?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 04: the payment notification</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Go handler for a payment provider&apos;s signed notification: verify the HMAC, find the ticket, settle it. The signature is checked correctly. Is anything else missing?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 05: the issue triage workflow</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Not all code in a Go repository is Go. A GitHub Actions workflow that labels new issues: what can a stranger who opens an issue do with it?</description>
+    </item>
+  </channel>
+</rss>

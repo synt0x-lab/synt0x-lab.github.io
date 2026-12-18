@@ -151,6 +151,13 @@
         "field": "series"
       },
       {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
+        "via": "text"
+      },
+      {
         "entity": "writing",
         "id": "crack-the-interview-sessions-jwt-oauth-oidc",
         "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
@@ -164,6 +171,13 @@
         "id": "owasp-top-10-2025-a01-broken-access-control",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      },
+      {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
         "via": "text"
       }
     ]

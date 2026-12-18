@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "340",
+  "url": "https://synt0x.com/cwe/340/",
+  "title": "CWE-340",
+  "data": {
+    "id": 340,
+    "name": "Generation of Predictable Numbers or Identifiers",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

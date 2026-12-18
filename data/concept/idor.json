@@ -62,6 +62,14 @@
         "field": "concepts"
       },
       {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
         "entity": "case",
         "id": "VA-IDOR-01",
         "url": "https://synt0x.com/cases/va-idor-01/",

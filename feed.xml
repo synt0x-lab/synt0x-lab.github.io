@@ -6,7 +6,47 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OWASP Risk Rating calculator</title>
+      <link>https://synt0x.com/tools/owasp-risk-rating-calculator/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/owasp-risk-rating-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Rate the risk of a finding with the OWASP Risk Rating Methodology: sixteen likelihood and impact factors, technical and business impact side by side, the severity matrix, and a shareable vector. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>SARIF viewer</title>
+      <link>https://synt0x.com/tools/sarif-viewer/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/sarif-viewer/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Open SARIF files from any scanner and triage the results: one table across tools, filters by tool, rule, level and file, rule descriptions, suppressions, failed scans, and a CSV export. Everything in the file is shown as plain text. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>SBOM viewer and diff</title>
+      <link>https://synt0x.com/tools/sbom-viewer/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/sbom-viewer/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Open a CycloneDX or SPDX SBOM and see what&apos;s in it: components, versions, ecosystems, licences, direct and transitive dependencies, and how it measures up to the minimum elements. Load a second one to see what changed between two releases. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>security.txt generator and validator</title>
+      <link>https://synt0x.com/tools/security-txt/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/security-txt/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Build a security.txt file from a form, or paste an existing one and check it against RFC 9116: required fields, expiry, URIs, the PGP signature block, Canonical against where the file is served, and the misspellings parsers silently ignore. Runs entirely in your browser.</description>
+    </item>
+    <item>
+      <title>UUID and timestamp decoder</title>
+      <link>https://synt0x.com/tools/uuid-timestamp-decoder/</link>
+      <guid isPermaLink="true">https://synt0x.com/tools/uuid-timestamp-decoder/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tool</category>
+      <description>Paste URLs, logs or bare IDs and see what the identifiers give away: UUID version, creation time, the MAC address in v1 UUIDs, the counter in MongoDB ObjectIds, and whether they can be guessed. Converts Unix, Windows FILETIME, Chrome and Snowflake timestamps. Runs entirely in your browser.</description>
+    </item>
     <item>
       <title>OWASP Top 10:2025 A04: Cryptographic Failures</title>
       <link>https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</link>
@@ -14,6 +54,46 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>writing</category>
       <description>Real cryptographic failures are almost never broken algorithms. They are missing encryption on internal links, hardcoded keys, ECB mode, reused nonces, predictable tokens and fast password hashes. What each looks like in Go, Python and TypeScript, the breaches they caused, and why key management is the part that decides the outcome.</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 01: the event search</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-01-event-search/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-01-event-search/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>An organization&apos;s event search in Go: a handler that passes its organization ID as a query parameter. Is there a security bug in it, and who could use it?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 02: sorting the public event list</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The public event list in Go builds its ORDER BY clause with fmt.Sprintf from a query parameter. Injection, or not? Trace the value before you answer.</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 03: the last seat</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-03-last-seat/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-03-last-seat/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Buying a ticket in Go: count the sold seats, compare with the capacity, insert the ticket, update the counter. Each step is correct. Is the whole?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 04: the payment notification</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go handler for a payment provider&apos;s signed notification: verify the HMAC, find the ticket, settle it. The signature is checked correctly. Is anything else missing?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 05: the issue triage workflow</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Not all code in a Go repository is Go. A GitHub Actions workflow that labels new issues: what can a stranger who opens an issue do with it?</description>
     </item>
     <item>
       <title>gobreakx</title>

@@ -1,7 +1,7 @@
 {
   "entity": "series",
   "schema": "https://synt0x.com/data/schema/series.v1.json",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "crack-the-interview",
@@ -26,6 +26,12 @@
       "title": "SBOM",
       "url": "https://synt0x.com/series/sbom/",
       "json": "https://synt0x.com/data/series/sbom.json"
+    },
+    {
+      "id": "spot-the-bug-go",
+      "title": "Spot the bug: Go",
+      "url": "https://synt0x.com/series/spot-the-bug-go/",
+      "json": "https://synt0x.com/data/series/spot-the-bug-go.json"
     }
   ]
 }

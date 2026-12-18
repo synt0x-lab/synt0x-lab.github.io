@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "sarif-viewer",
+  "url": "https://synt0x.com/tools/sarif-viewer/",
+  "title": "SARIF viewer",
+  "data": {
+    "title": "SARIF viewer",
+    "description": "Open SARIF files from any scanner and triage the results: one table across tools, filters by tool, rule, level and file, rule descriptions, suppressions, failed scans, and a CSV export. Everything in the file is shown as plain text. Runs entirely in your browser.",
+    "date": "2026-12-18",
+    "status": "published",
+    "area": "code-analysis",
+    "areas": [],
+    "concepts": [
+      "sarif",
+      "sast"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "SARIF 2.1.0"
+    },
+    "evidence": [],
+    "widget": "sarif"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sarif",
+        "url": "https://synt0x.com/concepts/sarif/",
+        "json": "https://synt0x.com/data/concept/sarif.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sast",
+        "url": "https://synt0x.com/concepts/sast/",
+        "json": "https://synt0x.com/data/concept/sast.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

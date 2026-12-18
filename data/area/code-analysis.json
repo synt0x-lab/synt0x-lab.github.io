@@ -22,6 +22,14 @@
       },
       {
         "entity": "tool",
+        "id": "sarif-viewer",
+        "url": "https://synt0x.com/tools/sarif-viewer/",
+        "json": "https://synt0x.com/data/tool/sarif-viewer.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "tool",
         "id": "secret-finder",
         "url": "https://synt0x.com/tools/secret-finder/",
         "json": "https://synt0x.com/data/tool/secret-finder.json",

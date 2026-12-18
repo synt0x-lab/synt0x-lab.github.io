@@ -87,6 +87,14 @@
         "field": "concepts"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "text"
+      }
+    ]
   }
 }

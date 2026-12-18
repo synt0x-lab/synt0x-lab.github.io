@@ -22,6 +22,15 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "tool",
+        "id": "security-txt",
+        "url": "https://synt0x.com/tools/security-txt/",
+        "json": "https://synt0x.com/data/tool/security-txt.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }

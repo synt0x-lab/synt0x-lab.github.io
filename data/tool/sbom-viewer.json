@@ -1,0 +1,48 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "sbom-viewer",
+  "url": "https://synt0x.com/tools/sbom-viewer/",
+  "title": "SBOM viewer and diff",
+  "data": {
+    "title": "SBOM viewer and diff",
+    "description": "Open a CycloneDX or SPDX SBOM and see what's in it: components, versions, ecosystems, licences, direct and transitive dependencies, and how it measures up to the minimum elements. Load a second one to see what changed between two releases. Runs entirely in your browser.",
+    "date": "2026-12-18",
+    "status": "published",
+    "area": "supply-chain",
+    "areas": [],
+    "concepts": [
+      "sbom"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "CycloneDX 1.2–1.7 · SPDX 2.2/2.3"
+    },
+    "evidence": [],
+    "widget": "sbom"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

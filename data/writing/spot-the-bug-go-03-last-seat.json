@@ -1,0 +1,80 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-03-last-seat",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
+  "title": "Spot the bug: Go 03: the last seat",
+  "data": {
+    "title": "Spot the bug: Go 03: the last seat",
+    "description": "Buying a ticket in Go: count the sold seats, compare with the capacity, insert the ticket, update the counter. Each step is correct. Is the whole?",
+    "date": "2026-12-17",
+    "status": "published",
+    "type": "explainer",
+    "area": "secure-design",
+    "areas": [],
+    "concepts": [],
+    "cwe": [
+      362
+    ],
+    "owasp": [
+      "A06:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 3,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "362",
+        "url": "https://synt0x.com/cwe/362/",
+        "json": "https://synt0x.com/data/cwe/362.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A06:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a06/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a06.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-RACE-01",
+        "url": "https://synt0x.com/cases/va-race-01/",
+        "json": "https://synt0x.com/data/case/va-race-01.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

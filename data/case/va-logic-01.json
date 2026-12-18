@@ -93,6 +93,13 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-04-payment-notification",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-04-payment-notification.json",
+        "via": "text"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

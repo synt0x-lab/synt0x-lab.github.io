@@ -1,0 +1,57 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "security-txt",
+  "url": "https://synt0x.com/tools/security-txt/",
+  "title": "security.txt generator and validator",
+  "data": {
+    "title": "security.txt generator and validator",
+    "description": "Build a security.txt file from a form, or paste an existing one and check it against RFC 9116: required fields, expiry, URIs, the PGP signature block, Canonical against where the file is served, and the misspellings parsers silently ignore. Runs entirely in your browser.",
+    "date": "2026-12-18",
+    "status": "published",
+    "area": "vulnerability-management",
+    "areas": [],
+    "concepts": [
+      "security-txt",
+      "cvd"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "RFC 9116"
+    },
+    "evidence": [],
+    "widget": "sectxt"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "security-txt",
+        "url": "https://synt0x.com/concepts/security-txt/",
+        "json": "https://synt0x.com/data/concept/security-txt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cvd",
+        "url": "https://synt0x.com/concepts/cvd/",
+        "json": "https://synt0x.com/data/concept/cvd.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ],
+    "from": []
+  }
+}

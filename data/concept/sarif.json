@@ -22,6 +22,15 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "tool",
+        "id": "sarif-viewer",
+        "url": "https://synt0x.com/tools/sarif-viewer/",
+        "json": "https://synt0x.com/data/tool/sarif-viewer.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }

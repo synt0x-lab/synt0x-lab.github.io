@@ -1,0 +1,97 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "uuid-timestamp-decoder",
+  "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+  "title": "UUID and timestamp decoder",
+  "data": {
+    "title": "UUID and timestamp decoder",
+    "description": "Paste URLs, logs or bare IDs and see what the identifiers give away: UUID version, creation time, the MAC address in v1 UUIDs, the counter in MongoDB ObjectIds, and whether they can be guessed. Converts Unix, Windows FILETIME, Chrome and Snowflake timestamps. Runs entirely in your browser.",
+    "date": "2026-12-18",
+    "status": "published",
+    "area": "access-control",
+    "areas": [
+      "pentesting"
+    ],
+    "concepts": [
+      "idor"
+    ],
+    "cwe": [
+      340
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "RFC 9562 · ULID · ObjectId · epochs"
+    },
+    "evidence": [],
+    "widget": "idtime"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "idor",
+        "url": "https://synt0x.com/concepts/idor/",
+        "json": "https://synt0x.com/data/concept/idor.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "340",
+        "url": "https://synt0x.com/cwe/340/",
+        "json": "https://synt0x.com/data/cwe/340.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      }
+    ]
+  }
+}

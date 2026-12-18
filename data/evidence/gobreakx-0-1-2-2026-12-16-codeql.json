@@ -31,6 +31,27 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-05-issue-triage-workflow",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
+        "via": "text"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

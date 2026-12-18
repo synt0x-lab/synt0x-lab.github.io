@@ -103,6 +103,14 @@
         "field": "concepts"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "text"
+      }
+    ]
   }
 }

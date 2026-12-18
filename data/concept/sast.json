@@ -34,6 +34,14 @@
         "field": "concepts"
       },
       {
+        "entity": "tool",
+        "id": "sarif-viewer",
+        "url": "https://synt0x.com/tools/sarif-viewer/",
+        "json": "https://synt0x.com/data/tool/sarif-viewer.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

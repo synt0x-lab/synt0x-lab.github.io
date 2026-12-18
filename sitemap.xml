@@ -151,6 +151,7 @@
   <url><loc>https://synt0x.com/cwe/327/</loc></url>
   <url><loc>https://synt0x.com/cwe/331/</loc></url>
   <url><loc>https://synt0x.com/cwe/338/</loc></url>
+  <url><loc>https://synt0x.com/cwe/340/</loc></url>
   <url><loc>https://synt0x.com/cwe/345/</loc></url>
   <url><loc>https://synt0x.com/cwe/347/</loc></url>
   <url><loc>https://synt0x.com/cwe/352/</loc></url>
@@ -234,6 +235,7 @@
   <url><loc>https://synt0x.com/series/owasp-top-10-2025/</loc></url>
   <url><loc>https://synt0x.com/series/sast/</loc></url>
   <url><loc>https://synt0x.com/series/sbom/</loc></url>
+  <url><loc>https://synt0x.com/series/spot-the-bug-go/</loc></url>
   <url><loc>https://synt0x.com/tools/csp-evaluator/</loc></url>
   <url><loc>https://synt0x.com/tools/cvss-3-1-calculator/</loc></url>
   <url><loc>https://synt0x.com/tools/cvss-4-0-calculator/</loc></url>
@@ -241,10 +243,15 @@
   <url><loc>https://synt0x.com/tools/hash-identifier/</loc></url>
   <url><loc>https://synt0x.com/tools/jwt-inspector/</loc></url>
   <url><loc>https://synt0x.com/tools/oauth-oidc-analyzer/</loc></url>
+  <url><loc>https://synt0x.com/tools/owasp-risk-rating-calculator/</loc></url>
   <url><loc>https://synt0x.com/tools/saml-decoder/</loc></url>
+  <url><loc>https://synt0x.com/tools/sarif-viewer/</loc></url>
+  <url><loc>https://synt0x.com/tools/sbom-viewer/</loc></url>
   <url><loc>https://synt0x.com/tools/scope-cidr-checker/</loc></url>
   <url><loc>https://synt0x.com/tools/secret-finder/</loc></url>
   <url><loc>https://synt0x.com/tools/security-headers-analyzer/</loc></url>
+  <url><loc>https://synt0x.com/tools/security-txt/</loc></url>
+  <url><loc>https://synt0x.com/tools/uuid-timestamp-decoder/</loc></url>
   <url><loc>https://synt0x.com/tools/x509-decoder/</loc></url>
   <url><loc>https://synt0x.com/writing/</loc></url>
   <url><loc>https://synt0x.com/writing/crack-the-interview-authorization-idor/</loc></url>
@@ -263,4 +270,9 @@
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-devlog-0/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-01-event-search/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-03-last-seat/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/</loc></url>
 </urlset>

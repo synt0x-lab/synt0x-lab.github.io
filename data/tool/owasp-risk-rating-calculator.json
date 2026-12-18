@@ -1,0 +1,48 @@
+{
+  "$schema": "https://synt0x.com/data/schema/tool.v1.json",
+  "entity": "tool",
+  "id": "owasp-risk-rating-calculator",
+  "url": "https://synt0x.com/tools/owasp-risk-rating-calculator/",
+  "title": "OWASP Risk Rating calculator",
+  "data": {
+    "title": "OWASP Risk Rating calculator",
+    "description": "Rate the risk of a finding with the OWASP Risk Rating Methodology: sixteen likelihood and impact factors, technical and business impact side by side, the severity matrix, and a shareable vector. Runs entirely in your browser.",
+    "date": "2026-12-18",
+    "status": "published",
+    "area": "vulnerability-management",
+    "areas": [
+      "secure-design"
+    ],
+    "concepts": [],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "spec": {
+      "name": "OWASP Risk Rating Methodology"
+    },
+    "evidence": [],
+    "widget": "owasprr"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "areas"
+      }
+    ],
+    "from": []
+  }
+}

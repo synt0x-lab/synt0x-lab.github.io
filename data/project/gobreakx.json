@@ -31,6 +31,46 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-03-last-seat",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-03-last-seat.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-04-payment-notification",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-04-payment-notification.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-05-issue-triage-workflow",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
         "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
         "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
         "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",

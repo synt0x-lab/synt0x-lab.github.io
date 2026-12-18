@@ -1,7 +1,7 @@
 {
   "entity": "cwe",
   "schema": "https://synt0x.com/data/schema/cwe.v1.json",
-  "count": 58,
+  "count": 59,
   "items": [
     {
       "id": "22",
@@ -116,6 +116,12 @@
       "title": "CWE-338",
       "url": "https://synt0x.com/cwe/338/",
       "json": "https://synt0x.com/data/cwe/338.json"
+    },
+    {
+      "id": "340",
+      "title": "CWE-340",
+      "url": "https://synt0x.com/cwe/340/",
+      "json": "https://synt0x.com/data/cwe/340.json"
     },
     {
       "id": "345",

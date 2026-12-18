@@ -142,6 +142,13 @@
         "field": "series"
       },
       {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
+        "via": "text"
+      },
+      {
         "entity": "writing",
         "id": "crack-the-interview-authorization-idor",
         "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
@@ -162,6 +169,13 @@
         "id": "crack-the-interview-ssrf-cloud-metadata",
         "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "text"
+      },
+      {
+        "entity": "tool",
+        "id": "uuid-timestamp-decoder",
+        "url": "https://synt0x.com/tools/uuid-timestamp-decoder/",
+        "json": "https://synt0x.com/data/tool/uuid-timestamp-decoder.json",
         "via": "text"
       }
     ]

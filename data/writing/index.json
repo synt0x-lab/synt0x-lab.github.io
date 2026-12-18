@@ -1,13 +1,43 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 16,
+  "count": 21,
   "items": [
     {
       "id": "owasp-top-10-2025-a04-cryptographic-failures",
       "title": "OWASP Top 10:2025 A04: Cryptographic Failures",
       "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
       "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json"
+    },
+    {
+      "id": "spot-the-bug-go-01-event-search",
+      "title": "Spot the bug: Go 01: the event search",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json"
+    },
+    {
+      "id": "spot-the-bug-go-02-public-event-sort",
+      "title": "Spot the bug: Go 02: sorting the public event list",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json"
+    },
+    {
+      "id": "spot-the-bug-go-03-last-seat",
+      "title": "Spot the bug: Go 03: the last seat",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-03-last-seat.json"
+    },
+    {
+      "id": "spot-the-bug-go-04-payment-notification",
+      "title": "Spot the bug: Go 04: the payment notification",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-04-payment-notification.json"
+    },
+    {
+      "id": "spot-the-bug-go-05-issue-triage-workflow",
+      "title": "Spot the bug: Go 05: the issue triage workflow",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json"
     },
     {
       "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-05-issue-triage-workflow",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+  "title": "Spot the bug: Go 05: the issue triage workflow",
+  "data": {
+    "title": "Spot the bug: Go 05: the issue triage workflow",
+    "description": "Not all code in a Go repository is Go. A GitHub Actions workflow that labels new issues: what can a stranger who opens an issue do with it?",
+    "date": "2026-12-17",
+    "status": "published",
+    "type": "explainer",
+    "area": "supply-chain",
+    "areas": [],
+    "concepts": [
+      "command-injection"
+    ],
+    "cwe": [
+      94
+    ],
+    "owasp": [
+      "A03:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 5,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "command-injection",
+        "url": "https://synt0x.com/concepts/command-injection/",
+        "json": "https://synt0x.com/data/concept/command-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "94",
+        "url": "https://synt0x.com/cwe/94/",
+        "json": "https://synt0x.com/data/cwe/94.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CI-01",
+        "url": "https://synt0x.com/cases/va-ci-01/",
+        "json": "https://synt0x.com/data/case/va-ci-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-actionlint",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-actionlint/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-actionlint.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zizmor",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zizmor/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zizmor.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

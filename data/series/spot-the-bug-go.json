@@ -1,0 +1,59 @@
+{
+  "$schema": "https://synt0x.com/data/schema/series.v1.json",
+  "entity": "series",
+  "id": "spot-the-bug-go",
+  "url": "https://synt0x.com/series/spot-the-bug-go/",
+  "title": "Spot the bug: Go",
+  "data": {
+    "id": "spot-the-bug-go",
+    "title": "Spot the bug: Go",
+    "description": "Go code-review puzzles from gobreakx, an insecure, vulnerable Go web app: a snippet, a question, then the answer with the fix and which scanners caught it.",
+    "format": "standard",
+    "status": "ongoing"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-03-last-seat",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-03-last-seat.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-04-payment-notification",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-04-payment-notification/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-04-payment-notification.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-05-issue-triage-workflow",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ]
+  }
+}

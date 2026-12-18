@@ -43,10 +43,28 @@
       "url": "/tools/oauth-oidc-analyzer/"
     },
     {
+      "id": "owasp-risk-rating-calculator",
+      "entity": "tool",
+      "title": "OWASP Risk Rating calculator",
+      "url": "/tools/owasp-risk-rating-calculator/"
+    },
+    {
       "id": "saml-decoder",
       "entity": "tool",
       "title": "SAML message decoder",
       "url": "/tools/saml-decoder/"
+    },
+    {
+      "id": "sarif-viewer",
+      "entity": "tool",
+      "title": "SARIF viewer",
+      "url": "/tools/sarif-viewer/"
+    },
+    {
+      "id": "sbom-viewer",
+      "entity": "tool",
+      "title": "SBOM viewer and diff",
+      "url": "/tools/sbom-viewer/"
     },
     {
       "id": "scope-cidr-checker",
@@ -65,6 +83,18 @@
       "entity": "tool",
       "title": "Security headers and cookie analyzer",
       "url": "/tools/security-headers-analyzer/"
+    },
+    {
+      "id": "security-txt",
+      "entity": "tool",
+      "title": "security.txt generator and validator",
+      "url": "/tools/security-txt/"
+    },
+    {
+      "id": "uuid-timestamp-decoder",
+      "entity": "tool",
+      "title": "UUID and timestamp decoder",
+      "url": "/tools/uuid-timestamp-decoder/"
     },
     {
       "id": "x509-decoder",
@@ -947,6 +977,12 @@
       "entity": "cwe",
       "title": "CWE-338",
       "url": "/cwe/338/"
+    },
+    {
+      "id": "CWE-340",
+      "entity": "cwe",
+      "title": "CWE-340",
+      "url": "/cwe/340/"
     },
     {
       "id": "CWE-345",
