@@ -201,6 +201,22 @@
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-trufflehog/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zizmor/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-actionlint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-checkov/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-codeql/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-gitleaks/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-gosec/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-govulncheck/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-hadolint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-nuclei/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-opengrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-osv-scanner/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-semgrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-trivy-config/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-trivy-fs/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-trufflehog/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-zap/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-zizmor/</loc></url>
   <url><loc>https://synt0x.com/learn/</loc></url>
   <url><loc>https://synt0x.com/methodology/</loc></url>
   <url><loc>https://synt0x.com/owasp/api-2023/api1/</loc></url>
@@ -229,6 +245,7 @@
   <url><loc>https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</loc></url>
   <url><loc>https://synt0x.com/results/gobreakx/</loc></url>
   <url><loc>https://synt0x.com/results/gobreakx/0.1.2/</loc></url>
+  <url><loc>https://synt0x.com/results/gobreakx/0.1.3/</loc></url>
   <url><loc>https://synt0x.com/search/</loc></url>
   <url><loc>https://synt0x.com/series/</loc></url>
   <url><loc>https://synt0x.com/series/crack-the-interview/</loc></url>
@@ -286,4 +303,5 @@
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-13-event-page/</loc></url>
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-14-event-slug/</loc></url>
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/</loc></url>
+  <url><loc>https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</loc></url>
 </urlset>

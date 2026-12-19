@@ -1,0 +1,122 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-16-slide-download",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+  "title": "Spot the bug: Go 16: the slide download",
+  "data": {
+    "title": "Spot the bug: Go 16: the slide download",
+    "description": "A Go handler serves uploaded slides by name from the event's folder, joined with filepath.Join, which cleans the path. Can a member read files outside the folder?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "untrusted-input",
+    "areas": [],
+    "concepts": [],
+    "cwe": [
+      22
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 16,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "22",
+        "url": "https://synt0x.com/cwe/22/",
+        "json": "https://synt0x.com/data/cwe/22.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-TRAV-01",
+        "url": "https://synt0x.com/cases/va-trav-01/",
+        "json": "https://synt0x.com/data/case/va-trav-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-nuclei.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-3-2026-12-19-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-3-2026-12-19-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-3-2026-12-19-zap.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

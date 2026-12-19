@@ -60,16 +60,16 @@
         {
           "role": "source",
           "file": "internal/slides/download.go",
-          "line": 14
+          "line": 13
         },
         {
           "role": "sink",
           "file": "internal/slides/download.go",
-          "line": 20
+          "line": 30
         }
       ]
     },
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "links": {
     "to": [
@@ -90,6 +90,21 @@
         "field": "owasp"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-16-slide-download",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-16-slide-download.json",
+        "via": "text"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
   }
 }

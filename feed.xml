@@ -96,6 +96,14 @@
       <description>The confirmation mail of a Go ticketing app has a one-click cancel link. The app uses SameSite cookies and Go&apos;s CrossOriginProtection. Can another site cancel your ticket?</description>
     </item>
     <item>
+      <title>Spot the bug: Go 16: the slide download</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go handler serves uploaded slides by name from the event&apos;s folder, joined with filepath.Join, which cleans the path. Can a member read files outside the folder?</description>
+    </item>
+    <item>
       <title>OWASP Risk Rating calculator</title>
       <link>https://synt0x.com/tools/owasp-risk-rating-calculator/</link>
       <guid isPermaLink="true">https://synt0x.com/tools/owasp-risk-rating-calculator/</guid>
@@ -197,7 +205,7 @@
       <guid isPermaLink="true">https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>research</category>
-      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.2: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
+      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.3: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
     </item>
     <item>
       <title>gobreakx: a vulnerable Go web app that knows its own answers</title>

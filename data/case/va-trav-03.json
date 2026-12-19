@@ -7,7 +7,7 @@
   "data": {
     "id": "VA-TRAV-03",
     "title": "Upload with a user-chosen file name through os.Root (trap)",
-    "summary": "The slide upload writes to a path built from a user-chosen name, but through an os.Root, which keeps every write inside the slide directory.",
+    "summary": "The slide upload writes to a path built from a user-chosen name, but through an os.Root on the event's folder, which keeps every write inside that folder.",
     "status": "v1",
     "trap": true,
     "owasp": [
@@ -49,28 +49,28 @@
         {
           "role": "source",
           "file": "internal/slides/slides.go",
-          "line": 95
+          "line": 109
         },
         {
           "role": "sink",
           "file": "internal/slides/slides.go",
-          "line": 104
+          "line": 119
         }
       ],
       "secure": [
         {
           "role": "source",
           "file": "internal/slides/slides.go",
-          "line": 95
+          "line": 109
         },
         {
           "role": "sink",
           "file": "internal/slides/slides.go",
-          "line": 104
+          "line": 119
         }
       ]
     },
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "links": {
     "to": [
@@ -91,6 +91,14 @@
         "field": "owasp"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
   }
 }

@@ -78,6 +78,13 @@
       <description>The confirmation mail of a Go ticketing app has a one-click cancel link. The app uses SameSite cookies and Go&apos;s CrossOriginProtection. Can another site cancel your ticket?</description>
     </item>
     <item>
+      <title>Spot the bug: Go 16: the slide download</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Go handler serves uploaded slides by name from the event&apos;s folder, joined with filepath.Join, which cleans the path. Can a member read files outside the folder?</description>
+    </item>
+    <item>
       <title>Spot the bug: Go 01: the event search</title>
       <link>https://synt0x.com/writing/spot-the-bug-go-01-event-search/</link>
       <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-01-event-search/</guid>

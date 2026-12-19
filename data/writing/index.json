@@ -1,7 +1,7 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 32,
+  "count": 33,
   "items": [
     {
       "id": "crack-the-interview-vulnerability-prioritization",
@@ -68,6 +68,12 @@
       "title": "Spot the bug: Go 15: the cancel link",
       "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
       "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json"
+    },
+    {
+      "id": "spot-the-bug-go-16-slide-download",
+      "title": "Spot the bug: Go 16: the slide download",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-16-slide-download.json"
     },
     {
       "id": "owasp-top-10-2025-a04-cryptographic-failures",

@@ -38,6 +38,14 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-16-slide-download",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-16-slide-download.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-01-event-search",
         "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
