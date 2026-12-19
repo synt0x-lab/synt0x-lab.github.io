@@ -137,6 +137,21 @@
         "via": "text"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-07-ticket-reference",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-07-ticket-reference.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-09-entry-code",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-09-entry-code/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-09-entry-code.json",
+        "via": "text"
+      }
+    ]
   }
 }

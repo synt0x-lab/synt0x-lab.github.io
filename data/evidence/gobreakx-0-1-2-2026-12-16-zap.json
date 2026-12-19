@@ -32,6 +32,20 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-06-my-ticket",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-08-signing-in",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-08-signing-in.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-01-event-search",
         "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",

@@ -14,6 +14,14 @@
     "to": [],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-09-entry-code",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-09-entry-code/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-09-entry-code.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
         "entity": "case",
         "id": "VA-INTEG-02",
         "url": "https://synt0x.com/cases/va-integ-02/",

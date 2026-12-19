@@ -151,6 +151,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-08-signing-in",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-08-signing-in.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-password-storage-crypto",
         "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",

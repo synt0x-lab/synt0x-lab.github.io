@@ -70,6 +70,13 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-07-ticket-reference",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-07-ticket-reference.json",
+        "via": "text"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

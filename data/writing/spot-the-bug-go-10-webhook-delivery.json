@@ -1,0 +1,97 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-10-webhook-delivery",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/",
+  "title": "Spot the bug: Go 10: the webhook delivery",
+  "data": {
+    "title": "Spot the bug: Go 10: the webhook delivery",
+    "description": "A Go webhook feature refuses URLs that resolve to internal addresses when they are registered. Deliveries come later, from a job queue. Is the network still protected?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "untrusted-input",
+    "areas": [],
+    "concepts": [
+      "ssrf"
+    ],
+    "cwe": [
+      918
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 10,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "ssrf",
+        "url": "https://synt0x.com/concepts/ssrf/",
+        "json": "https://synt0x.com/data/concept/ssrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "918",
+        "url": "https://synt0x.com/cwe/918/",
+        "json": "https://synt0x.com/data/cwe/918.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-SSRF-02",
+        "url": "https://synt0x.com/cases/va-ssrf-02/",
+        "json": "https://synt0x.com/data/case/va-ssrf-02.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-ssrf-cloud-metadata",
+        "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

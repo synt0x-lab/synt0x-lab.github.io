@@ -1,8 +1,38 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 21,
+  "count": 26,
   "items": [
+    {
+      "id": "spot-the-bug-go-06-my-ticket",
+      "title": "Spot the bug: Go 06: my ticket",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json"
+    },
+    {
+      "id": "spot-the-bug-go-07-ticket-reference",
+      "title": "Spot the bug: Go 07: the ticket reference",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-07-ticket-reference.json"
+    },
+    {
+      "id": "spot-the-bug-go-08-signing-in",
+      "title": "Spot the bug: Go 08: signing in",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-08-signing-in.json"
+    },
+    {
+      "id": "spot-the-bug-go-09-entry-code",
+      "title": "Spot the bug: Go 09: the entry code",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-09-entry-code/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-09-entry-code.json"
+    },
+    {
+      "id": "spot-the-bug-go-10-webhook-delivery",
+      "title": "Spot the bug: Go 10: the webhook delivery",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-10-webhook-delivery.json"
+    },
     {
       "id": "owasp-top-10-2025-a04-cryptographic-failures",
       "title": "OWASP Top 10:2025 A04: Cryptographic Failures",

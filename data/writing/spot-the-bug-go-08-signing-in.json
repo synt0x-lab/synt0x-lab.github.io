@@ -1,0 +1,120 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-08-signing-in",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+  "title": "Spot the bug: Go 08: signing in",
+  "data": {
+    "title": "Spot the bug: Go 08: signing in",
+    "description": "A Go sign-in that starts a session: a random 32-byte ID, stored only as a hash, in a SameSite cookie. Where does the session ID come from, and who could have chosen it?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "session",
+      "cookies"
+    ],
+    "cwe": [
+      384
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 8,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "cookies",
+        "url": "https://synt0x.com/concepts/cookies/",
+        "json": "https://synt0x.com/data/concept/cookies.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "384",
+        "url": "https://synt0x.com/cwe/384/",
+        "json": "https://synt0x.com/data/cwe/384.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-02",
+        "url": "https://synt0x.com/cases/va-auth-02/",
+        "json": "https://synt0x.com/data/case/va-auth-02.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-nuclei.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zap.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

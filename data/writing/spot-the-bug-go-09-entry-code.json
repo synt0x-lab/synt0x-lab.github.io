@@ -1,0 +1,123 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-09-entry-code",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-09-entry-code/",
+  "title": "Spot the bug: Go 09: the entry code",
+  "data": {
+    "title": "Spot the bug: Go 09: the entry code",
+    "description": "The QR code on a ticket is the ticket ID and an HMAC over it, and the Go check-in compares the two with a small helper. Can someone forge a code for a ticket they don't have?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "cryptography",
+    "areas": [],
+    "concepts": [],
+    "cwe": [
+      208
+    ],
+    "owasp": [
+      "A08:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 9,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "cryptography",
+        "url": "https://synt0x.com/areas/cryptography/",
+        "json": "https://synt0x.com/data/area/cryptography.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "208",
+        "url": "https://synt0x.com/cwe/208/",
+        "json": "https://synt0x.com/data/cwe/208.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-INTEG-02",
+        "url": "https://synt0x.com/cases/va-integ-02/",
+        "json": "https://synt0x.com/data/case/va-integ-02.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a04-cryptographic-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-07-ticket-reference",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-07-ticket-reference.json",
+        "via": "text"
+      }
+    ]
+  }
+}

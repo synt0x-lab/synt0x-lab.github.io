@@ -6,7 +6,42 @@
     <description>The Spot the bug: Go series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/spot-the-bug-go/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Spot the bug: Go 06: my ticket</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Go handler that shows a signed-in user one ticket by its ID. The route needs a login, the query is parameterized. Is that enough?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 07: the ticket reference</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Every ticket gets a short reference picked with math/rand, and a static analyser flags it as a weak random value. Fix it, or close the finding?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 08: signing in</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-08-signing-in/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-08-signing-in/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Go sign-in that starts a session: a random 32-byte ID, stored only as a hash, in a SameSite cookie. Where does the session ID come from, and who could have chosen it?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 09: the entry code</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-09-entry-code/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-09-entry-code/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The QR code on a ticket is the ticket ID and an HMAC over it, and the Go check-in compares the two with a small helper. Can someone forge a code for a ticket they don&apos;t have?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 10: the webhook delivery</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Go webhook feature refuses URLs that resolve to internal addresses when they are registered. Deliveries come later, from a job queue. Is the network still protected?</description>
+    </item>
     <item>
       <title>Spot the bug: Go 01: the event search</title>
       <link>https://synt0x.com/writing/spot-the-bug-go-01-event-search/</link>

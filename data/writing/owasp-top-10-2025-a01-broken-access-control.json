@@ -166,6 +166,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-06-my-ticket",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-ssrf-cloud-metadata",
         "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",

@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-10-webhook-delivery",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-10-webhook-delivery.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-ssrf-cloud-metadata",
         "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",

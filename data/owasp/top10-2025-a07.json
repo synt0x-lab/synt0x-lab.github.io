@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-08-signing-in",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-08-signing-in.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-sessions-jwt-oauth-oidc",
         "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
