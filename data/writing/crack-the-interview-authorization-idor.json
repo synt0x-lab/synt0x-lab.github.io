@@ -175,6 +175,13 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-11-my-profile",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-11-my-profile.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a01-broken-access-control",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",

@@ -107,6 +107,13 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "text"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

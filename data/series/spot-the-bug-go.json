@@ -56,6 +56,46 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-11-my-profile",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-11-my-profile.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-12-api-token",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-12-api-token.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-15-cancel-link",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-01-event-search",
         "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",

@@ -46,6 +46,27 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-15-cancel-link",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-01-event-search",
         "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",

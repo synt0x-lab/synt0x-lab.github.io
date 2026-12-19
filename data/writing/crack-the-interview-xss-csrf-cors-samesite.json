@@ -170,6 +170,20 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-15-cancel-link",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-injection",
         "url": "https://synt0x.com/writing/crack-the-interview-injection/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",

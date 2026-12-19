@@ -31,6 +31,14 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-11-my-profile",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-11-my-profile.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
         "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
         "json": "https://synt0x.com/data/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers.json",

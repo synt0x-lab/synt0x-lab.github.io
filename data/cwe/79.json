@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-xss-csrf-cors-samesite",
         "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",

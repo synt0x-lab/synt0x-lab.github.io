@@ -14,6 +14,14 @@
     "to": [],
     "from": [
       {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
         "entity": "case",
         "id": "VA-REDOS-01",
         "url": "https://synt0x.com/cases/va-redos-01/",

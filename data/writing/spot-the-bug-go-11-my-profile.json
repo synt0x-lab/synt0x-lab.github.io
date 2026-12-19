@@ -1,0 +1,132 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-11-my-profile",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+  "title": "Spot the bug: Go 11: my profile",
+  "data": {
+    "title": "Spot the bug: Go 11: my profile",
+    "description": "A Go handler lets users change their display name. It reuses the update path of the admin screen and clears the one field users must not touch. Is that enough?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "access-control",
+    "areas": [],
+    "concepts": [
+      "mass-assignment"
+    ],
+    "cwe": [
+      915
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 11,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "mass-assignment",
+        "url": "https://synt0x.com/concepts/mass-assignment/",
+        "json": "https://synt0x.com/data/concept/mass-assignment.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "915",
+        "url": "https://synt0x.com/cwe/915/",
+        "json": "https://synt0x.com/data/cwe/915.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A01:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a01/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a01.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-MASS-01",
+        "url": "https://synt0x.com/cases/va-mass-01/",
+        "json": "https://synt0x.com/data/case/va-mass-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

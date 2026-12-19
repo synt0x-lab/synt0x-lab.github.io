@@ -28,6 +28,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a02-security-misconfiguration",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",

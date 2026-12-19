@@ -1,0 +1,148 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-13-event-page",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+  "title": "Spot the bug: Go 13: the public event page",
+  "data": {
+    "title": "Spot the bug: Go 13: the public event page",
+    "description": "A Go handler renders an event description from Markdown into an html/template page, which escapes everything. Can an organizer still put their own HTML on the page?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "untrusted-input",
+    "areas": [],
+    "concepts": [
+      "xss",
+      "csp"
+    ],
+    "cwe": [
+      79
+    ],
+    "owasp": [
+      "A05:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 13,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "79",
+        "url": "https://synt0x.com/cwe/79/",
+        "json": "https://synt0x.com/data/cwe/79.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-XSS-01",
+        "url": "https://synt0x.com/cases/va-xss-01/",
+        "json": "https://synt0x.com/data/case/va-xss-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-nuclei.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zap.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

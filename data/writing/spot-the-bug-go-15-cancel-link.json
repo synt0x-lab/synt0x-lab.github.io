@@ -1,0 +1,120 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-15-cancel-link",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+  "title": "Spot the bug: Go 15: the cancel link",
+  "data": {
+    "title": "Spot the bug: Go 15: the cancel link",
+    "description": "The confirmation mail of a Go ticketing app has a one-click cancel link. The app uses SameSite cookies and Go's CrossOriginProtection. Can another site cancel your ticket?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "browser-security",
+    "areas": [],
+    "concepts": [
+      "csrf",
+      "samesite"
+    ],
+    "cwe": [
+      352
+    ],
+    "owasp": [
+      "A08:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 15,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "csrf",
+        "url": "https://synt0x.com/concepts/csrf/",
+        "json": "https://synt0x.com/data/concept/csrf.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "samesite",
+        "url": "https://synt0x.com/concepts/samesite/",
+        "json": "https://synt0x.com/data/concept/samesite.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "352",
+        "url": "https://synt0x.com/cwe/352/",
+        "json": "https://synt0x.com/data/cwe/352.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-CSRF-01",
+        "url": "https://synt0x.com/cases/va-csrf-01/",
+        "json": "https://synt0x.com/data/case/va-csrf-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-nuclei.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-zap.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

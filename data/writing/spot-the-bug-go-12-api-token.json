@@ -1,0 +1,125 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "spot-the-bug-go-12-api-token",
+  "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
+  "title": "Spot the bug: Go 12: the API token",
+  "data": {
+    "title": "Spot the bug: Go 12: the API token",
+    "description": "A Go service verifies its JWT API tokens with a key function that never looks at the token's algorithm, the pattern behind alg: none and key confusion. Is it a bug here?",
+    "date": "2026-12-19",
+    "status": "published",
+    "type": "explainer",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "jwt"
+    ],
+    "cwe": [
+      347
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "spot-the-bug-go",
+    "part": 12,
+    "project": "gobreakx"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "347",
+        "url": "https://synt0x.com/cwe/347/",
+        "json": "https://synt0x.com/data/cwe/347.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "spot-the-bug-go",
+        "url": "https://synt0x.com/series/spot-the-bug-go/",
+        "json": "https://synt0x.com/data/series/spot-the-bug-go.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "case",
+        "id": "VA-AUTH-03",
+        "url": "https://synt0x.com/cases/va-auth-03/",
+        "json": "https://synt0x.com/data/case/va-auth-03.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-codeql.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-gosec.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-opengrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gobreakx-0-1-2-2026-12-16-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-2-2026-12-16-semgrep.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

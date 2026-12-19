@@ -23,6 +23,14 @@
       },
       {
         "entity": "writing",
+        "id": "spot-the-bug-go-15-cancel-link",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-authorization-idor",
         "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",

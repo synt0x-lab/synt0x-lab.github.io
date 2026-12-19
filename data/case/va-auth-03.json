@@ -90,6 +90,14 @@
         "field": "concepts"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-12-api-token",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-12-api-token.json",
+        "via": "text"
+      }
+    ]
   }
 }

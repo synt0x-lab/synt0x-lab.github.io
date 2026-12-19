@@ -78,6 +78,14 @@
         "field": "owasp"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "text"
+      }
+    ]
   }
 }

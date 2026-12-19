@@ -1,7 +1,7 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 27,
+  "count": 32,
   "items": [
     {
       "id": "crack-the-interview-vulnerability-prioritization",
@@ -38,6 +38,36 @@
       "title": "Spot the bug: Go 10: the webhook delivery",
       "url": "https://synt0x.com/writing/spot-the-bug-go-10-webhook-delivery/",
       "json": "https://synt0x.com/data/writing/spot-the-bug-go-10-webhook-delivery.json"
+    },
+    {
+      "id": "spot-the-bug-go-11-my-profile",
+      "title": "Spot the bug: Go 11: my profile",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-11-my-profile.json"
+    },
+    {
+      "id": "spot-the-bug-go-12-api-token",
+      "title": "Spot the bug: Go 12: the API token",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-12-api-token.json"
+    },
+    {
+      "id": "spot-the-bug-go-13-event-page",
+      "title": "Spot the bug: Go 13: the public event page",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json"
+    },
+    {
+      "id": "spot-the-bug-go-14-event-slug",
+      "title": "Spot the bug: Go 14: the event slug",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json"
+    },
+    {
+      "id": "spot-the-bug-go-15-cancel-link",
+      "title": "Spot the bug: Go 15: the cancel link",
+      "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+      "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json"
     },
     {
       "id": "owasp-top-10-2025-a04-cryptographic-failures",

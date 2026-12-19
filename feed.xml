@@ -56,6 +56,46 @@
       <description>A Go webhook feature refuses URLs that resolve to internal addresses when they are registered. Deliveries come later, from a job queue. Is the network still protected?</description>
     </item>
     <item>
+      <title>Spot the bug: Go 11: my profile</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-11-my-profile/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-11-my-profile/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go handler lets users change their display name. It reuses the update path of the admin screen and clears the one field users must not touch. Is that enough?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 12: the API token</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-12-api-token/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-12-api-token/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go service verifies its JWT API tokens with a key function that never looks at the token&apos;s algorithm, the pattern behind alg: none and key confusion. Is it a bug here?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 13: the public event page</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-13-event-page/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-13-event-page/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go handler renders an event description from Markdown into an html/template page, which escapes everything. Can an organizer still put their own HTML on the page?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 14: the event slug</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-14-event-slug/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-14-event-slug/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A Go service checks event slugs with a regular expression that nests one quantified group inside another, the textbook ReDoS pattern. Can a long slug take the server down?</description>
+    </item>
+    <item>
+      <title>Spot the bug: Go 15: the cancel link</title>
+      <link>https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The confirmation mail of a Go ticketing app has a one-click cancel link. The app uses SameSite cookies and Go&apos;s CrossOriginProtection. Can another site cancel your ticket?</description>
+    </item>
+    <item>
       <title>OWASP Risk Rating calculator</title>
       <link>https://synt0x.com/tools/owasp-risk-rating-calculator/</link>
       <guid isPermaLink="true">https://synt0x.com/tools/owasp-risk-rating-calculator/</guid>
