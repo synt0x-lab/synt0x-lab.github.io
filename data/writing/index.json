@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "id": "crack-the-interview-vulnerability-prioritization",
+      "title": "Crack the Interview: prioritizing vulnerabilities",
+      "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json"
+    },
     {
       "id": "spot-the-bug-go-06-my-ticket",
       "title": "Spot the bug: Go 06: my ticket",

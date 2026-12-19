@@ -27,6 +27,14 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "crack-the-interview-vulnerability-prioritization",
+        "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
         "entity": "tool",
         "id": "cvss-3-1-calculator",
         "url": "https://synt0x.com/tools/cvss-3-1-calculator/",

@@ -6,7 +6,14 @@
     <description>The Crack the Interview series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/crack-the-interview/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: prioritizing vulnerabilities</title>
+      <link>https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&quot;You have 300 findings and one sprint. What do you fix first?&quot; What CVSS measures and what it doesn&apos;t, EPSS and the CISA KEV catalog, environmental context, SSVC, reachability, and a practical way to turn a scanner export into a short, defensible plan.</description>
+    </item>
     <item>
       <title>Crack the Interview: threat modeling in 45 minutes</title>
       <link>https://synt0x.com/writing/crack-the-interview-threat-modeling/</link>

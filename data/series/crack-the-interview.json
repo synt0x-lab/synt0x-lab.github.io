@@ -17,6 +17,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-vulnerability-prioritization",
+        "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-threat-modeling",
         "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",

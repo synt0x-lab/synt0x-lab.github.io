@@ -25,6 +25,15 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-vulnerability-prioritization",
+        "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }
