@@ -12,10 +12,11 @@
     "area": "pentesting",
     "areas": [],
     "kind": "application",
+    "repo": "https://github.com/synt0x-lab/pentmax",
     "license": "AGPL-3.0-only (CLI: Apache-2.0)",
     "language": "Go · TypeScript",
-    "version": "pre-release",
-    "projectStatus": "release preparation"
+    "version": "0.1.0",
+    "projectStatus": "released"
   },
   "links": {
     "to": [

@@ -4,7 +4,7 @@
 <p>The existing tools are good at their part. SysReptor and WriteHat handle findings and reports, Ghostwriter adds project and infrastructure management, Dradis and PlexTrac add tool imports and client collaboration. The incidents happen in the gaps between them: testing a host that was never in scope, starting before anyone agreed to it, a client credential that still works a year after the engagement ended. None of these is a hard technical problem. They are bookkeeping failures, and bookkeeping is what software should do for us.</p>
 <p>Pentmax is meant to be <strong>one system of record for the whole engagement</strong>.</p>
 <h2 id="what-it-does">What it does<a class="anchor" href="#what-it-does" aria-label="Link to this section"></a></h2>
-<p>The features below follow the order of an engagement. Everything listed is built and tested in the current development build unless it is marked <em>planned</em> with its milestone.</p>
+<p>The features below follow the order of an engagement. Everything listed is built and tested in the 0.1.0 release unless it is marked <em>planned</em> with its milestone.</p>
 <h3 id="scoping-and-authorization">Scoping and authorization<a class="anchor" href="#scoping-and-authorization" aria-label="Link to this section"></a></h3>
 <ul>
 <li><strong>Clients, contacts and engagements</strong>, each engagement with an assigned team and a responsible owner.</li>
@@ -135,7 +135,7 @@
 <li><strong>The security testing so far is my own.</strong> The self-assessment was done by the person who wrote the code, so it shares my blind spots. Its report says so.</li>
 </ul>
 <h2 id="status">Status<a class="anchor" href="#status" aria-label="Link to this section"></a></h2>
-<p><strong>Not released yet.</strong> Every feature planned for the first release is built (M0–M9). The release work is under way: the full regression and live verification (M10.1) and the license decision with a third-party license inventory (M10.2) are done; the signed release pipeline (M10.3) and the last release blockers (M10.4) remain. Don’t put real client data into any build until the release criteria are met.</p>
+<p><strong>Released.</strong> Version 0.1.0, the first release, came out on 21 December 2026 with every feature planned for it (M0–M9). The images are signed and come with SBOMs and build provenance, and the deployment guide gives the commands that verify them before you run them.</p>
 <table>
 <thead>
 <tr>
@@ -189,13 +189,25 @@
 <td>Release readiness: full regression, license, signed release pipeline, release blockers</td>
 </tr>
 <tr>
-<td>M11–M14</td>
-<td>After the first release: daily workflow, more imports, legal hold and audit viewer, reporting extras</td>
+<td>M11</td>
+<td>Daily workflow (<em>planned</em>): engagement overview and filters, reminders, evidence upload comfort, evidence redaction and annotation, notification preferences and portal events</td>
+</tr>
+<tr>
+<td>M12</td>
+<td>Imports and library (<em>planned</em>): import-to-library matching, ZAP, Nuclei and OpenVAS/Greenbone imports, imports from the CLI and merging</td>
+</tr>
+<tr>
+<td>M13</td>
+<td>Retention and accountability (<em>planned</em>): legal hold and purge notice, audit viewer, read audit</td>
+</tr>
+<tr>
+<td>M14</td>
+<td>Reporting extras (<em>planned</em>): report version diff, testing activity log, per-recipient watermark</td>
 </tr>
 </tbody>
 </table>
 <h2 id="license">License<a class="anchor" href="#license" aria-label="Link to this section"></a></h2>
 <p>The server is licensed under the <strong>GNU Affero General Public License v3.0 only</strong>. Pentmax is a web platform, and plain GPL does nothing when someone runs a modified copy as a hosted service, because no binary is ever distributed; the AGPL’s section 13 closes that gap. The command-line client, <code>pentmax-cli</code>, is <strong>Apache-2.0</strong>: testers run it in scripts and pipelines, and a copyleft client would trigger legal reviews without protecting anything. A test keeps the boundary honest by failing if the client ever imports server code. Contributions will need a contributor license agreement, and none are accepted until a lawyer has reviewed it.</p>
 <p>Every image carries the license texts of everything bundled in it, generated during the image build from what was actually linked, and the build fails on a dependency whose license is not on an allow-list.</p>
-<p>The source code goes public with the first release. Until then, the devlog below follows the build one milestone at a time, several milestones behind the code.</p>
-</div><section class="block" aria-labelledby="timeline"><h2 class="section-title" id="timeline">Timeline</h2><ol class="timeline" aria-label="Project timeline, newest first"><li><a href="/writing/pentmax-devlog-0/">Pentmax project devlog #0: planning before the first line of code</a><div class="meta"><time datetime="2026-11-24">2026-11-24</time> · devlog</div></li></ol></section></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>release preparation</dd><dt>kind</dt><dd>application</dd><dt>language</dt><dd>Go · TypeScript</dd><dt>license</dt><dd>AGPL-3.0-only (CLI: Apache-2.0)</dd><dt>version</dt><dd>pre-release</dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>
+<p>The source code, the threat model and the hardening guide are public in the repository since the first release. The devlog below follows the build one milestone at a time, several milestones behind the code.</p>
+</div><section class="block" aria-labelledby="timeline"><h2 class="section-title" id="timeline">Timeline</h2><ol class="timeline" aria-label="Project timeline, newest first"><li><a href="/writing/pentmax-devlog-0/">Pentmax project devlog #0: planning before the first line of code</a><div class="meta"><time datetime="2026-11-24">2026-11-24</time> · devlog</div></li></ol></section></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>released</dd><dt>kind</dt><dd>application</dd><dt>language</dt><dd>Go · TypeScript</dd><dt>license</dt><dd>AGPL-3.0-only (CLI: Apache-2.0)</dd><dt>version</dt><dd>0.1.0</dd><dt>repo</dt><dd><a href="https://github.com/synt0x-lab/pentmax" rel="noopener noreferrer">github.com/synt0x-lab/pentmax</a></dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>
