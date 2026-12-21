@@ -1,0 +1,153 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "pentmax-security-architecture",
+  "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+  "title": "How Pentmax protects client data: the security architecture, end to end",
+  "data": {
+    "title": "How Pentmax protects client data: the security architecture, end to end",
+    "description": "A complete tour of how Pentmax protects the most sensitive data a pentest produces: the threat model, authentication, authorization, hostile content, encryption, reporting, the audit trail, backups, the runtime, the dependency update policy, license checks, the CI security gates and signed releases, plus how I tested it, the risks I accepted and what is still owed.",
+    "date": "2026-12-21",
+    "status": "published",
+    "type": "deep-dive",
+    "area": "secure-design",
+    "areas": [
+      "access-control",
+      "supply-chain"
+    ],
+    "concepts": [
+      "threat-modeling",
+      "session",
+      "csp",
+      "password-hashing",
+      "secrets",
+      "sbom"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "project": "pentmax"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "threat-modeling",
+        "url": "https://synt0x.com/concepts/threat-modeling/",
+        "json": "https://synt0x.com/data/concept/threat-modeling.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "csp",
+        "url": "https://synt0x.com/concepts/csp/",
+        "json": "https://synt0x.com/data/concept/csp.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "password-hashing",
+        "url": "https://synt0x.com/concepts/password-hashing/",
+        "json": "https://synt0x.com/data/concept/password-hashing.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "secrets",
+        "url": "https://synt0x.com/concepts/secrets/",
+        "json": "https://synt0x.com/data/concept/secrets.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "project",
+        "id": "pentmax",
+        "url": "https://synt0x.com/projects/pentmax/",
+        "json": "https://synt0x.com/data/project/pentmax.json",
+        "via": "meta",
+        "field": "project"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a04-cryptographic-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-threat-modeling",
+        "url": "https://synt0x.com/writing/crack-the-interview-threat-modeling/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-threat-modeling.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      }
+    ]
+  }
+}

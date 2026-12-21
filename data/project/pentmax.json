@@ -32,6 +32,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
         "id": "pentmax-devlog-0",
         "url": "https://synt0x.com/writing/pentmax-devlog-0/",
         "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",

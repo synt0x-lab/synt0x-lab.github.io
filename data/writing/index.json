@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 33,
+  "count": 34,
   "items": [
+    {
+      "id": "pentmax-security-architecture",
+      "title": "How Pentmax protects client data: the security architecture, end to end",
+      "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+      "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json"
+    },
     {
       "id": "crack-the-interview-vulnerability-prioritization",
       "title": "Crack the Interview: prioritizing vulnerabilities",

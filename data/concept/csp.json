@@ -28,6 +28,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-13-event-page",
         "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",

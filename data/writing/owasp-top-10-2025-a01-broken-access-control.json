@@ -161,6 +161,13 @@
         "url": "https://synt0x.com/writing/crack-the-interview-ssrf-cloud-metadata/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-ssrf-cloud-metadata.json",
         "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
       }
     ],
     "from": [

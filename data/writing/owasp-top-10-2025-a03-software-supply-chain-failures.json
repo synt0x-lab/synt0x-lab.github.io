@@ -103,6 +103,13 @@
         "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
         "via": "meta",
         "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
       }
     ],
     "from": []

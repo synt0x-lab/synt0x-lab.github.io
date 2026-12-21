@@ -14,6 +14,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-05-issue-triage-workflow",
         "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",

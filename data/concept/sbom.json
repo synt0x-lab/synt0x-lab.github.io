@@ -28,6 +28,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",

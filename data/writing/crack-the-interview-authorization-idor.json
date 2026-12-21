@@ -163,6 +163,13 @@
         "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
         "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
       }
     ],
     "from": [
