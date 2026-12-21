@@ -15,7 +15,7 @@
     "repo": "https://github.com/synt0x-lab/pentmax",
     "license": "AGPL-3.0-only (CLI: Apache-2.0)",
     "language": "Go · TypeScript",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "projectStatus": "released"
   },
   "links": {
