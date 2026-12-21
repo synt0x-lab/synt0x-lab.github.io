@@ -14,6 +14,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-secure-sdlc",
+        "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-secure-sdlc.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "writing",
         "id": "pentmax-security-architecture",
         "url": "https://synt0x.com/writing/pentmax-security-architecture/",
         "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",

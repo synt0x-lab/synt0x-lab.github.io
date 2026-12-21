@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-secure-sdlc",
+        "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-secure-sdlc.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-05-issue-triage-workflow",
         "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",

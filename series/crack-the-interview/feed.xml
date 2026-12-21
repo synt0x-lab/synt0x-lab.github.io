@@ -6,7 +6,14 @@
     <description>The Crack the Interview series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/crack-the-interview/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM</title>
+      <link>https://synt0x.com/writing/crack-the-interview-secure-sdlc/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-secure-sdlc/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What each kind of security testing finds and what it can&apos;t, where it belongs in a pipeline, how to keep the noise low enough that developers still listen, and the software supply chain risks that none of the scanners catch on their own: compromised dependencies, CI actions and build systems.</description>
+    </item>
     <item>
       <title>Crack the Interview: prioritizing vulnerabilities</title>
       <link>https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/</link>

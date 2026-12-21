@@ -8,6 +8,14 @@
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM</title>
+      <link>https://synt0x.com/writing/crack-the-interview-secure-sdlc/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-secure-sdlc/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>What each kind of security testing finds and what it can&apos;t, where it belongs in a pipeline, how to keep the noise low enough that developers still listen, and the software supply chain risks that none of the scanners catch on their own: compromised dependencies, CI actions and build systems.</description>
+    </item>
+    <item>
       <title>How Pentmax protects client data: the security architecture, end to end</title>
       <link>https://synt0x.com/writing/pentmax-security-architecture/</link>
       <guid isPermaLink="true">https://synt0x.com/writing/pentmax-security-architecture/</guid>

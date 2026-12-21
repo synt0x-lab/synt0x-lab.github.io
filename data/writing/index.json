@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 34,
+  "count": 35,
   "items": [
+    {
+      "id": "crack-the-interview-secure-sdlc",
+      "title": "Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM",
+      "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-secure-sdlc.json"
+    },
     {
       "id": "pentmax-security-architecture",
       "title": "How Pentmax protects client data: the security architecture, end to end",

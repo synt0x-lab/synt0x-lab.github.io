@@ -115,6 +115,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-secure-sdlc",
+        "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-secure-sdlc.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a04-cryptographic-failures",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json",

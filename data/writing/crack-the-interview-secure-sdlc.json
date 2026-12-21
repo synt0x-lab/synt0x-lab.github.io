@@ -1,0 +1,160 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-secure-sdlc",
+  "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+  "title": "Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM",
+  "data": {
+    "title": "Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM",
+    "description": "What each kind of security testing finds and what it can't, where it belongs in a pipeline, how to keep the noise low enough that developers still listen, and the software supply chain risks that none of the scanners catch on their own: compromised dependencies, CI actions and build systems.",
+    "date": "2026-12-21",
+    "status": "published",
+    "type": "explainer",
+    "area": "code-analysis",
+    "areas": [
+      "supply-chain"
+    ],
+    "concepts": [
+      "sast",
+      "dast",
+      "sca",
+      "sbom",
+      "secrets",
+      "dependency-confusion"
+    ],
+    "cwe": [
+      1395,
+      798
+    ],
+    "owasp": [
+      "A03:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 11
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "sast",
+        "url": "https://synt0x.com/concepts/sast/",
+        "json": "https://synt0x.com/data/concept/sast.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "dast",
+        "url": "https://synt0x.com/concepts/dast/",
+        "json": "https://synt0x.com/data/concept/dast.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sca",
+        "url": "https://synt0x.com/concepts/sca/",
+        "json": "https://synt0x.com/data/concept/sca.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "secrets",
+        "url": "https://synt0x.com/concepts/secrets/",
+        "json": "https://synt0x.com/data/concept/secrets.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "dependency-confusion",
+        "url": "https://synt0x.com/concepts/dependency-confusion/",
+        "json": "https://synt0x.com/data/concept/dependency-confusion.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "1395",
+        "url": "https://synt0x.com/cwe/1395/",
+        "json": "https://synt0x.com/data/cwe/1395.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "798",
+        "url": "https://synt0x.com/cwe/798/",
+        "json": "https://synt0x.com/data/cwe/798.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A03:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a03/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a03.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-vulnerability-prioritization",
+        "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "text"
+      }
+    ]
+  }
+}
