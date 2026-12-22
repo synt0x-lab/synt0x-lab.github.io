@@ -221,7 +221,7 @@
       <guid isPermaLink="true">https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>research</category>
-      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.4: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
+      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.5: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
     </item>
     <item>
       <title>gobreakx: a vulnerable Go web app that knows its own answers</title>

@@ -29,14 +29,6 @@
         "field": "subject"
       }
     ],
-    "from": [
-      {
-        "entity": "research",
-        "id": "what-16-scanners-find-in-one-go-web-app",
-        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
-        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
-        "via": "text"
-      }
-    ]
+    "from": []
   }
 }

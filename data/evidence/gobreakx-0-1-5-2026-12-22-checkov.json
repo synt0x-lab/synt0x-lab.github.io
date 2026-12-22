@@ -1,0 +1,50 @@
+{
+  "$schema": "https://synt0x.com/data/schema/evidence.v1.json",
+  "entity": "evidence",
+  "id": "gobreakx-0-1-5-2026-12-22-checkov",
+  "url": "https://synt0x.com/evidence/gobreakx-0-1-5-2026-12-22-checkov/",
+  "title": "gobreakx-0-1-5-2026-12-22-checkov",
+  "data": {
+    "status": "published",
+    "subject": "projects/gobreakx",
+    "claim": "checkov finds the container and deployment misconfigurations in a Go web app.",
+    "result": "checkov 3.4.12 found 1 of 3 cases in its scope in gobreakx 0.1.5 (recall 33%), and raised no false alarm in the secure build.",
+    "method": "gbx-score against the gobreakx ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
+    "date": "2026-12-22",
+    "versions": {
+      "gobreakx": "0.1.5",
+      "checkov": "3.4.12",
+      "digest": "sha256:a1953c4c33200d97bc71f740048cae5a5afa8a38fdd8f8fb82842e1e3071e3fb"
+    },
+    "reproduce": "https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app/releases/tag/v0.1.5"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ],
+    "from": [
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "meta",
+        "field": "evidence"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}

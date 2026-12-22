@@ -333,6 +333,13 @@
             "error"
           ]
         },
+        "addons": {
+          "type": "array",
+          "description": "Add-ons of the tool instance that ran the scan, sorted by id (ZAP: autoupdate/view/installedAddons of the scanning instance, run with -silent). Absent: not recorded.",
+          "items": {
+            "$ref": "#/$defs/addon"
+          }
+        },
         "cases": {
           "type": "array",
           "items": {
@@ -374,6 +381,33 @@
           "items": {
             "$ref": "#/$defs/located"
           }
+        }
+      }
+    },
+    "addon": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "As the tool reports it (ZAP: 84.0.0 for ascanrules-release-84)."
+        },
+        "status": {
+          "enum": [
+            "release",
+            "beta",
+            "alpha"
+          ]
         }
       }
     },

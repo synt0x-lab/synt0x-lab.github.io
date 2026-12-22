@@ -1,0 +1,106 @@
+{
+  "$schema": "https://synt0x.com/data/schema/evidence.v1.json",
+  "entity": "evidence",
+  "id": "gobreakx-0-1-5-2026-12-22-zap",
+  "url": "https://synt0x.com/evidence/gobreakx-0-1-5-2026-12-22-zap/",
+  "title": "gobreakx-0-1-5-2026-12-22-zap",
+  "data": {
+    "status": "published",
+    "subject": "projects/gobreakx",
+    "claim": "zap finds the vulnerabilities reachable over HTTP in a Go web app.",
+    "result": "zap 2.17.1 found 2 of 15 cases in its scope in gobreakx 0.1.5 (recall 13%), and raised no false alarm on its 4 traps or in the secure build.",
+    "method": "gbx-score against the gobreakx ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
+    "date": "2026-12-22",
+    "versions": {
+      "gobreakx": "0.1.5",
+      "zap": "2.17.1",
+      "digest": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c"
+    },
+    "reproduce": "https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app/releases/tag/v0.1.5"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-06-my-ticket",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-08-signing-in",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-08-signing-in/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-08-signing-in.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-15-cancel-link",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-15-cancel-link.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-16-slide-download",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-16-slide-download.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "text"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "meta",
+        "field": "evidence"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}
