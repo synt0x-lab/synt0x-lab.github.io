@@ -252,6 +252,9 @@
               "type": "integer"
             }
           }
+        },
+        "claim": {
+          "$ref": "#/$defs/caseClaim"
         }
       }
     },
@@ -339,6 +342,9 @@
           "items": {
             "$ref": "#/$defs/addon"
           }
+        },
+        "claims": {
+          "$ref": "#/$defs/claims"
         },
         "cases": {
           "type": "array",
@@ -459,6 +465,241 @@
             "class-default"
           ],
           "description": "Set when the tool gave no CWE (MATCH-POLICY.md, rule 2)."
+        },
+        "claim": {
+          "enum": [
+            "primary",
+            "accepted",
+            "none",
+            "unknown"
+          ],
+          "description": "What the rule claims about the case it hit: its primary CWE, another accepted one, neither, or no claim data for this run. On an unclassified finding only \"unknown\" is given."
+        }
+      }
+    },
+    "claims": {
+      "type": "object",
+      "description": "What the tool's own source claims to detect, from the RuleMapX file of the measured version (MATCH-POLICY.md, \"Claims\"). Not part of the score. Absent: RuleMapX does not cover the tool, or the measurement is older than this field.",
+      "required": [
+        "status",
+        "runs",
+        "summary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "unavailable"
+          ],
+          "description": "Unavailable: every claim of the tool is unknown; reason says why."
+        },
+        "reason": {
+          "type": "string"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "dataset",
+            "version",
+            "file",
+            "sha256",
+            "tool",
+            "toolVersion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "dataset": {
+              "const": "rulemapx"
+            },
+            "version": {
+              "type": "string"
+            },
+            "file": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "tool": {
+              "type": "string"
+            },
+            "toolVersion": {
+              "type": "string",
+              "description": "Version of the rules (Nuclei: of the templates, not of the engine)."
+            }
+          }
+        },
+        "runs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "run",
+              "configuration"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "run": {
+                "type": "string"
+              },
+              "configuration": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "The RuleMapX configuration that matches the run. Null: none does; reason says why."
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Languages the run analysed. Absent for request tools."
+        },
+        "components": {
+          "type": "array",
+          "description": "Add-ons of the run compared with those the claims were extracted from.",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "status"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "measured": {
+                "type": "string",
+                "description": "Version in the run; absent: not installed."
+              },
+              "recorded": {
+                "type": "string",
+                "description": "Version RuleMapX describes; absent: it has no records."
+              },
+              "status": {
+                "enum": [
+                  "match",
+                  "version-differs",
+                  "not-installed",
+                  "not-pinned",
+                  "not-extracted",
+                  "gap"
+                ],
+                "description": "Only the rules of a matching component have a known claim."
+              }
+            }
+          }
+        },
+        "summary": {
+          "$ref": "#/$defs/claimSummary"
+        }
+      }
+    },
+    "claimSummary": {
+      "type": "object",
+      "description": "Number of real cases in the tool class's scope, by claim.result. Counts, not rates.",
+      "required": [
+        "claimedFound",
+        "claimedFoundByClaimingRule",
+        "claimedNotFound",
+        "foundOtherClaim",
+        "foundWithoutClaim",
+        "notClaimedNotFound",
+        "claimUnknown"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "claimedFound": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "claimedFoundByClaimingRule": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Of claimedFound: a rule that hit the case claims its primary CWE."
+        },
+        "claimedNotFound": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "claimedNotFoundCVEOnly": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Of claimedNotFound: only CVE and CNVD templates claim the CWE, which is not a general promise. Nuclei only."
+        },
+        "foundOtherClaim": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "foundWithoutClaim": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "notClaimedNotFound": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "claimUnknown": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "caseClaim": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "claimed",
+            "not-claimed",
+            "unknown"
+          ],
+          "description": "Does a rule that ran claim the primary CWE of the case, in a language of its code? \"not-claimed\" speaks of the recorded rules."
+        },
+        "ruleCount": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Rules that claim it. Absent when unknown."
+        },
+        "cveRuleCount": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Of these, CVE and CNVD templates, by ID or directory (Nuclei only). Other templates can be specific to one product too."
+        },
+        "result": {
+          "enum": [
+            "claimed-found",
+            "claimed-not-found",
+            "found-other-claim",
+            "found-without-claim",
+            "not-claimed-not-found",
+            "claim-unknown"
+          ],
+          "description": "Claim and outcome in the vulnerable variant. found-other-claim: the rule claims another accepted CWE of the case. Absent for traps and for cases the tool cannot be measured on."
+        },
+        "foundBy": {
+          "enum": [
+            "primary",
+            "accepted",
+            "none",
+            "unknown"
+          ],
+          "description": "The strongest claim among all rules that hit the case in the vulnerable variant, further findings included. Absent: not found."
         }
       }
     }

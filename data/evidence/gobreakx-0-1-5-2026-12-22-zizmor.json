@@ -29,29 +29,6 @@
         "field": "subject"
       }
     ],
-    "from": [
-      {
-        "entity": "writing",
-        "id": "spot-the-bug-go-05-issue-triage-workflow",
-        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
-        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
-        "via": "text"
-      },
-      {
-        "entity": "research",
-        "id": "what-16-scanners-find-in-one-go-web-app",
-        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
-        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
-        "via": "meta",
-        "field": "evidence"
-      },
-      {
-        "entity": "research",
-        "id": "what-16-scanners-find-in-one-go-web-app",
-        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
-        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
-        "via": "text"
-      }
-    ]
+    "from": []
   }
 }

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://synt0x.com/data/schema/evidence.v1.json",
+  "entity": "evidence",
+  "id": "gobreakx-0-1-6-2026-12-22-opengrep",
+  "url": "https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-opengrep/",
+  "title": "gobreakx-0-1-6-2026-12-22-opengrep",
+  "data": {
+    "status": "published",
+    "subject": "projects/gobreakx",
+    "claim": "opengrep finds the code vulnerabilities in a Go web app.",
+    "result": "opengrep 2.1.0 found 3 of 19 cases in its scope in gobreakx 0.1.6 (recall 16%), and raised 3 false alarms: 1 on its 12 traps in the vulnerable build and 2 in the secure build.",
+    "method": "gbx-score against the gobreakx ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
+    "date": "2026-12-22",
+    "versions": {
+      "gobreakx": "0.1.6",
+      "opengrep": "2.1.0",
+      "digest": "sha256:d6a68a84c01a3d8ee933f60847decf1b4d0fd7791a26833b32b95922baf28974"
+    },
+    "reproduce": "https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app/releases/tag/v0.1.6"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "project",
+        "id": "gobreakx",
+        "url": "https://synt0x.com/projects/gobreakx/",
+        "json": "https://synt0x.com/data/project/gobreakx.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-07-ticket-reference",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-07-ticket-reference/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-07-ticket-reference.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-09-entry-code",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-09-entry-code/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-09-entry-code.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-11-my-profile",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-11-my-profile/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-11-my-profile.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-12-api-token",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-12-api-token.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-13-event-page",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-13-event-page/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-13-event-page.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-14-event-slug",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-16-slide-download",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-16-slide-download/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-16-slide-download.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-01-event-search",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-01-event-search/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-01-event-search.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-02-public-event-sort",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-02-public-event-sort/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-02-public-event-sort.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "spot-the-bug-go-05-issue-triage-workflow",
+        "url": "https://synt0x.com/writing/spot-the-bug-go-05-issue-triage-workflow/",
+        "json": "https://synt0x.com/data/writing/spot-the-bug-go-05-issue-triage-workflow.json",
+        "via": "text"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "meta",
+        "field": "evidence"
+      },
+      {
+        "entity": "research",
+        "id": "what-16-scanners-find-in-one-go-web-app",
+        "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",
+        "json": "https://synt0x.com/data/research/what-16-scanners-find-in-one-go-web-app.json",
+        "via": "text"
+      }
+    ]
+  }
+}
