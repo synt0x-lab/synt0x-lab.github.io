@@ -1,7 +1,7 @@
 {
   "entity": "cwe",
   "schema": "https://synt0x.com/data/schema/cwe.v1.json",
-  "count": 59,
+  "count": 77,
   "items": [
     {
       "id": "22",
@@ -32,6 +32,18 @@
       "title": "CWE-94",
       "url": "https://synt0x.com/cwe/94/",
       "json": "https://synt0x.com/data/cwe/94.json"
+    },
+    {
+      "id": "98",
+      "title": "CWE-98",
+      "url": "https://synt0x.com/cwe/98/",
+      "json": "https://synt0x.com/data/cwe/98.json"
+    },
+    {
+      "id": "201",
+      "title": "CWE-201",
+      "url": "https://synt0x.com/cwe/201/",
+      "json": "https://synt0x.com/data/cwe/201.json"
     },
     {
       "id": "204",
@@ -76,6 +88,12 @@
       "json": "https://synt0x.com/data/cwe/287.json"
     },
     {
+      "id": "288",
+      "title": "CWE-288",
+      "url": "https://synt0x.com/cwe/288/",
+      "json": "https://synt0x.com/data/cwe/288.json"
+    },
+    {
       "id": "295",
       "title": "CWE-295",
       "url": "https://synt0x.com/cwe/295/",
@@ -86,6 +104,30 @@
       "title": "CWE-299",
       "url": "https://synt0x.com/cwe/299/",
       "json": "https://synt0x.com/data/cwe/299.json"
+    },
+    {
+      "id": "304",
+      "title": "CWE-304",
+      "url": "https://synt0x.com/cwe/304/",
+      "json": "https://synt0x.com/data/cwe/304.json"
+    },
+    {
+      "id": "306",
+      "title": "CWE-306",
+      "url": "https://synt0x.com/cwe/306/",
+      "json": "https://synt0x.com/data/cwe/306.json"
+    },
+    {
+      "id": "307",
+      "title": "CWE-307",
+      "url": "https://synt0x.com/cwe/307/",
+      "json": "https://synt0x.com/data/cwe/307.json"
+    },
+    {
+      "id": "308",
+      "title": "CWE-308",
+      "url": "https://synt0x.com/cwe/308/",
+      "json": "https://synt0x.com/data/cwe/308.json"
     },
     {
       "id": "319",
@@ -154,6 +196,12 @@
       "json": "https://synt0x.com/data/cwe/384.json"
     },
     {
+      "id": "434",
+      "title": "CWE-434",
+      "url": "https://synt0x.com/cwe/434/",
+      "json": "https://synt0x.com/data/cwe/434.json"
+    },
+    {
       "id": "472",
       "title": "CWE-472",
       "url": "https://synt0x.com/cwe/472/",
@@ -172,16 +220,40 @@
       "json": "https://synt0x.com/data/cwe/494.json"
     },
     {
+      "id": "497",
+      "title": "CWE-497",
+      "url": "https://synt0x.com/cwe/497/",
+      "json": "https://synt0x.com/data/cwe/497.json"
+    },
+    {
       "id": "502",
       "title": "CWE-502",
       "url": "https://synt0x.com/cwe/502/",
       "json": "https://synt0x.com/data/cwe/502.json"
     },
     {
+      "id": "521",
+      "title": "CWE-521",
+      "url": "https://synt0x.com/cwe/521/",
+      "json": "https://synt0x.com/data/cwe/521.json"
+    },
+    {
+      "id": "525",
+      "title": "CWE-525",
+      "url": "https://synt0x.com/cwe/525/",
+      "json": "https://synt0x.com/data/cwe/525.json"
+    },
+    {
       "id": "532",
       "title": "CWE-532",
       "url": "https://synt0x.com/cwe/532/",
       "json": "https://synt0x.com/data/cwe/532.json"
+    },
+    {
+      "id": "552",
+      "title": "CWE-552",
+      "url": "https://synt0x.com/cwe/552/",
+      "json": "https://synt0x.com/data/cwe/552.json"
     },
     {
       "id": "598",
@@ -208,6 +280,12 @@
       "json": "https://synt0x.com/data/cwe/614.json"
     },
     {
+      "id": "620",
+      "title": "CWE-620",
+      "url": "https://synt0x.com/cwe/620/",
+      "json": "https://synt0x.com/data/cwe/620.json"
+    },
+    {
       "id": "636",
       "title": "CWE-636",
       "url": "https://synt0x.com/cwe/636/",
@@ -218,6 +296,18 @@
       "title": "CWE-639",
       "url": "https://synt0x.com/cwe/639/",
       "json": "https://synt0x.com/data/cwe/639.json"
+    },
+    {
+      "id": "640",
+      "title": "CWE-640",
+      "url": "https://synt0x.com/cwe/640/",
+      "json": "https://synt0x.com/data/cwe/640.json"
+    },
+    {
+      "id": "693",
+      "title": "CWE-693",
+      "url": "https://synt0x.com/cwe/693/",
+      "json": "https://synt0x.com/data/cwe/693.json"
     },
     {
       "id": "759",
@@ -244,10 +334,22 @@
       "json": "https://synt0x.com/data/cwe/798.json"
     },
     {
+      "id": "799",
+      "title": "CWE-799",
+      "url": "https://synt0x.com/cwe/799/",
+      "json": "https://synt0x.com/data/cwe/799.json"
+    },
+    {
       "id": "829",
       "title": "CWE-829",
       "url": "https://synt0x.com/cwe/829/",
       "json": "https://synt0x.com/data/cwe/829.json"
+    },
+    {
+      "id": "841",
+      "title": "CWE-841",
+      "url": "https://synt0x.com/cwe/841/",
+      "json": "https://synt0x.com/data/cwe/841.json"
     },
     {
       "id": "862",
@@ -338,6 +440,12 @@
       "title": "CWE-1336",
       "url": "https://synt0x.com/cwe/1336/",
       "json": "https://synt0x.com/data/cwe/1336.json"
+    },
+    {
+      "id": "1392",
+      "title": "CWE-1392",
+      "url": "https://synt0x.com/cwe/1392/",
+      "json": "https://synt0x.com/data/cwe/1392.json"
     },
     {
       "id": "1395",

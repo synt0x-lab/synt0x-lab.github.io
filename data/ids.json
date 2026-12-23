@@ -895,6 +895,18 @@
       "url": "/cwe/94/"
     },
     {
+      "id": "CWE-98",
+      "entity": "cwe",
+      "title": "CWE-98",
+      "url": "/cwe/98/"
+    },
+    {
+      "id": "CWE-201",
+      "entity": "cwe",
+      "title": "CWE-201",
+      "url": "/cwe/201/"
+    },
+    {
       "id": "CWE-204",
       "entity": "cwe",
       "title": "CWE-204",
@@ -937,6 +949,12 @@
       "url": "/cwe/287/"
     },
     {
+      "id": "CWE-288",
+      "entity": "cwe",
+      "title": "CWE-288",
+      "url": "/cwe/288/"
+    },
+    {
       "id": "CWE-295",
       "entity": "cwe",
       "title": "CWE-295",
@@ -947,6 +965,30 @@
       "entity": "cwe",
       "title": "CWE-299",
       "url": "/cwe/299/"
+    },
+    {
+      "id": "CWE-304",
+      "entity": "cwe",
+      "title": "CWE-304",
+      "url": "/cwe/304/"
+    },
+    {
+      "id": "CWE-306",
+      "entity": "cwe",
+      "title": "CWE-306",
+      "url": "/cwe/306/"
+    },
+    {
+      "id": "CWE-307",
+      "entity": "cwe",
+      "title": "CWE-307",
+      "url": "/cwe/307/"
+    },
+    {
+      "id": "CWE-308",
+      "entity": "cwe",
+      "title": "CWE-308",
+      "url": "/cwe/308/"
     },
     {
       "id": "CWE-319",
@@ -1015,6 +1057,12 @@
       "url": "/cwe/384/"
     },
     {
+      "id": "CWE-434",
+      "entity": "cwe",
+      "title": "CWE-434",
+      "url": "/cwe/434/"
+    },
+    {
       "id": "CWE-472",
       "entity": "cwe",
       "title": "CWE-472",
@@ -1033,16 +1081,40 @@
       "url": "/cwe/494/"
     },
     {
+      "id": "CWE-497",
+      "entity": "cwe",
+      "title": "CWE-497",
+      "url": "/cwe/497/"
+    },
+    {
       "id": "CWE-502",
       "entity": "cwe",
       "title": "CWE-502",
       "url": "/cwe/502/"
     },
     {
+      "id": "CWE-521",
+      "entity": "cwe",
+      "title": "CWE-521",
+      "url": "/cwe/521/"
+    },
+    {
+      "id": "CWE-525",
+      "entity": "cwe",
+      "title": "CWE-525",
+      "url": "/cwe/525/"
+    },
+    {
       "id": "CWE-532",
       "entity": "cwe",
       "title": "CWE-532",
       "url": "/cwe/532/"
+    },
+    {
+      "id": "CWE-552",
+      "entity": "cwe",
+      "title": "CWE-552",
+      "url": "/cwe/552/"
     },
     {
       "id": "CWE-598",
@@ -1069,6 +1141,12 @@
       "url": "/cwe/614/"
     },
     {
+      "id": "CWE-620",
+      "entity": "cwe",
+      "title": "CWE-620",
+      "url": "/cwe/620/"
+    },
+    {
       "id": "CWE-636",
       "entity": "cwe",
       "title": "CWE-636",
@@ -1079,6 +1157,18 @@
       "entity": "cwe",
       "title": "CWE-639",
       "url": "/cwe/639/"
+    },
+    {
+      "id": "CWE-640",
+      "entity": "cwe",
+      "title": "CWE-640",
+      "url": "/cwe/640/"
+    },
+    {
+      "id": "CWE-693",
+      "entity": "cwe",
+      "title": "CWE-693",
+      "url": "/cwe/693/"
     },
     {
       "id": "CWE-759",
@@ -1105,10 +1195,22 @@
       "url": "/cwe/798/"
     },
     {
+      "id": "CWE-799",
+      "entity": "cwe",
+      "title": "CWE-799",
+      "url": "/cwe/799/"
+    },
+    {
       "id": "CWE-829",
       "entity": "cwe",
       "title": "CWE-829",
       "url": "/cwe/829/"
+    },
+    {
+      "id": "CWE-841",
+      "entity": "cwe",
+      "title": "CWE-841",
+      "url": "/cwe/841/"
     },
     {
       "id": "CWE-862",
@@ -1199,6 +1301,12 @@
       "entity": "cwe",
       "title": "CWE-1336",
       "url": "/cwe/1336/"
+    },
+    {
+      "id": "CWE-1392",
+      "entity": "cwe",
+      "title": "CWE-1392",
+      "url": "/cwe/1392/"
     },
     {
       "id": "CWE-1395",

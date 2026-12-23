@@ -15,6 +15,21 @@
     "from": [
       {
         "entity": "writing",
+        "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+        "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+        "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "writing",
+        "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+        "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+        "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-06-my-ticket",
         "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",

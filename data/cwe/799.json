@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "799",
+  "url": "https://synt0x.com/cwe/799/",
+  "title": "CWE-799",
+  "data": {
+    "id": 799,
+    "name": "Improper Control of Interaction Frequency",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

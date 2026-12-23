@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "841",
+  "url": "https://synt0x.com/cwe/841/",
+  "title": "CWE-841",
+  "data": {
+    "id": 841,
+    "name": "Improper Enforcement of Behavioral Workflow",
+    "abstraction": "Class",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>RuleMapX · synt0x</title><meta name="description" content="An open dataset of which rule of which version of a security tool claims to detect which CWE, extracted from the tools' own sources."><link rel="canonical" href="https://synt0x.com/projects/rulemapx/"><link rel="alternate" type="application/rss+xml" href="/feed.xml" title="synt0x"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="synt0x"><meta property="og:type" content="website"><meta property="og:title" content="RuleMapX · synt0x"><meta property="og:description" content="An open dataset of which rule of which version of a security tool claims to detect which CWE, extracted from the tools' own sources."><meta property="og:url" content="https://synt0x.com/projects/rulemapx/"><meta property="og:image" content="https://synt0x.com/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="synt0x/lab: Read about it. Work through it. A safe place to learn application security."><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js" integrity="sha384-19VwQ5RlQKdHaPF3zTFtw/iAINdhCQruIn1s5cD3Vcs7UkduHxLRpfAIEwvZ41o1"></script><link rel="stylesheet" href="/_astro/Base.BZ5nIyz1.css" integrity="sha384-q0+t01WuFzzPOkMPadBpy+EgtfjVOD0Vyw5gGqC1jzXXj0oOYqqAWpOasopBV/sF"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="synt0x lab, home"><span class="del" aria-hidden="true">-</span><span class="add" aria-hidden="true">+</span>&nbsp;synt0x<span class="sub">/lab</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav><div class="header-tools"><label class="goto" id="goto" for="goto-input" hidden>Go to<input id="goto-input" type="search" placeholder="CWE-639" autocomplete="off" spellcheck="false" aria-describedby="goto-hint"><span class="visually-hidden" id="goto-hint">An ID such as CWE-639, JWT-07 or A01:2025 opens its page; anything else is searched.</span></label><a class="icon-btn search-link" href="/search/" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a><button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch colour theme">theme</button><details class="menu"><summary class="icon-btn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></summary><nav class="menu-panel" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav></details></div></div></header><script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.hTBby_FA.js" integrity="sha384-Pz1iP6b523hh454tce6/4guvL/SCE5OEIDTApl/VgF3i/7Wnhbzp5HOaV6YFHot1"></script><main id="main"><div class="wrap page" data-pagefind-body data-pagefind-meta="kind:project"><nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore><ol><li><a href="/">home</a></li><li><a href="/build/">build</a></li><li><span aria-current="page">RuleMapX</span></li></ol></nav><header class="page-head page-head--narrow"><p class="eyebrow" data-pagefind-ignore>project</p><h1 class="page-title">RuleMapX</h1><p class="lede">An open dataset of which rule of which version of a security tool claims to detect which CWE, extracted from the tools&#39; own sources.</p></header><div class="cols"><div class="main"><div class="prose"><p>RuleMapX answers one question: which rule of which version of a security tool says that it detects which CWE? Every record is extracted from the tool’s own source at a pinned commit and links to it.</p>
+<p>It records claims. It does not measure whether a rule finds anything, and it does not rank tools.</p>
+<h2 id="who-it-is-for">Who it is for<a class="anchor" href="#who-it-is-for" aria-label="Link to this section"></a></h2>
+<ul>
+<li><strong>Teams choosing or combining scanners</strong> who want to see which weaknesses a tool names at all, and in which configuration.</li>
+<li><strong>Anyone who matches findings by CWE,</strong> for example to compare the output of two tools.</li>
+<li><strong>Authors of security tools and dashboards</strong> who need the mapping as data, with sources.</li>
+</ul>
+<h2 id="what-is-in-it">What is in it<a class="anchor" href="#what-is-in-it" aria-label="Link to this section"></a></h2>
+<p>Release 0.1.0 covers five tools:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Versions</th>
+<th>Rules in the newest version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CodeQL (bundled query packs)</td>
+<td>2.27.6, 2.27.7</td>
+<td>2054</td>
+</tr>
+<tr>
+<td>gosec</td>
+<td>2.30.0, 2.31.0</td>
+<td>63</td>
+</tr>
+<tr>
+<td>Bandit</td>
+<td>1.9.4</td>
+<td>75</td>
+</tr>
+<tr>
+<td>ZAP (scan rules of the shipped add-ons, scripts of the API scan)</td>
+<td>2.17.1</td>
+<td>117</td>
+</tr>
+<tr>
+<td>Nuclei templates (engine 3.11.1)</td>
+<td>10.5.3, 10.5.4</td>
+<td>14426</td>
+</tr>
+</tbody>
+</table>
+<p>The number of rules is no measure of quality. Many Nuclei templates, for example, look for one single CVE.</p>
+<p>For each rule there is its ID and name, the CWEs, the languages, the source link, and the named configurations that run it. A rule that exists but is off by default is marked as such. The dataset also says where it has gaps, where a tool’s source contradicts itself about a CWE, and how MITRE classifies each CWE. It holds facts only: no rule code and no descriptions.</p>
+<p>The <a href="/cwe/">CWE pages</a> of this site use it for the “Claimed” section, next to what the tools found when they were <a href="/methodology/#claimed-and-measured">measured</a>.</p>
+<h2 id="use-it-in-your-own-tool">Use it in your own tool<a class="anchor" href="#use-it-in-your-own-tool" aria-label="Link to this section"></a></h2>
+<p>You don’t need this site for any of this. Everything is in the <a href="https://github.com/synt0x-lab/rulemapx/releases" rel="noopener noreferrer">releases</a>, as JSON and as CSV.</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">curl</span> <span class="token parameter variable">-LO</span> https://github.com/synt0x-lab/rulemapx/releases/latest/download/rulemapx.json</code></pre>
+<p>Which rules of the newest tool versions claim to detect CWE-918 in Python?</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh">jq <span class="token parameter variable">-r</span> <span class="token string">'.records[]
+  | select((.cwe | index(918)) and (.languages | index("python")))
+  | "\(.tool) \(.toolVersion) \(.ruleId)"'</span> rulemapx.json</code></pre>
+<p>In release 0.1.0 the answer is two CodeQL queries, <code>py/full-ssrf</code> and <code>py/partial-ssrf</code>.</p>
+<p><strong>Take the file of the version you run.</strong> <code>rulemapx.json</code> and <code>rulemapx.csv</code> hold each tool only in its newest version. Every release also has one file for each tool version, such as <code>gosec-2.30.0.json</code>, in the same format. To match the findings of a scan, use that one.</p>
+<p><strong>Look up the configuration you run, too.</strong> A rule can exist and still not run in your setup. The <a href="https://github.com/synt0x-lab/rulemapx#configurations" rel="noopener noreferrer">README</a> lists the configurations of each tool, and explains what a gap means: a gap is missing data, not “no claim”.</p>
+<p>Validate a file with the <code>rulemapx.schema.json</code> of its own release.</p>
+<h2 id="verify-the-download">Verify the download<a class="anchor" href="#verify-the-download" aria-label="Link to this section"></a></h2>
+<p>The checksums of a release are signed by its release workflow. Download the files into one directory together with <code>SHA256SUMS</code> and <code>SHA256SUMS.sigstore.json</code>, and check them with <a href="https://docs.sigstore.dev/cosign/system_config/installation/" rel="noopener noreferrer">cosign</a> (write the version you downloaded):</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh">sha256sum <span class="token parameter variable">--check</span> --ignore-missing SHA256SUMS
+cosign verify-blob <span class="token parameter variable">--bundle</span> SHA256SUMS.sigstore.json <span class="token punctuation">\</span>
+  --certificate-identity<span class="token operator">=</span><span class="token string">"https://github.com/synt0x-lab/rulemapx/.github/workflows/release.yml@refs/tags/v0.1.0"</span> <span class="token punctuation">\</span>
+  --certificate-oidc-issuer<span class="token operator">=</span>https://token.actions.githubusercontent.com SHA256SUMS</code></pre>
+<p>The files can also be built again from the tag, byte for byte; the <a href="https://github.com/synt0x-lab/rulemapx#verifying-a-release" rel="noopener noreferrer">README</a> says how.</p>
+<h2 id="updates">Updates<a class="anchor" href="#updates" aria-label="Link to this section"></a></h2>
+<p>The newest stable release of every tool is added monthly, if something changed. A new ZAP version can take longer, because a person has to review its add-ons first. The file of a tool version stays in every later release with the same records, and a correction is named in the changelog.</p>
+<p>A wrong record? <a href="https://github.com/synt0x-lab/rulemapx/issues" rel="noopener noreferrer">Open an issue</a> with the rule’s <code>id</code>, the <code>toolVersion</code> and a link to the line in the tool’s source. If the tool’s source itself is wrong, please report it to the tool: the dataset holds what the source states.</p>
+<h2 id="licenses">Licenses<a class="anchor" href="#licenses" aria-label="Link to this section"></a></h2>
+<p>The data is in the public domain under <strong>CC0-1.0</strong>. The code, including the schema, is <strong>Apache-2.0</strong>. The facts come from CodeQL, gosec, Bandit, ZAP and Nuclei; none of these projects endorses the dataset. CWE is a trademark of The MITRE Corporation.</p>
+</div></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>released</dd><dt>kind</dt><dd>dataset</dd><dt>language</dt><dd>Go</dd><dt>license</dt><dd>CC0-1.0 (data), Apache-2.0 (code)</dd><dt>version</dt><dd>0.1.0</dd><dt>repo</dt><dd><a href="https://github.com/synt0x-lab/rulemapx" rel="noopener noreferrer">github.com/synt0x-lab/rulemapx</a></dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>

@@ -1,7 +1,7 @@
 {
   "entity": "project",
   "schema": "https://synt0x.com/data/schema/project.v1.json",
-  "count": 2,
+  "count": 4,
   "items": [
     {
       "id": "gobreakx",
@@ -14,6 +14,18 @@
       "title": "Pentmax",
       "url": "https://synt0x.com/projects/pentmax/",
       "json": "https://synt0x.com/data/project/pentmax.json"
+    },
+    {
+      "id": "rulemapx",
+      "title": "RuleMapX",
+      "url": "https://synt0x.com/projects/rulemapx/",
+      "json": "https://synt0x.com/data/project/rulemapx.json"
+    },
+    {
+      "id": "vulnatrix",
+      "title": "Vulnatrix",
+      "url": "https://synt0x.com/projects/vulnatrix/",
+      "json": "https://synt0x.com/data/project/vulnatrix.json"
     }
   ]
 }

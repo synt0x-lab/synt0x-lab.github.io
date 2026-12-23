@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "620",
+  "url": "https://synt0x.com/cwe/620/",
+  "title": "CWE-620",
+  "data": {
+    "id": 620,
+    "name": "Unverified Password Change",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "640",
+  "url": "https://synt0x.com/cwe/640/",
+  "title": "CWE-640",
+  "data": {
+    "id": 640,
+    "name": "Weak Password Recovery Mechanism for Forgotten Password",
+    "abstraction": "Base",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

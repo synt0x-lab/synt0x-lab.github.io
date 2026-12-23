@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "307",
+  "url": "https://synt0x.com/cwe/307/",
+  "title": "CWE-307",
+  "data": {
+    "id": 307,
+    "name": "Improper Restriction of Excessive Authentication Attempts",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

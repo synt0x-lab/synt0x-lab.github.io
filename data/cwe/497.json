@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "497",
+  "url": "https://synt0x.com/cwe/497/",
+  "title": "CWE-497",
+  "data": {
+    "id": 497,
+    "name": "Exposure of Sensitive System Information to an Unauthorized Control Sphere",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

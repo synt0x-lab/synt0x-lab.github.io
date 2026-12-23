@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "304",
+  "url": "https://synt0x.com/cwe/304/",
+  "title": "CWE-304",
+  "data": {
+    "id": 304,
+    "name": "Missing Critical Step in Authentication",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

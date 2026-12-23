@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "rulemapx",
+  "url": "https://synt0x.com/projects/rulemapx/",
+  "title": "RuleMapX",
+  "data": {
+    "title": "RuleMapX",
+    "description": "An open dataset of which rule of which version of a security tool claims to detect which CWE, extracted from the tools' own sources.",
+    "date": "2026-12-23",
+    "status": "published",
+    "area": "code-analysis",
+    "areas": [],
+    "kind": "dataset",
+    "repo": "https://github.com/synt0x-lab/rulemapx",
+    "license": "CC0-1.0 (data), Apache-2.0 (code)",
+    "language": "Go",
+    "version": "0.1.0",
+    "projectStatus": "released"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "code-analysis",
+        "url": "https://synt0x.com/areas/code-analysis/",
+        "json": "https://synt0x.com/data/area/code-analysis.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": []
+  }
+}

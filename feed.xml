@@ -6,7 +6,31 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>RuleMapX</title>
+      <link>https://synt0x.com/projects/rulemapx/</link>
+      <guid isPermaLink="true">https://synt0x.com/projects/rulemapx/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>project</category>
+      <description>An open dataset of which rule of which version of a security tool claims to detect which CWE, extracted from the tools&apos; own sources.</description>
+    </item>
+    <item>
+      <title>Vulnatrix</title>
+      <link>https://synt0x.com/projects/vulnatrix/</link>
+      <guid isPermaLink="true">https://synt0x.com/projects/vulnatrix/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>project</category>
+      <description>Ready-to-use finding texts for pentest reports: 56 common weaknesses of web applications, each reviewed, bound to a CWE and free to copy.</description>
+    </item>
+    <item>
+      <title>Vulnatrix: open finding texts for pentest reports</title>
+      <link>https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>56 reviewed finding texts, each bound to a CWE and free to copy: why I made them, what is in the first release, and the way of one finding from Vulnatrix through Pentmax into a report.</description>
+    </item>
     <item>
       <title>Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM</title>
       <link>https://synt0x.com/writing/crack-the-interview-secure-sdlc/</link>

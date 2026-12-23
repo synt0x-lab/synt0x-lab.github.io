@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "306",
+  "url": "https://synt0x.com/cwe/306/",
+  "title": "CWE-306",
+  "data": {
+    "id": 306,
+    "name": "Missing Authentication for Critical Functionality",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

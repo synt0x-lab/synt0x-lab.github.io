@@ -15,7 +15,7 @@
     "repo": "https://github.com/synt0x-lab/pentmax",
     "license": "AGPL-3.0-only (CLI: Apache-2.0)",
     "language": "Go · TypeScript",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "projectStatus": "released"
   },
   "links": {
@@ -27,9 +27,23 @@
         "json": "https://synt0x.com/data/area/pentesting.json",
         "via": "meta",
         "field": "area"
+      },
+      {
+        "entity": "project",
+        "id": "vulnatrix",
+        "url": "https://synt0x.com/projects/vulnatrix/",
+        "json": "https://synt0x.com/data/project/vulnatrix.json",
+        "via": "text"
       }
     ],
     "from": [
+      {
+        "entity": "writing",
+        "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+        "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+        "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
+        "via": "text"
+      },
       {
         "entity": "writing",
         "id": "pentmax-security-architecture",

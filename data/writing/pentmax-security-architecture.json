@@ -8,6 +8,7 @@
     "title": "How Pentmax protects client data: the security architecture, end to end",
     "description": "A complete tour of how Pentmax protects the most sensitive data a pentest produces: the threat model, authentication, authorization, hostile content, encryption, reporting, the audit trail, backups, the runtime, the dependency update policy, license checks, the CI security gates and signed releases, plus how I tested it, the risks I accepted and what is still owed.",
     "date": "2026-12-21",
+    "updated": "2026-12-23",
     "status": "published",
     "type": "deep-dive",
     "area": "secure-design",
@@ -110,6 +111,13 @@
         "json": "https://synt0x.com/data/project/pentmax.json",
         "via": "meta",
         "field": "project"
+      },
+      {
+        "entity": "project",
+        "id": "vulnatrix",
+        "url": "https://synt0x.com/projects/vulnatrix/",
+        "json": "https://synt0x.com/data/project/vulnatrix.json",
+        "via": "text"
       }
     ],
     "from": [

@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 35,
+  "count": 36,
   "items": [
+    {
+      "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+      "title": "Vulnatrix: open finding texts for pentest reports",
+      "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+      "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json"
+    },
     {
       "id": "crack-the-interview-secure-sdlc",
       "title": "Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM",

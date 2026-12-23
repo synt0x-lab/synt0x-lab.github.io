@@ -133,9 +133,11 @@
   <url><loc>https://synt0x.com/cwe/1329/</loc></url>
   <url><loc>https://synt0x.com/cwe/1333/</loc></url>
   <url><loc>https://synt0x.com/cwe/1336/</loc></url>
+  <url><loc>https://synt0x.com/cwe/1392/</loc></url>
   <url><loc>https://synt0x.com/cwe/1395/</loc></url>
   <url><loc>https://synt0x.com/cwe/1463/</loc></url>
   <url><loc>https://synt0x.com/cwe/1464/</loc></url>
+  <url><loc>https://synt0x.com/cwe/201/</loc></url>
   <url><loc>https://synt0x.com/cwe/204/</loc></url>
   <url><loc>https://synt0x.com/cwe/208/</loc></url>
   <url><loc>https://synt0x.com/cwe/209/</loc></url>
@@ -144,8 +146,13 @@
   <url><loc>https://synt0x.com/cwe/260/</loc></url>
   <url><loc>https://synt0x.com/cwe/285/</loc></url>
   <url><loc>https://synt0x.com/cwe/287/</loc></url>
+  <url><loc>https://synt0x.com/cwe/288/</loc></url>
   <url><loc>https://synt0x.com/cwe/295/</loc></url>
   <url><loc>https://synt0x.com/cwe/299/</loc></url>
+  <url><loc>https://synt0x.com/cwe/304/</loc></url>
+  <url><loc>https://synt0x.com/cwe/306/</loc></url>
+  <url><loc>https://synt0x.com/cwe/307/</loc></url>
+  <url><loc>https://synt0x.com/cwe/308/</loc></url>
   <url><loc>https://synt0x.com/cwe/319/</loc></url>
   <url><loc>https://synt0x.com/cwe/323/</loc></url>
   <url><loc>https://synt0x.com/cwe/327/</loc></url>
@@ -157,24 +164,34 @@
   <url><loc>https://synt0x.com/cwe/352/</loc></url>
   <url><loc>https://synt0x.com/cwe/362/</loc></url>
   <url><loc>https://synt0x.com/cwe/384/</loc></url>
+  <url><loc>https://synt0x.com/cwe/434/</loc></url>
   <url><loc>https://synt0x.com/cwe/472/</loc></url>
   <url><loc>https://synt0x.com/cwe/489/</loc></url>
   <url><loc>https://synt0x.com/cwe/494/</loc></url>
+  <url><loc>https://synt0x.com/cwe/497/</loc></url>
   <url><loc>https://synt0x.com/cwe/502/</loc></url>
+  <url><loc>https://synt0x.com/cwe/521/</loc></url>
+  <url><loc>https://synt0x.com/cwe/525/</loc></url>
   <url><loc>https://synt0x.com/cwe/532/</loc></url>
+  <url><loc>https://synt0x.com/cwe/552/</loc></url>
   <url><loc>https://synt0x.com/cwe/598/</loc></url>
   <url><loc>https://synt0x.com/cwe/601/</loc></url>
   <url><loc>https://synt0x.com/cwe/611/</loc></url>
   <url><loc>https://synt0x.com/cwe/614/</loc></url>
+  <url><loc>https://synt0x.com/cwe/620/</loc></url>
   <url><loc>https://synt0x.com/cwe/636/</loc></url>
   <url><loc>https://synt0x.com/cwe/639/</loc></url>
+  <url><loc>https://synt0x.com/cwe/640/</loc></url>
+  <url><loc>https://synt0x.com/cwe/693/</loc></url>
   <url><loc>https://synt0x.com/cwe/759/</loc></url>
   <url><loc>https://synt0x.com/cwe/770/</loc></url>
   <url><loc>https://synt0x.com/cwe/778/</loc></url>
   <url><loc>https://synt0x.com/cwe/78/</loc></url>
   <url><loc>https://synt0x.com/cwe/79/</loc></url>
   <url><loc>https://synt0x.com/cwe/798/</loc></url>
+  <url><loc>https://synt0x.com/cwe/799/</loc></url>
   <url><loc>https://synt0x.com/cwe/829/</loc></url>
+  <url><loc>https://synt0x.com/cwe/841/</loc></url>
   <url><loc>https://synt0x.com/cwe/862/</loc></url>
   <url><loc>https://synt0x.com/cwe/863/</loc></url>
   <url><loc>https://synt0x.com/cwe/89/</loc></url>
@@ -185,6 +202,7 @@
   <url><loc>https://synt0x.com/cwe/94/</loc></url>
   <url><loc>https://synt0x.com/cwe/942/</loc></url>
   <url><loc>https://synt0x.com/cwe/943/</loc></url>
+  <url><loc>https://synt0x.com/cwe/98/</loc></url>
   <url><loc>https://synt0x.com/cwe/claims/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-actionlint/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-2-2026-12-16-checkov/</loc></url>
@@ -290,6 +308,8 @@
   <url><loc>https://synt0x.com/owasp/top10-2025/a10/</loc></url>
   <url><loc>https://synt0x.com/projects/gobreakx/</loc></url>
   <url><loc>https://synt0x.com/projects/pentmax/</loc></url>
+  <url><loc>https://synt0x.com/projects/rulemapx/</loc></url>
+  <url><loc>https://synt0x.com/projects/vulnatrix/</loc></url>
   <url><loc>https://synt0x.com/prove/</loc></url>
   <url><loc>https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</loc></url>
   <url><loc>https://synt0x.com/results/gobreakx/</loc></url>
@@ -358,4 +378,5 @@
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-14-event-slug/</loc></url>
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-15-cancel-link/</loc></url>
   <url><loc>https://synt0x.com/writing/spot-the-bug-go-16-slide-download/</loc></url>
+  <url><loc>https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/</loc></url>
 </urlset>

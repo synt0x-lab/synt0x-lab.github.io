@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "201",
+  "url": "https://synt0x.com/cwe/201/",
+  "title": "CWE-201",
+  "data": {
+    "id": 201,
+    "name": "Insertion of Sensitive Information Into Sent Data",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

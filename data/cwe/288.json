@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "288",
+  "url": "https://synt0x.com/cwe/288/",
+  "title": "CWE-288",
+  "data": {
+    "id": 288,
+    "name": "Authentication Bypass Using an Alternate Path or Channel",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

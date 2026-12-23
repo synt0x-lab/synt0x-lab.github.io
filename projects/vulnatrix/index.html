@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Vulnatrix · synt0x</title><meta name="description" content="Ready-to-use finding texts for pentest reports: 56 common weaknesses of web applications, each reviewed, bound to a CWE and free to copy."><link rel="canonical" href="https://synt0x.com/projects/vulnatrix/"><link rel="alternate" type="application/rss+xml" href="/feed.xml" title="synt0x"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="synt0x"><meta property="og:type" content="website"><meta property="og:title" content="Vulnatrix · synt0x"><meta property="og:description" content="Ready-to-use finding texts for pentest reports: 56 common weaknesses of web applications, each reviewed, bound to a CWE and free to copy."><meta property="og:url" content="https://synt0x.com/projects/vulnatrix/"><meta property="og:image" content="https://synt0x.com/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="synt0x/lab: Read about it. Work through it. A safe place to learn application security."><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js" integrity="sha384-19VwQ5RlQKdHaPF3zTFtw/iAINdhCQruIn1s5cD3Vcs7UkduHxLRpfAIEwvZ41o1"></script><link rel="stylesheet" href="/_astro/Base.BZ5nIyz1.css" integrity="sha384-q0+t01WuFzzPOkMPadBpy+EgtfjVOD0Vyw5gGqC1jzXXj0oOYqqAWpOasopBV/sF"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="synt0x lab, home"><span class="del" aria-hidden="true">-</span><span class="add" aria-hidden="true">+</span>&nbsp;synt0x<span class="sub">/lab</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav><div class="header-tools"><label class="goto" id="goto" for="goto-input" hidden>Go to<input id="goto-input" type="search" placeholder="CWE-639" autocomplete="off" spellcheck="false" aria-describedby="goto-hint"><span class="visually-hidden" id="goto-hint">An ID such as CWE-639, JWT-07 or A01:2025 opens its page; anything else is searched.</span></label><a class="icon-btn search-link" href="/search/" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a><button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch colour theme">theme</button><details class="menu"><summary class="icon-btn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></summary><nav class="menu-panel" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav></details></div></div></header><script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.hTBby_FA.js" integrity="sha384-Pz1iP6b523hh454tce6/4guvL/SCE5OEIDTApl/VgF3i/7Wnhbzp5HOaV6YFHot1"></script><main id="main"><div class="wrap page" data-pagefind-body data-pagefind-meta="kind:project"><nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore><ol><li><a href="/">home</a></li><li><a href="/build/">build</a></li><li><span aria-current="page">Vulnatrix</span></li></ol></nav><header class="page-head page-head--narrow"><p class="eyebrow" data-pagefind-ignore>project</p><h1 class="page-title">Vulnatrix</h1><p class="lede">Ready-to-use finding texts for pentest reports: 56 common weaknesses of web applications, each reviewed, bound to a CWE and free to copy.</p></header><div class="cols"><div class="main"><div class="prose"><p>Vulnatrix is an open library of finding texts for pentest reports. Each finding has a title, a summary, a description, the impact, the remediation and references, and is bound to a primary CWE. All of them are kept in one format, with exports for the reporting tools you may already use.</p>
+<h2 id="who-it-is-for">Who it is for<a class="anchor" href="#who-it-is-for" aria-label="Link to this section"></a></h2>
+<ul>
+<li><strong>Pentesters</strong> who write the same description of the same weakness again and again.</li>
+<li><strong>Small teams</strong> that need a finding library and don’t want to start it from an empty page.</li>
+<li><strong>Authors of reporting tools</strong> who need openly licensed texts in a documented format.</li>
+</ul>
+<h2 id="what-is-in-it">What is in it<a class="anchor" href="#what-is-in-it" aria-label="Link to this section"></a></h2>
+<p>Release 0.1.0 has 56 findings for web application pentests. They describe a weakness in general. What only you know is left to you: the affected endpoint, the evidence and the severity.</p>
+<ul>
+<li><strong>Reviewed.</strong> The release build stops if a finding is not approved, or if its text changed after the approval.</li>
+<li><strong>Bound to a CWE,</strong> checked against CWE 5.0. Where the choice needs a reason, the finding gives it. For a few findings the CWE depends on the case, and <a href="https://github.com/synt0x-lab/vulnatrix/blob/v0.1.0/guides/cwe-check.md" rel="noopener noreferrer">a guide</a> lists them.</li>
+<li><strong>Mapped</strong> to the OWASP Top 10:2025 and to ASVS 5.0.0 requirements. Findings you can try out also name their <a href="/cases/">gobreakx cases</a>.</li>
+<li><strong>Not rated.</strong> Ten findings have the CVSS 4.0 vector of a typical case, with its assumptions. It is not a rating of your case.</li>
+</ul>
+<p>The <a href="/cwe/">CWE pages</a> of this site show the summaries of the findings and link to the full texts.</p>
+<h2 id="use-it-in-your-own-tool">Use it in your own tool<a class="anchor" href="#use-it-in-your-own-tool" aria-label="Link to this section"></a></h2>
+<p>You don’t need this site for any of this. Everything is in the <a href="https://github.com/synt0x-lab/vulnatrix/releases" rel="noopener noreferrer">releases</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What to import</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SysReptor</td>
+<td><code>vulnatrix-sysreptor.tar.gz</code> from the release</td>
+</tr>
+<tr>
+<td>PwnDoc, PwnDoc-NG</td>
+<td><code>vulnatrix-pwndoc.json</code> from the release</td>
+</tr>
+<tr>
+<td>Tools that read SARIF rules</td>
+<td><code>vulnatrix.sarif</code> from the release, a rule catalog without results</td>
+</tr>
+<tr>
+<td>Ghostwriter</td>
+<td>a file you make with the <code>vulnatrix</code> command</td>
+</tr>
+<tr>
+<td>DefectDojo</td>
+<td>a file you make with the <code>vulnatrix</code> command</td>
+</tr>
+<tr>
+<td><a href="/projects/pentmax/">Pentmax</a> 0.3.0</td>
+<td><code>vulnatrix.json</code>, <code>vulnatrix.schema.json</code> and <code>SHA256SUMS</code> from the release</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://github.com/synt0x-lab/vulnatrix/tree/v0.1.0/guides" rel="noopener noreferrer">guides</a> for the first five say which field goes where, what is lost, which version was tested and what happens if you import again.</p>
+<h3 id="why-defectdojo-and-ghostwriter-need-the-command">Why DefectDojo and Ghostwriter need the command<a class="anchor" href="#why-defectdojo-and-ghostwriter-need-the-command" aria-label="Link to this section"></a></h3>
+<p>Both require a severity for every finding, and Vulnatrix deliberately gives none, because the severity depends on the environment. So the release has no ready file for them. The command asks you for the severities, or takes them from a file:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">curl</span> <span class="token parameter variable">-L</span> <span class="token parameter variable">-o</span> vulnatrix https://github.com/synt0x-lab/vulnatrix/releases/latest/download/vulnatrix-linux-amd64
+<span class="token function">chmod</span> +x vulnatrix
+<span class="token function">curl</span> <span class="token parameter variable">-LO</span> https://github.com/synt0x-lab/vulnatrix/releases/latest/download/vulnatrix.json
+./vulnatrix <span class="token builtin class-name">export</span> <span class="token parameter variable">--in</span> vulnatrix.json <span class="token parameter variable">--format</span> ghostwriter</code></pre>
+<p>Without an answer the export fails; there is no silent default. There are binaries for Linux, macOS and Windows, each for amd64 and arm64.</p>
+<h3 id="or-read-the-data-directly">Or read the data directly<a class="anchor" href="#or-read-the-data-directly" aria-label="Link to this section"></a></h3>
+<p><code>vulnatrix.json</code> is the canonical dataset, and the newest one always has the same address:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">curl</span> <span class="token parameter variable">-LO</span> https://github.com/synt0x-lab/vulnatrix/releases/latest/download/vulnatrix.json
+jq <span class="token parameter variable">-r</span> <span class="token string">'.findings[] | select(.cwe.primary == 639 and (has("retired") | not))
+  | "# \(.title)\n\n\(.description)\n## Impact\n\n\(.impact)\n## Remediation\n\n\(.remediation)"'</span> vulnatrix.json</code></pre>
+<p>Validate it with the <code>vulnatrix.schema.json</code> of the same release, not with an earlier one: the schema refuses fields it does not know. A withdrawn finding stays in the data with a <code>retired</code> field, because an ID is never used twice, and is left out of all exports.</p>
+<h2 id="verify-the-download">Verify the download<a class="anchor" href="#verify-the-download" aria-label="Link to this section"></a></h2>
+<p>The checksums of a release are signed by its release workflow. Download the files into one directory together with <code>SHA256SUMS</code> and <code>SHA256SUMS.sigstore.json</code>, and check them with <a href="https://docs.sigstore.dev/cosign/system_config/installation/" rel="noopener noreferrer">cosign</a> (write the version you downloaded):</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh">sha256sum <span class="token parameter variable">--check</span> --ignore-missing SHA256SUMS
+cosign verify-blob <span class="token parameter variable">--bundle</span> SHA256SUMS.sigstore.json <span class="token punctuation">\</span>
+  --certificate-identity<span class="token operator">=</span><span class="token string">"https://github.com/synt0x-lab/vulnatrix/.github/workflows/release.yml@refs/tags/v0.1.0"</span> <span class="token punctuation">\</span>
+  --certificate-oidc-issuer<span class="token operator">=</span>https://token.actions.githubusercontent.com SHA256SUMS</code></pre>
+<p>The binaries are not signed with an Apple or a Microsoft certificate, so your system may warn before the first start. The release files can also be built again from the tag, byte for byte; the <a href="https://github.com/synt0x-lab/vulnatrix#verifying-a-release" rel="noopener noreferrer">README</a> says how.</p>
+<h2 id="licenses">Licenses<a class="anchor" href="#licenses" aria-label="Link to this section"></a></h2>
+<p>The finding texts and the dataset are in the public domain under <strong>CC0-1.0</strong>: copy them into a client report and change them, without naming the source. The code, including the schema, is <strong>Apache-2.0</strong>.</p>
+<h2 id="contributing">Contributing<a class="anchor" href="#contributing" aria-label="Link to this section"></a></h2>
+<p>An error in a text, or a finding that is missing? <a href="https://github.com/synt0x-lab/vulnatrix/issues" rel="noopener noreferrer">Open an issue</a> with the ID and, if possible, a source.</p>
+<p>CWE is a trademark of The MITRE Corporation. Vulnatrix is not affiliated with the tools it exports to.</p>
+</div><section class="block" aria-labelledby="timeline"><h2 class="section-title" id="timeline">Timeline</h2><ol class="timeline" aria-label="Project timeline, newest first"><li><a href="/writing/vulnatrix-open-finding-texts-for-pentest-reports/">Vulnatrix: open finding texts for pentest reports</a><div class="meta"><time datetime="2026-12-23">2026-12-23</time> · devlog</div></li></ol></section><section class="block" aria-labelledby="linked-mentioned" data-pagefind-ignore><h2 class="section-title" id="linked-mentioned">Mentioned in</h2><ul class="linked card"><li class="is-add"><span class="kind"><span aria-hidden="true">+ </span>article</span><a href="/writing/pentmax-security-architecture/">How Pentmax protects client data: the security architecture, end to end</a></li><li class="is-add"><span class="kind"><span aria-hidden="true">+ </span>project</span><a href="/projects/pentmax/">Pentmax</a></li></ul></section></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>released</dd><dt>kind</dt><dd>dataset</dd><dt>language</dt><dd>Go</dd><dt>license</dt><dd>CC0-1.0 (texts), Apache-2.0 (code)</dd><dt>version</dt><dd>0.1.0</dd><dt>repo</dt><dd><a href="https://github.com/synt0x-lab/vulnatrix" rel="noopener noreferrer">github.com/synt0x-lab/vulnatrix</a></dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>

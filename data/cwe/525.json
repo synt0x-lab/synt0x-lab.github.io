@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "525",
+  "url": "https://synt0x.com/cwe/525/",
+  "title": "CWE-525",
+  "data": {
+    "id": 525,
+    "name": "Use of Web Browser Cache Containing Sensitive Information",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

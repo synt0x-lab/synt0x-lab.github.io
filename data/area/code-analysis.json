@@ -53,6 +53,14 @@
         "field": "area"
       },
       {
+        "entity": "project",
+        "id": "rulemapx",
+        "url": "https://synt0x.com/projects/rulemapx/",
+        "json": "https://synt0x.com/data/project/rulemapx.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
         "entity": "research",
         "id": "what-16-scanners-find-in-one-go-web-app",
         "url": "https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/",

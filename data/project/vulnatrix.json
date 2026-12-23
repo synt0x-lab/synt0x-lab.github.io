@@ -1,0 +1,64 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "vulnatrix",
+  "url": "https://synt0x.com/projects/vulnatrix/",
+  "title": "Vulnatrix",
+  "data": {
+    "title": "Vulnatrix",
+    "description": "Ready-to-use finding texts for pentest reports: 56 common weaknesses of web applications, each reviewed, bound to a CWE and free to copy.",
+    "date": "2026-12-23",
+    "status": "published",
+    "area": "pentesting",
+    "areas": [],
+    "kind": "dataset",
+    "repo": "https://github.com/synt0x-lab/vulnatrix",
+    "license": "CC0-1.0 (texts), Apache-2.0 (code)",
+    "language": "Go",
+    "version": "0.1.0",
+    "projectStatus": "released"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+        "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+        "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "vulnatrix-open-finding-texts-for-pentest-reports",
+        "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
+        "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "pentmax",
+        "url": "https://synt0x.com/projects/pentmax/",
+        "json": "https://synt0x.com/data/project/pentmax.json",
+        "via": "text"
+      }
+    ]
+  }
+}

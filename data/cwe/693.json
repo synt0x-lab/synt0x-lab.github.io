@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "693",
+  "url": "https://synt0x.com/cwe/693/",
+  "title": "CWE-693",
+  "data": {
+    "id": 693,
+    "name": "Protection Mechanism Failure",
+    "abstraction": "Pillar",
+    "usage": "Discouraged"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "1392",
+  "url": "https://synt0x.com/cwe/1392/",
+  "title": "CWE-1392",
+  "data": {
+    "id": 1392,
+    "name": "Use of Default Credentials",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}
