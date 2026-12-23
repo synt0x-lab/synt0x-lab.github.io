@@ -15,7 +15,6 @@
     "repo": "https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app",
     "license": "Apache-2.0",
     "language": "Go · TypeScript",
-    "version": "0.1.6",
     "projectStatus": "released"
   },
   "links": {
