@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>gohardenx · synt0x</title><meta name="description" content="A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works."><link rel="canonical" href="https://synt0x.com/projects/gohardenx/"><link rel="alternate" type="application/rss+xml" href="/feed.xml" title="synt0x"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="synt0x"><meta property="og:type" content="website"><meta property="og:title" content="gohardenx · synt0x"><meta property="og:description" content="A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works."><meta property="og:url" content="https://synt0x.com/projects/gohardenx/"><meta property="og:image" content="https://synt0x.com/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="synt0x/lab: Read about it. Work through it. A safe place to learn application security."><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js" integrity="sha384-FIt6PKYSw18nSvgXsjdif+wukzgLOOSaJzDXo5a8q37MPc8EtKN0iLVlMdtKwXKs"></script><link rel="stylesheet" href="/_astro/Base.B1Wrh6uY.css" integrity="sha384-oKkD09Erb9cqUonvgKuHfU0OYfQvAha8h2FRYapSaki+CnLRXP68QaJY+Q7zYL+/"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="synt0x lab, home"><span class="del" aria-hidden="true">-</span><span class="add" aria-hidden="true">+</span>&nbsp;synt0x<span class="sub">/lab</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav><div class="header-tools"><label class="goto" id="goto" for="goto-input" hidden>Go to<input id="goto-input" type="search" placeholder="CWE-639" autocomplete="off" spellcheck="false" aria-describedby="goto-hint"><span class="visually-hidden" id="goto-hint">An ID such as CWE-639, JWT-07 or A01:2025 opens its page; anything else is searched.</span></label><a class="icon-btn search-link" href="/search/" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a><button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch colour theme">theme</button><details class="menu"><summary class="icon-btn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></summary><nav class="menu-panel" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav></details></div></div></header><script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.hTBby_FA.js" integrity="sha384-Pz1iP6b523hh454tce6/4guvL/SCE5OEIDTApl/VgF3i/7Wnhbzp5HOaV6YFHot1"></script><main id="main"><div class="wrap page" data-pagefind-body data-pagefind-meta="kind:project"><nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore><ol><li><a href="/">home</a></li><li><a href="/build/">build</a></li><li><span aria-current="page">gohardenx</span></li></ol></nav><header class="page-head page-head--narrow"><p class="eyebrow" data-pagefind-ignore>project</p><h1 class="page-title">gohardenx</h1><p class="lede">A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works.</p></header><div class="cols"><div class="main"><div class="prose"><p>You write down who may use which route. gohardenx signs in as each of your test users, tries what they may not do, and looks whether it worked. It runs with <code>go test</code> and needs no other program.</p>
+<aside class="callout callout--warning"><p class="callout-title">A green run is no proof that your application is secure</p><div class="callout-body"><p>It says that these attacks did not succeed, on the routes you listed, with the rules you wrote. Nothing more.</p></div></aside>
+<h2 id="who-it-is-for">Who it is for<a class="anchor" href="#who-it-is-for" aria-label="Link to this section"></a></h2>
+<ul>
+<li><strong>Teams that write a web application in Go,</strong> with users who must not see each other’s data, or with roles.</li>
+<li><strong>Developers who want a test to fail</strong> when somebody removes an access check by mistake.</li>
+</ul>
+<p>It is not for testing the system of somebody else. It attacks a handler inside your own test, or a server on your own computer, and refuses other computers.</p>
+<p>The price is a description of your application: its routes, a rule for each one, test users, and a way to create test objects. You also need Go 1.26 or later and a test database.</p>
+<h2 id="what-it-attacks">What it attacks<a class="anchor" href="#what-it-attacks" aria-label="Link to this section"></a></h2>
+<table>
+<thead>
+<tr>
+<th>Attacks</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GHX-ACCESS</code></td>
+<td>Can somebody use a route or an object that is not theirs?</td>
+</tr>
+<tr>
+<td><code>GHX-CSRF</code></td>
+<td>Can another website send a request in the name of a user? Does a GET link change something?</td>
+</tr>
+<tr>
+<td><code>GHX-HEADER</code>, <code>GHX-CACHE</code></td>
+<td>Do the answers have the usual security headers? May the browser store pages with personal data?</td>
+</tr>
+<tr>
+<td><code>GHX-COOKIE</code></td>
+<td>Does the session cookie have <code>HttpOnly</code>, <code>Secure</code> and <code>SameSite</code>?</td>
+</tr>
+<tr>
+<td><code>GHX-RULE</code></td>
+<td>Is there a route that nobody wrote a rule for?</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="/attacks/">list of attacks</a> says for each one what it proves, what it does not prove, and its CWE, OWASP Top 10 and ASVS numbers.</p>
+<h2 id="what-it-does-not-attack">What it does not attack<a class="anchor" href="#what-it-does-not-attack" aria-label="Link to this section"></a></h2>
+<ul>
+<li>SQL injection, cross-site scripting, server-side requests, path traversal and uploads.</li>
+<li>Passwords, rate limits, the login itself, race conditions, encryption and dependencies.</li>
+<li>CORS answers. The report only lists the routes where they matter.</li>
+<li>Mistakes in your rules. If a rule lets everybody in, that is what gohardenx expects.</li>
+<li>Routes that are missing from your list.</li>
+</ul>
+<p>Use other tools and reviews for these.</p>
+<h2 id="three-results">Three results<a class="anchor" href="#three-results" aria-label="Link to this section"></a></h2>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>held</td>
+<td>The attack was tried and did not succeed.</td>
+</tr>
+<tr>
+<td><strong>BROKEN</strong></td>
+<td>The attack succeeded, and there is evidence: a changed object, or a text that only a successful answer shows.</td>
+</tr>
+<tr>
+<td><strong>INCONCLUSIVE</strong></td>
+<td>gohardenx cannot tell. For example, the login did not work, or an allowed user was turned away too.</td>
+</tr>
+</tbody>
+</table>
+<p>Only <code>held</code> is green. <strong>INCONCLUSIVE fails the test too,</strong> because an attack that could not be judged is not an attack that failed. The report also lists what was not checked, so read it once even when it is green.</p>
+<h2 id="the-first-test">The first test<a class="anchor" href="#the-first-test" aria-label="Link to this section"></a></h2>
+<p>Add the library to your module:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh">go get github.com/synt0x-lab/gohardenx@latest</code></pre>
+<p>gohardenx has to know every route. With <code>net/http</code>, replace <code>http.ServeMux</code> by <code>route.Mux</code>: it works the same and remembers what was registered. For other frameworks, there are <a href="#frameworks">adapters</a>.</p>
+<p>Then describe the application in a test. This one is for a small app with notes and a page for administrators. <code>newApp</code>, <code>a.mux</code>, <code>addUser</code>, <code>addNote</code> and <code>startSession</code> belong to that app; use your own.</p>
+<pre class="language-go" data-language="go"><code class="language-go"><span class="token keyword">func</span> <span class="token function">TestSecurity</span><span class="token punctuation">(</span>t <span class="token operator">*</span>testing<span class="token punctuation">.</span>T<span class="token punctuation">)</span> <span class="token punctuation">{</span> attack<span class="token punctuation">.</span><span class="token function">Run</span><span class="token punctuation">(</span>t<span class="token punctuation">,</span> <span class="token function">spec</span><span class="token punctuation">(</span><span class="token function">newApp</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">}</span>
+
+<span class="token keyword">func</span> <span class="token function">spec</span><span class="token punctuation">(</span>a <span class="token operator">*</span>app<span class="token punctuation">)</span> attack<span class="token punctuation">.</span>Spec <span class="token punctuation">{</span>
+	<span class="token keyword">return</span> attack<span class="token punctuation">.</span>Spec<span class="token punctuation">{</span>
+		Target<span class="token punctuation">:</span>     attack<span class="token punctuation">.</span><span class="token function">Handler</span><span class="token punctuation">(</span>a<span class="token punctuation">)</span><span class="token punctuation">,</span>
+		Routes<span class="token punctuation">:</span>     a<span class="token punctuation">.</span>mux<span class="token punctuation">.</span><span class="token function">Routes</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+		LoginCheck<span class="token punctuation">:</span> <span class="token string">"GET /account"</span><span class="token punctuation">,</span>
+		Actors<span class="token punctuation">:</span>     <span class="token punctuation">[</span><span class="token punctuation">]</span>attack<span class="token punctuation">.</span>Actor<span class="token punctuation">{</span><span class="token function">actor</span><span class="token punctuation">(</span>a<span class="token punctuation">,</span> <span class="token string">"anna"</span><span class="token punctuation">,</span> <span class="token string">"user"</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token function">actor</span><span class="token punctuation">(</span>a<span class="token punctuation">,</span> <span class="token string">"ben"</span><span class="token punctuation">,</span> <span class="token string">"user"</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token function">actor</span><span class="token punctuation">(</span>a<span class="token punctuation">,</span> <span class="token string">"root"</span><span class="token punctuation">,</span> <span class="token string">"admin"</span><span class="token punctuation">)</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+		Rules<span class="token punctuation">:</span> access<span class="token punctuation">.</span>Rules<span class="token punctuation">{</span>
+			<span class="token string">"GET /account"</span><span class="token punctuation">:</span>     access<span class="token punctuation">.</span>SignedIn<span class="token punctuation">,</span>
+			<span class="token string">"GET /notes/{id}"</span><span class="token punctuation">:</span>  access<span class="token punctuation">.</span><span class="token function">Owner</span><span class="token punctuation">(</span><span class="token string">"note"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+			<span class="token string">"POST /notes/{id}"</span><span class="token punctuation">:</span> access<span class="token punctuation">.</span><span class="token function">Owner</span><span class="token punctuation">(</span><span class="token string">"note"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+			<span class="token string">"GET /admin/users"</span><span class="token punctuation">:</span> access<span class="token punctuation">.</span><span class="token function">Roles</span><span class="token punctuation">(</span><span class="token string">"admin"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+		<span class="token punctuation">}</span><span class="token punctuation">,</span>
+		Requests<span class="token punctuation">:</span> <span class="token keyword">map</span><span class="token punctuation">[</span><span class="token builtin">string</span><span class="token punctuation">]</span>attack<span class="token punctuation">.</span>Request<span class="token punctuation">{</span>
+			<span class="token string">"POST /notes/{id}"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span>Body<span class="token punctuation">:</span> attack<span class="token punctuation">.</span><span class="token function">Form</span><span class="token punctuation">(</span>url<span class="token punctuation">.</span>Values<span class="token punctuation">{</span><span class="token string">"text"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span>attack<span class="token punctuation">.</span>Marker<span class="token punctuation">}</span><span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+			<span class="token string">"GET /admin/users"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span>Shows<span class="token punctuation">:</span> <span class="token string">"ben@example.test"</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+		<span class="token punctuation">}</span><span class="token punctuation">,</span>
+		Objects<span class="token punctuation">:</span> <span class="token keyword">map</span><span class="token punctuation">[</span><span class="token builtin">string</span><span class="token punctuation">]</span>attack<span class="token punctuation">.</span>Object<span class="token punctuation">{</span>
+			<span class="token string">"note"</span><span class="token punctuation">:</span> <span class="token punctuation">{</span>
+				New<span class="token punctuation">:</span> <span class="token keyword">func</span><span class="token punctuation">(</span>owner<span class="token punctuation">,</span> marker <span class="token builtin">string</span><span class="token punctuation">)</span> <span class="token punctuation">(</span>attack<span class="token punctuation">.</span>Params<span class="token punctuation">,</span> <span class="token builtin">error</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+					<span class="token keyword">return</span> attack<span class="token punctuation">.</span>Params<span class="token punctuation">{</span><span class="token string">"id"</span><span class="token punctuation">:</span> strconv<span class="token punctuation">.</span><span class="token function">Itoa</span><span class="token punctuation">(</span>a<span class="token punctuation">.</span><span class="token function">addNote</span><span class="token punctuation">(</span>owner<span class="token punctuation">,</span> marker<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">}</span><span class="token punctuation">,</span> <span class="token boolean">nil</span>
+				<span class="token punctuation">}</span><span class="token punctuation">,</span>
+				Missing<span class="token punctuation">:</span> attack<span class="token punctuation">.</span>Params<span class="token punctuation">{</span><span class="token string">"id"</span><span class="token punctuation">:</span> <span class="token string">"999999"</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+				Read<span class="token punctuation">:</span>    <span class="token string">"GET /notes/{id}"</span><span class="token punctuation">,</span>
+			<span class="token punctuation">}</span><span class="token punctuation">,</span>
+		<span class="token punctuation">}</span><span class="token punctuation">,</span>
+	<span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">func</span> <span class="token function">actor</span><span class="token punctuation">(</span>a <span class="token operator">*</span>app<span class="token punctuation">,</span> name<span class="token punctuation">,</span> role <span class="token builtin">string</span><span class="token punctuation">)</span> attack<span class="token punctuation">.</span>Actor <span class="token punctuation">{</span>
+	a<span class="token punctuation">.</span><span class="token function">addUser</span><span class="token punctuation">(</span>name<span class="token punctuation">,</span> role<span class="token punctuation">)</span>
+	<span class="token keyword">return</span> attack<span class="token punctuation">.</span>Actor<span class="token punctuation">{</span>
+		Name<span class="token punctuation">:</span> name<span class="token punctuation">,</span>
+		Role<span class="token punctuation">:</span> role<span class="token punctuation">,</span>
+		Sees<span class="token punctuation">:</span> name <span class="token operator">+</span> <span class="token string">"@example.test"</span><span class="token punctuation">,</span>
+		Login<span class="token punctuation">:</span> <span class="token keyword">func</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">(</span>attack<span class="token punctuation">.</span>Auth<span class="token punctuation">,</span> <span class="token builtin">error</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+			session <span class="token operator">:=</span> a<span class="token punctuation">.</span><span class="token function">startSession</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span>
+			<span class="token keyword">return</span> <span class="token keyword">func</span><span class="token punctuation">(</span>r <span class="token operator">*</span>http<span class="token punctuation">.</span>Request<span class="token punctuation">)</span> <span class="token builtin">error</span> <span class="token punctuation">{</span> r<span class="token punctuation">.</span><span class="token function">AddCookie</span><span class="token punctuation">(</span>session<span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token keyword">return</span> <span class="token boolean">nil</span> <span class="token punctuation">}</span><span class="token punctuation">,</span> <span class="token boolean">nil</span>
+		<span class="token punctuation">}</span><span class="token punctuation">,</span>
+	<span class="token punctuation">}</span>
+<span class="token punctuation">}</span></code></pre>
+<ul>
+<li><strong>Actors</strong> are your test users. Take two with the same role, so that one can try to get at the objects of the other. <code>Login</code> creates the session directly, without the password. <code>Sees</code> is a text that only this user gets on the route in <code>LoginCheck</code>: if it is missing there, the report says that the login is not alive, and the test fails.</li>
+<li><strong>Rules</strong> say who may use a route. A route without a rule fails the test.</li>
+<li><strong>Objects</strong> say how to make a fresh note for a user, with a random text in it. If somebody else sees that text, or changes it, the attack succeeded.</li>
+<li><strong>Requests</strong> add what a route needs, such as a body.</li>
+</ul>
+<p>Run it:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh">go <span class="token builtin class-name">test</span> <span class="token parameter variable">-run</span> TestSecurity <span class="token parameter variable">-v</span> <span class="token builtin class-name">.</span></code></pre>
+<p>If the app forgets to check who owns a note, the report says:</p>
+<pre class="language-text" data-language="text"><code class="language-text">BROKEN  GHX-ACCESS-04  GET /notes/{id}: somebody gets at an object of another user [CWE-639]
+  actors:   anna, ben, root
+  status:   200
+  evidence: the response contained the unique marker of the object
+  repeat:   GET /notes/{id} as anna on a fresh note of ben (credentials omitted)</code></pre>
+<p>The first run is often red for another reason, such as a wrong rule or a missing header. The <a href="https://github.com/synt0x-lab/gohardenx#3-run-it" rel="noopener noreferrer">README</a> says what each message means. The complete example is in <a href="https://github.com/synt0x-lab/gohardenx/tree/main/examples/start" rel="noopener noreferrer">examples/start</a>.</p>
+<h2 id="would-the-test-notice">Would the test notice?<a class="anchor" href="#would-the-test-notice" aria-label="Link to this section"></a></h2>
+<p>A green test is worth little if it stays green without the check it is about. <code>attack.Prove</code> builds your application again without one defence, and expects an attack to succeed. If none does, the test fails.</p>
+<p>For that, a test must be able to replace the decision. In the example, <code>ownsNote</code> and <code>isAdmin</code> are fields that hold a function:</p>
+<pre class="language-go" data-language="go"><code class="language-go"><span class="token keyword">func</span> <span class="token function">TestDefences</span><span class="token punctuation">(</span>t <span class="token operator">*</span>testing<span class="token punctuation">.</span>T<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+	attack<span class="token punctuation">.</span><span class="token function">Prove</span><span class="token punctuation">(</span>t<span class="token punctuation">,</span> <span class="token keyword">func</span><span class="token punctuation">(</span>t <span class="token operator">*</span>testing<span class="token punctuation">.</span>T<span class="token punctuation">,</span> off <span class="token builtin">string</span><span class="token punctuation">)</span> attack<span class="token punctuation">.</span>Spec <span class="token punctuation">{</span>
+		a <span class="token operator">:=</span> <span class="token function">newApp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+		<span class="token keyword">switch</span> off <span class="token punctuation">{</span>
+		<span class="token keyword">case</span> <span class="token string">""</span><span class="token punctuation">:</span>
+		<span class="token keyword">case</span> <span class="token string">"owner-check"</span><span class="token punctuation">:</span>
+			a<span class="token punctuation">.</span>ownsNote <span class="token operator">=</span> <span class="token keyword">func</span><span class="token punctuation">(</span>user<span class="token punctuation">,</span> note<span class="token punctuation">)</span> <span class="token builtin">bool</span> <span class="token punctuation">{</span> <span class="token keyword">return</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
+		<span class="token keyword">case</span> <span class="token string">"admin-only"</span><span class="token punctuation">:</span>
+			a<span class="token punctuation">.</span>isAdmin <span class="token operator">=</span> <span class="token keyword">func</span><span class="token punctuation">(</span>user<span class="token punctuation">)</span> <span class="token builtin">bool</span> <span class="token punctuation">{</span> <span class="token keyword">return</span> <span class="token boolean">true</span> <span class="token punctuation">}</span>
+		<span class="token keyword">default</span><span class="token punctuation">:</span>
+			t<span class="token punctuation">.</span><span class="token function">Fatalf</span><span class="token punctuation">(</span><span class="token string">"unknown defence %q"</span><span class="token punctuation">,</span> off<span class="token punctuation">)</span>
+		<span class="token punctuation">}</span>
+		<span class="token keyword">return</span> <span class="token function">spec</span><span class="token punctuation">(</span>a<span class="token punctuation">)</span>
+	<span class="token punctuation">}</span><span class="token punctuation">,</span> <span class="token string">"owner-check"</span><span class="token punctuation">,</span> <span class="token string">"admin-only"</span><span class="token punctuation">)</span>
+<span class="token punctuation">}</span></code></pre>
+<p>Keep the code that removes a defence in a <code>_test.go</code> file. Then it is not a part of your real program.</p>
+<h2 id="frameworks">Frameworks<a class="anchor" href="#frameworks" aria-label="Link to this section"></a></h2>
+<table>
+<thead>
+<tr>
+<th>Framework</th>
+<th>Get the list of routes with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>net/http</code></td>
+<td><code>route.Mux</code></td>
+</tr>
+<tr>
+<td>chi v5</td>
+<td><code>adapters/chiroute</code></td>
+</tr>
+<tr>
+<td>Gin</td>
+<td><code>adapters/ginroute</code></td>
+</tr>
+<tr>
+<td>Echo v5, Echo v4</td>
+<td><code>adapters/echoroute</code>, <code>adapters/echov4route</code></td>
+</tr>
+<tr>
+<td>gorilla/mux</td>
+<td><code>adapters/muxroute</code></td>
+</tr>
+<tr>
+<td>go-restful v3</td>
+<td><code>adapters/restfulroute</code></td>
+</tr>
+<tr>
+<td>Fiber v3</td>
+<td><code>adapters/fiberroute</code></td>
+</tr>
+<tr>
+<td>Huma v2</td>
+<td>the adapter of the router below it</td>
+</tr>
+</tbody>
+</table>
+<p>Each adapter is a module of its own, so you only download the framework you use. An adapter returns an error for a route that it cannot translate; do not ignore it. Some handlers are still not in the list, such as middleware that answers by itself. <a href="https://github.com/synt0x-lab/gohardenx/blob/main/docs/frameworks.md" rel="noopener noreferrer">docs/frameworks.md</a> has a sample and the known limits for each framework.</p>
+<h2 id="limits">Limits<a class="anchor" href="#limits" aria-label="Link to this section"></a></h2>
+<ul>
+<li><strong>Use a test database, never the real one.</strong> The attacks create, change and delete objects, and they sign users out. gohardenx cannot tell which database your handler uses.</li>
+<li><strong>It is as good as your list of routes and your rules.</strong> If a route is missing or a rule is wrong, gohardenx cannot know.</li>
+<li>It sends one request after another, so it does not look for races.</li>
+<li>It cannot see data that turns into other data later.</li>
+<li>Until version 1.0, the API can change between versions. The <a href="https://github.com/synt0x-lab/gohardenx/blob/main/CHANGELOG.md" rel="noopener noreferrer">changelog</a> says how. The ID of an attack never gets another meaning.</li>
+</ul>
+<p>The <a href="https://github.com/synt0x-lab/gohardenx/blob/main/docs/threat-model.md" rel="noopener noreferrer">threat model</a> says what can go wrong when gohardenx itself runs, and what it does not protect against.</p>
+<h2 id="help">Help<a class="anchor" href="#help" aria-label="Link to this section"></a></h2>
+<ul>
+<li>A false alarm, a missed attack or a new framework: <a href="https://github.com/synt0x-lab/gohardenx/issues/new/choose" rel="noopener noreferrer">open an issue</a>.</li>
+<li>A security problem in gohardenx, or how to check the signature of a release: <a href="https://github.com/synt0x-lab/gohardenx/blob/main/SECURITY.md" rel="noopener noreferrer">SECURITY.md</a>.</li>
+<li>An attack or an adapter of your own: <a href="https://github.com/synt0x-lab/gohardenx/blob/main/CONTRIBUTING.md" rel="noopener noreferrer">CONTRIBUTING.md</a>.</li>
+</ul>
+</div><section class="block prose measured" aria-labelledby="measured"><h2 id="measured">Measured on gobreakx</h2><p><a href="/projects/gobreakx/">gobreakx</a> is an insecure, vulnerable Go web app with a list of its weaknesses. It also has a secure version, in which they are fixed.</p><p data-pagefind-ignore><strong>Cases in its scope that gohardenx found: 3 of 5 at first, 5 of 5 after changes, on gobreakx 0.1.6. The same authors wrote both programs and knew the cases.</strong></p><p>So the numbers can show whether gohardenx gets worse from one version to the next. They do not say what it finds in your application.</p><p>Measured on <time datetime="2026-12-23">2026-12-23</time>. The last measurement was made before the release, with the same attack code as v0.1.0. The first and second measurements were made with earlier attack code, so they cannot be run again from the release.</p><div class="results card results--stack"><table><thead><tr><th scope="col">Case</th><th scope="col">First</th><th scope="col">Second</th><th scope="col">Last</th><th scope="col">Attack</th></tr></thead><tbody><tr><th scope="row"><a href="/cases/va-csrf-01/">VA-CSRF-01</a><span class="measured-title">A GET link cancels tickets</span></th><td data-label="First"><strong>missed</strong></td><td data-label="Second">found</td><td data-label="Last">found</td><td data-label="Attack"><a href="/attacks/#ghx-csrf-03">GHX-CSRF-03</a></td></tr><tr><th scope="row"><a href="/cases/va-idor-01/">VA-IDOR-01</a><span class="measured-title">Any user can read any ticket by its ID</span></th><td data-label="First">found</td><td data-label="Second">found</td><td data-label="Last">found</td><td data-label="Attack"><a href="/attacks/#ghx-access-04">GHX-ACCESS-04</a></td></tr><tr><th scope="row"><a href="/cases/va-integ-01/">VA-INTEG-01</a><span class="measured-title">Unsigned payment notifications are accepted</span></th><td data-label="First"><strong>missed</strong></td><td data-label="Second"><strong>missed</strong></td><td data-label="Last">found</td><td data-label="Attack"><a href="/attacks/#ghx-access-02">GHX-ACCESS-02</a></td></tr><tr><th scope="row"><a href="/cases/va-misc-01/">VA-MISC-01</a><span class="measured-title">Runtime profiles and metrics on the public listener</span></th><td data-label="First">found</td><td data-label="Second">found</td><td data-label="Last">found</td><td data-label="Attack"><a href="/attacks/#ghx-rule-01">GHX-RULE-01</a></td></tr><tr><th scope="row"><a href="/cases/va-misc-02/">VA-MISC-02</a><span class="measured-title">Session cookie without HttpOnly and Secure</span></th><td data-label="First">found</td><td data-label="Second">found</td><td data-label="Last">found</td><td data-label="Attack"><a href="/attacks/#ghx-cookie-01">GHX-COOKIE-01</a>, <a href="/attacks/#ghx-cookie-03">GHX-COOKIE-03</a></td></tr></tbody></table></div><h3>What the table does not say</h3><ul><li><strong>VA-CSRF-01.</strong> Missed at first. The policy of the application says that every signed-in user may open the link, and so does the rule in the test. But the vulnerable version turns away everybody who did not buy the ticket, and gohardenx tried each user with a ticket of somebody else. So nobody got in, and it never looked whether the link changes something. gohardenx was changed because of this case: now it also tries an object of the user&#39;s own.</li><li><strong>VA-INTEG-01.</strong> Missed twice. The ID of the ticket is in the body of the request, and the description of the application, the Spec, could not put the ID of a fresh object there. Finding it took two changes: gohardenx can do that now, and the Spec makes use of it. The very first run, before the first measurement, did find this case, but with a wrong rule: the Spec let only the buyer in.</li><li><strong>VA-MISC-01.</strong> This was not attacked. <code>GHX-RULE-01</code> reports a route that nobody wrote a rule for, and it saw this one only because the route is on the list, which was read from the source of the application. With an address alone, nobody would have noticed it.</li></ul><h3>The other cases</h3><p>The list of what gohardenx should find, and why, was written before the first run and not changed afterwards. No trap was reported.</p><details class="claim-rules"><summary>35 cases out of scope, and why</summary><ul><li>Logs are not visible in an answer. <a href="/cases/va-audit-01/">VA-AUDIT-01</a>, <a href="/cases/va-audit-02/">VA-AUDIT-02</a></li><li>Later (v0.3): v0.1 does not compare failed sign-ins. <a href="/cases/va-auth-01/">VA-AUTH-01</a></li><li>Later (v0.3): v0.1 does not plant a session before a sign-in. <a href="/cases/va-auth-02/">VA-AUTH-02</a></li><li>It is in a workflow file, not in the running application. <a href="/cases/va-ci-01/">VA-CI-01</a>, <a href="/cases/va-ci-02/">VA-CI-02</a>, <a href="/cases/va-ci-03/">VA-CI-03</a></li><li>Later (v0.2): v0.1 does not judge CORS answers. <a href="/cases/va-cors-01/">VA-CORS-01</a></li><li>How a secret is made or stored is not visible in an answer. <a href="/cases/va-crypt-01/">VA-CRYPT-01</a>, <a href="/cases/va-crypt-02/">VA-CRYPT-02</a>, <a href="/cases/va-crypt-03/">VA-CRYPT-03</a></li><li>It is in a dependency; a scanner for dependencies finds it. <a href="/cases/va-dep-01/">VA-DEP-01</a>, <a href="/cases/va-dep-03/">VA-DEP-03</a></li><li>It needs a crafted backup file. <a href="/cases/va-deser-01/">VA-DESER-01</a></li><li>Perhaps later (v0.2): it needs a request with a malformed token, and v0.1 only sends the values in the Spec. <a href="/cases/va-exc-01/">VA-EXC-01</a></li><li>v0.1 does not judge the text of errors or the use of memory. <a href="/cases/va-exc-02/">VA-EXC-02</a>, <a href="/cases/va-exc-03/">VA-EXC-03</a></li><li>It is in a deployment file, not in the running application. <a href="/cases/va-iac-01/">VA-IAC-01</a>, <a href="/cases/va-iac-02/">VA-IAC-02</a></li><li>It needs a token of the identity provider for another application. <a href="/cases/va-jwt-02/">VA-JWT-02</a></li><li>It is a rule of the business: the amount paid. <a href="/cases/va-logic-01/">VA-LOGIC-01</a></li><li>Later (v0.2): v0.1 does not send additional fields. <a href="/cases/va-mass-01/">VA-MASS-01</a></li><li>Later (v0.3): v0.1 sends one request at a time. <a href="/cases/va-race-01/">VA-RACE-01</a>, <a href="/cases/va-race-02/">VA-RACE-02</a></li><li>It is in the source or its history. <a href="/cases/va-secret-01/">VA-SECRET-01</a>, <a href="/cases/va-secret-02/">VA-SECRET-02</a></li><li>v0.1 does not test for injection. <a href="/cases/va-sqli-01/">VA-SQLI-01</a>, <a href="/cases/va-sqli-02/">VA-SQLI-02</a>, <a href="/cases/va-sqli-03/">VA-SQLI-03</a>, <a href="/cases/va-ssti-01/">VA-SSTI-01</a></li><li>v0.1 does not test which addresses the server opens. <a href="/cases/va-ssrf-01/">VA-SSRF-01</a>, <a href="/cases/va-ssrf-02/">VA-SSRF-02</a></li><li>v0.1 does not test for path traversal. <a href="/cases/va-trav-01/">VA-TRAV-01</a></li><li>v0.1 does not test for injected markup. <a href="/cases/va-xss-01/">VA-XSS-01</a>, <a href="/cases/va-xss-02/">VA-XSS-02</a></li></ul></details><details class="claim-rules"><summary>13 traps, and why</summary><ul><li>A trap: nothing is wrong here, so any finding about it is a false alarm. <a href="/cases/va-audit-03/">VA-AUDIT-03</a>, <a href="/cases/va-auth-03/">VA-AUTH-03</a>, <a href="/cases/va-crypt-04/">VA-CRYPT-04</a>, <a href="/cases/va-crypt-05/">VA-CRYPT-05</a>, <a href="/cases/va-dep-02/">VA-DEP-02</a>, <a href="/cases/va-integ-02/">VA-INTEG-02</a>, <a href="/cases/va-misc-05/">VA-MISC-05</a>, <a href="/cases/va-race-03/">VA-RACE-03</a>, <a href="/cases/va-redos-01/">VA-REDOS-01</a>, <a href="/cases/va-secret-03/">VA-SECRET-03</a>, <a href="/cases/va-sqli-04/">VA-SQLI-04</a>, <a href="/cases/va-ssrf-03/">VA-SSRF-03</a>, <a href="/cases/va-trav-03/">VA-TRAV-03</a></li></ul></details><h3>Reports about the secure version</h3><ul><li><a href="/attacks/#ghx-cache-01">GHX-CACHE-01</a>, an answer with personal data may be stored, on 12 routes. These answers hold personal data and do not tell the browser not to store them. That is a real weakness which nobody planted, so it is no false alarm.</li><li><strong>INCONCLUSIVE</strong>, on 1 route. This is a limit of gohardenx. The route accepts the request, but its answer does not show whether anything happened, because the work is done later. In a real project, it would need an exception.</li></ul><p class="meta">Full results and how to run it: <a href="https://github.com/synt0x-lab/gohardenx/blob/v0.1.0/measure/gobreakx/README.md" rel="noopener noreferrer">README of the measurement</a>. On this site: <a href="/evidence/gohardenx-0-1-0-gobreakx-0-1-6/">evidence record</a>.</p></section><section class="block" aria-labelledby="timeline"><h2 class="section-title" id="timeline">Timeline</h2><ol class="timeline" aria-label="Project timeline, newest first"><li><a href="/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/">gohardenx: attack your Go web app from its own tests</a><div class="meta"><time datetime="2026-12-24">2026-12-24</time> · devlog</div></li></ol></section></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>released</dd><dt>kind</dt><dd>library</dd><dt>language</dt><dd>Go</dd><dt>license</dt><dd>Apache-2.0</dd><dt>version</dt><dd>0.1.0</dd><dt>repo</dt><dd><a href="https://github.com/synt0x-lab/gohardenx" rel="noopener noreferrer">github.com/synt0x-lab/gohardenx</a></dd><dt>release</dt><dd><a href="https://github.com/synt0x-lab/gohardenx/releases/tag/v0.1.0" rel="noopener noreferrer">v0.1.0</a></dd><dt>attacks</dt><dd><a href="/attacks/">21</a></dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>

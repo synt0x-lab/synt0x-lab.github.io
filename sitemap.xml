@@ -14,6 +14,7 @@
   <url><loc>https://synt0x.com/areas/supply-chain/</loc></url>
   <url><loc>https://synt0x.com/areas/untrusted-input/</loc></url>
   <url><loc>https://synt0x.com/areas/vulnerability-management/</loc></url>
+  <url><loc>https://synt0x.com/attacks/</loc></url>
   <url><loc>https://synt0x.com/blogroll/</loc></url>
   <url><loc>https://synt0x.com/build/</loc></url>
   <url><loc>https://synt0x.com/cases/</loc></url>
@@ -284,6 +285,7 @@
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-trufflehog/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-zap/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-zizmor/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gohardenx-0-1-0-gobreakx-0-1-6/</loc></url>
   <url><loc>https://synt0x.com/learn/</loc></url>
   <url><loc>https://synt0x.com/methodology/</loc></url>
   <url><loc>https://synt0x.com/owasp/api-2023/api1/</loc></url>
@@ -307,6 +309,7 @@
   <url><loc>https://synt0x.com/owasp/top10-2025/a09/</loc></url>
   <url><loc>https://synt0x.com/owasp/top10-2025/a10/</loc></url>
   <url><loc>https://synt0x.com/projects/gobreakx/</loc></url>
+  <url><loc>https://synt0x.com/projects/gohardenx/</loc></url>
   <url><loc>https://synt0x.com/projects/pentmax/</loc></url>
   <url><loc>https://synt0x.com/projects/rulemapx/</loc></url>
   <url><loc>https://synt0x.com/projects/vulnatrix/</loc></url>
@@ -355,6 +358,7 @@
   <url><loc>https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/</loc></url>
   <url><loc>https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/</loc></url>
   <url><loc>https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</loc></url>
+  <url><loc>https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</loc></url>

@@ -1,13 +1,19 @@
 {
   "entity": "project",
   "schema": "https://synt0x.com/data/schema/project.v1.json",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "gobreakx",
       "title": "gobreakx",
       "url": "https://synt0x.com/projects/gobreakx/",
       "json": "https://synt0x.com/data/project/gobreakx.json"
+    },
+    {
+      "id": "gohardenx",
+      "title": "gohardenx",
+      "url": "https://synt0x.com/projects/gohardenx/",
+      "json": "https://synt0x.com/data/project/gohardenx.json"
     },
     {
       "id": "pentmax",

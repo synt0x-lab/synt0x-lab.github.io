@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-COOKIE-03",
+  "url": "https://synt0x.com/attacks/#ghx-cookie-03",
+  "title": "the session cookie has no Secure",
+  "data": {
+    "id": "GHX-COOKIE-03",
+    "title": "the session cookie has no Secure",
+    "proves": "The application set the cookie of the login over HTTPS without Secure, so a browser also sends it without encryption.",
+    "doesNotProve": "It does not prove that the application answers without encryption. Other cookies are not checked.",
+    "cwe": [
+      614
+    ],
+    "owasp": [
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.3.1",
+        "covers": "part",
+        "note": "The requirement also asks for a certain beginning of the name. This check does not."
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

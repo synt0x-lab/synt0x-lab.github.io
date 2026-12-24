@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 36,
+  "count": 37,
   "items": [
+    {
+      "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+      "title": "gohardenx: attack your Go web app from its own tests",
+      "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+      "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json"
+    },
     {
       "id": "vulnatrix-open-finding-texts-for-pentest-reports",
       "title": "Vulnatrix: open finding texts for pentest reports",

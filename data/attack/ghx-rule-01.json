@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-RULE-01",
+  "url": "https://synt0x.com/attacks/#ghx-rule-01",
+  "title": "a route has no rule that says who may use it",
+  "data": {
+    "id": "GHX-RULE-01",
+    "title": "a route has no rule that says who may use it",
+    "proves": "The application has a route that nobody wrote a rule for, so the test cannot say who should get in.",
+    "doesNotProve": "It does not prove that the route is open. It was not attacked.",
+    "cwe": [
+      862
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.1.1",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

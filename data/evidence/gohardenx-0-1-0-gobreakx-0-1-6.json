@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/evidence.v1.json",
+  "entity": "evidence",
+  "id": "gohardenx-0-1-0-gobreakx-0-1-6",
+  "url": "https://synt0x.com/evidence/gohardenx-0-1-0-gobreakx-0-1-6/",
+  "title": "gohardenx-0-1-0-gobreakx-0-1-6",
+  "data": {
+    "status": "published",
+    "subject": "projects/gohardenx",
+    "claim": "gohardenx finds the gobreakx cases in its scope by itself.",
+    "result": "Cases in its scope that gohardenx found: 3 of 5 at first, 5 of 5 after changes, on gobreakx 0.1.6. The same authors wrote both programs and knew the cases.",
+    "method": "The measurement of the gohardenx release runs the attacks against the released images of gobreakx 0.1.6. A case counts as found if an attack succeeds on its route in the vulnerable image, and not in the secure one. The last measurement was made before the release, with the same attack code as v0.1.0. The first and second measurements were made with earlier attack code, so they cannot be run again from the release.",
+    "date": "2026-12-23",
+    "versions": {
+      "gobreakx": "0.1.6",
+      "gohardenx": "attack code of v0.1.0"
+    },
+    "reproduce": "https://github.com/synt0x-lab/gohardenx/releases/tag/v0.1.0"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ],
+    "from": []
+  }
+}

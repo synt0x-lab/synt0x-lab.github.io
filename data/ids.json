@@ -865,6 +865,132 @@
       "url": "/cases/va-xss-02/"
     },
     {
+      "id": "GHX-ACCESS-01",
+      "entity": "attack",
+      "title": "a visitor without a login gets in",
+      "url": "/attacks/#ghx-access-01"
+    },
+    {
+      "id": "GHX-ACCESS-02",
+      "entity": "attack",
+      "title": "somebody without the required role gets in",
+      "url": "/attacks/#ghx-access-02"
+    },
+    {
+      "id": "GHX-ACCESS-03",
+      "entity": "attack",
+      "title": "an owner without the required role gets in",
+      "url": "/attacks/#ghx-access-03"
+    },
+    {
+      "id": "GHX-ACCESS-04",
+      "entity": "attack",
+      "title": "somebody gets at an object of another user",
+      "url": "/attacks/#ghx-access-04"
+    },
+    {
+      "id": "GHX-ACCESS-05",
+      "entity": "attack",
+      "title": "an ID of another user is accepted next to an own one",
+      "url": "/attacks/#ghx-access-05"
+    },
+    {
+      "id": "GHX-ACCESS-06",
+      "entity": "attack",
+      "title": "a list shows an object of another user",
+      "url": "/attacks/#ghx-access-06"
+    },
+    {
+      "id": "GHX-ACCESS-07",
+      "entity": "attack",
+      "title": "a foreign object can be told from a missing one",
+      "url": "/attacks/#ghx-access-07"
+    },
+    {
+      "id": "GHX-ACCESS-08",
+      "entity": "attack",
+      "title": "somebody gets in where nobody may",
+      "url": "/attacks/#ghx-access-08"
+    },
+    {
+      "id": "GHX-CSRF-01",
+      "entity": "attack",
+      "title": "a request that is marked as coming from another site is accepted",
+      "url": "/attacks/#ghx-csrf-01"
+    },
+    {
+      "id": "GHX-CSRF-02",
+      "entity": "attack",
+      "title": "a request that is marked as coming from another subdomain is accepted",
+      "url": "/attacks/#ghx-csrf-02"
+    },
+    {
+      "id": "GHX-CSRF-03",
+      "entity": "attack",
+      "title": "a GET request changes the object",
+      "url": "/attacks/#ghx-csrf-03"
+    },
+    {
+      "id": "GHX-HEADER-01",
+      "entity": "attack",
+      "title": "an answer has no X-Content-Type-Options: nosniff",
+      "url": "/attacks/#ghx-header-01"
+    },
+    {
+      "id": "GHX-HEADER-02",
+      "entity": "attack",
+      "title": "an HTML page can be shown inside another site",
+      "url": "/attacks/#ghx-header-02"
+    },
+    {
+      "id": "GHX-HEADER-03",
+      "entity": "attack",
+      "title": "an HTML page has no Content-Security-Policy that limits scripts",
+      "url": "/attacks/#ghx-header-03"
+    },
+    {
+      "id": "GHX-HEADER-04",
+      "entity": "attack",
+      "title": "an HTML page has no Referrer-Policy",
+      "url": "/attacks/#ghx-header-04"
+    },
+    {
+      "id": "GHX-CACHE-01",
+      "entity": "attack",
+      "title": "an answer with personal data may be stored",
+      "url": "/attacks/#ghx-cache-01"
+    },
+    {
+      "id": "GHX-COOKIE-01",
+      "entity": "attack",
+      "title": "the session cookie has no HttpOnly",
+      "url": "/attacks/#ghx-cookie-01"
+    },
+    {
+      "id": "GHX-COOKIE-02",
+      "entity": "attack",
+      "title": "the session cookie has no SameSite",
+      "url": "/attacks/#ghx-cookie-02"
+    },
+    {
+      "id": "GHX-COOKIE-03",
+      "entity": "attack",
+      "title": "the session cookie has no Secure",
+      "url": "/attacks/#ghx-cookie-03"
+    },
+    {
+      "id": "GHX-RULE-01",
+      "entity": "attack",
+      "title": "a route has no rule that says who may use it",
+      "url": "/attacks/#ghx-rule-01"
+    },
+    {
+      "id": "GHX-RULE-02",
+      "entity": "attack",
+      "title": "no rule says who may use this method",
+      "url": "/attacks/#ghx-rule-02"
+    },
+    {
       "id": "CWE-22",
       "entity": "cwe",
       "title": "CWE-22",

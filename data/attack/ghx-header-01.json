@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-HEADER-01",
+  "url": "https://synt0x.com/attacks/#ghx-header-01",
+  "title": "an answer has no X-Content-Type-Options: nosniff",
+  "data": {
+    "id": "GHX-HEADER-01",
+    "title": "an answer has no X-Content-Type-Options: nosniff",
+    "proves": "At least one answer went out without this header, so a browser may guess the type of its content.",
+    "doesNotProve": "It says nothing about answers that the test did not see, or about headers that a proxy adds or removes.",
+    "cwe": [
+      693
+    ],
+    "owasp": [
+      "A06:2025",
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.4.4",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

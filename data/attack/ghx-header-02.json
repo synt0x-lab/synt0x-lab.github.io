@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-HEADER-02",
+  "url": "https://synt0x.com/attacks/#ghx-header-02",
+  "title": "an HTML page can be shown inside another site",
+  "data": {
+    "id": "GHX-HEADER-02",
+    "title": "an HTML page can be shown inside another site",
+    "proves": "At least one HTML page went out without frame-ancestors and without X-Frame-Options, so another website can show it in a frame.",
+    "doesNotProve": "It says nothing about answers that the test did not see, or about headers that a proxy adds or removes.",
+    "cwe": [
+      1021
+    ],
+    "owasp": [
+      "A06:2025",
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.4.6",
+        "covers": "part",
+        "note": "The requirement asks for frame-ancestors. This check also accepts X-Frame-Options, which is not enough for the requirement."
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CSRF-02",
+  "url": "https://synt0x.com/attacks/#ghx-csrf-02",
+  "title": "a request that is marked as coming from another subdomain is accepted",
+  "data": {
+    "id": "GHX-CSRF-02",
+    "title": "a request that is marked as coming from another subdomain is accepted",
+    "proves": "The application carried out a request that said that it came from another subdomain of the same site. SameSite cookies do not stop such a request.",
+    "doesNotProve": "It does not prove that an attacker controls a subdomain.",
+    "cwe": [
+      352
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.5.1",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

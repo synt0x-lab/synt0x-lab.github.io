@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-HEADER-03",
+  "url": "https://synt0x.com/attacks/#ghx-header-03",
+  "title": "an HTML page has no Content-Security-Policy that limits scripts",
+  "data": {
+    "id": "GHX-HEADER-03",
+    "title": "an HTML page has no Content-Security-Policy that limits scripts",
+    "proves": "At least one HTML page went out without a policy that limits which scripts may run.",
+    "doesNotProve": "A page that passes may still have a weak policy, for example with unsafe-inline. It says nothing about answers that the test did not see, or about headers that a proxy adds or removes.",
+    "cwe": [
+      693
+    ],
+    "owasp": [
+      "A06:2025",
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.4.3",
+        "covers": "part",
+        "note": "The requirement asks for a header with certain directives. This check also accepts a meta element, and does not judge how good the policy is."
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-COOKIE-01",
+  "url": "https://synt0x.com/attacks/#ghx-cookie-01",
+  "title": "the session cookie has no HttpOnly",
+  "data": {
+    "id": "GHX-COOKIE-01",
+    "title": "the session cookie has no HttpOnly",
+    "proves": "The application set the cookie of the login without HttpOnly, so a script on the page can read it.",
+    "doesNotProve": "It does not prove that an attacker can run a script. Other cookies are not checked.",
+    "cwe": [
+      1004
+    ],
+    "owasp": [
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.3.4",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

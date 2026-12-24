@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-COOKIE-02",
+  "url": "https://synt0x.com/attacks/#ghx-cookie-02",
+  "title": "the session cookie has no SameSite",
+  "data": {
+    "id": "GHX-COOKIE-02",
+    "title": "the session cookie has no SameSite",
+    "proves": "The application set the cookie of the login without SameSite, or with None, so a browser may send it with requests from other websites.",
+    "doesNotProve": "It does not prove that such a request succeeds. Other cookies are not checked.",
+    "cwe": [
+      1275
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.3.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

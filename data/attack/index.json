@@ -1,0 +1,133 @@
+{
+  "entity": "attack",
+  "schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "count": 21,
+  "items": [
+    {
+      "id": "GHX-ACCESS-01",
+      "title": "a visitor without a login gets in",
+      "url": "https://synt0x.com/attacks/#ghx-access-01",
+      "json": "https://synt0x.com/data/attack/ghx-access-01.json"
+    },
+    {
+      "id": "GHX-ACCESS-02",
+      "title": "somebody without the required role gets in",
+      "url": "https://synt0x.com/attacks/#ghx-access-02",
+      "json": "https://synt0x.com/data/attack/ghx-access-02.json"
+    },
+    {
+      "id": "GHX-ACCESS-03",
+      "title": "an owner without the required role gets in",
+      "url": "https://synt0x.com/attacks/#ghx-access-03",
+      "json": "https://synt0x.com/data/attack/ghx-access-03.json"
+    },
+    {
+      "id": "GHX-ACCESS-04",
+      "title": "somebody gets at an object of another user",
+      "url": "https://synt0x.com/attacks/#ghx-access-04",
+      "json": "https://synt0x.com/data/attack/ghx-access-04.json"
+    },
+    {
+      "id": "GHX-ACCESS-05",
+      "title": "an ID of another user is accepted next to an own one",
+      "url": "https://synt0x.com/attacks/#ghx-access-05",
+      "json": "https://synt0x.com/data/attack/ghx-access-05.json"
+    },
+    {
+      "id": "GHX-ACCESS-06",
+      "title": "a list shows an object of another user",
+      "url": "https://synt0x.com/attacks/#ghx-access-06",
+      "json": "https://synt0x.com/data/attack/ghx-access-06.json"
+    },
+    {
+      "id": "GHX-ACCESS-07",
+      "title": "a foreign object can be told from a missing one",
+      "url": "https://synt0x.com/attacks/#ghx-access-07",
+      "json": "https://synt0x.com/data/attack/ghx-access-07.json"
+    },
+    {
+      "id": "GHX-ACCESS-08",
+      "title": "somebody gets in where nobody may",
+      "url": "https://synt0x.com/attacks/#ghx-access-08",
+      "json": "https://synt0x.com/data/attack/ghx-access-08.json"
+    },
+    {
+      "id": "GHX-CSRF-01",
+      "title": "a request that is marked as coming from another site is accepted",
+      "url": "https://synt0x.com/attacks/#ghx-csrf-01",
+      "json": "https://synt0x.com/data/attack/ghx-csrf-01.json"
+    },
+    {
+      "id": "GHX-CSRF-02",
+      "title": "a request that is marked as coming from another subdomain is accepted",
+      "url": "https://synt0x.com/attacks/#ghx-csrf-02",
+      "json": "https://synt0x.com/data/attack/ghx-csrf-02.json"
+    },
+    {
+      "id": "GHX-CSRF-03",
+      "title": "a GET request changes the object",
+      "url": "https://synt0x.com/attacks/#ghx-csrf-03",
+      "json": "https://synt0x.com/data/attack/ghx-csrf-03.json"
+    },
+    {
+      "id": "GHX-HEADER-01",
+      "title": "an answer has no X-Content-Type-Options: nosniff",
+      "url": "https://synt0x.com/attacks/#ghx-header-01",
+      "json": "https://synt0x.com/data/attack/ghx-header-01.json"
+    },
+    {
+      "id": "GHX-HEADER-02",
+      "title": "an HTML page can be shown inside another site",
+      "url": "https://synt0x.com/attacks/#ghx-header-02",
+      "json": "https://synt0x.com/data/attack/ghx-header-02.json"
+    },
+    {
+      "id": "GHX-HEADER-03",
+      "title": "an HTML page has no Content-Security-Policy that limits scripts",
+      "url": "https://synt0x.com/attacks/#ghx-header-03",
+      "json": "https://synt0x.com/data/attack/ghx-header-03.json"
+    },
+    {
+      "id": "GHX-HEADER-04",
+      "title": "an HTML page has no Referrer-Policy",
+      "url": "https://synt0x.com/attacks/#ghx-header-04",
+      "json": "https://synt0x.com/data/attack/ghx-header-04.json"
+    },
+    {
+      "id": "GHX-CACHE-01",
+      "title": "an answer with personal data may be stored",
+      "url": "https://synt0x.com/attacks/#ghx-cache-01",
+      "json": "https://synt0x.com/data/attack/ghx-cache-01.json"
+    },
+    {
+      "id": "GHX-COOKIE-01",
+      "title": "the session cookie has no HttpOnly",
+      "url": "https://synt0x.com/attacks/#ghx-cookie-01",
+      "json": "https://synt0x.com/data/attack/ghx-cookie-01.json"
+    },
+    {
+      "id": "GHX-COOKIE-02",
+      "title": "the session cookie has no SameSite",
+      "url": "https://synt0x.com/attacks/#ghx-cookie-02",
+      "json": "https://synt0x.com/data/attack/ghx-cookie-02.json"
+    },
+    {
+      "id": "GHX-COOKIE-03",
+      "title": "the session cookie has no Secure",
+      "url": "https://synt0x.com/attacks/#ghx-cookie-03",
+      "json": "https://synt0x.com/data/attack/ghx-cookie-03.json"
+    },
+    {
+      "id": "GHX-RULE-01",
+      "title": "a route has no rule that says who may use it",
+      "url": "https://synt0x.com/attacks/#ghx-rule-01",
+      "json": "https://synt0x.com/data/attack/ghx-rule-01.json"
+    },
+    {
+      "id": "GHX-RULE-02",
+      "title": "no rule says who may use this method",
+      "url": "https://synt0x.com/attacks/#ghx-rule-02",
+      "json": "https://synt0x.com/data/attack/ghx-rule-02.json"
+    }
+  ]
+}

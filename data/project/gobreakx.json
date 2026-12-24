@@ -31,6 +31,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+        "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+        "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-06-my-ticket",
         "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",

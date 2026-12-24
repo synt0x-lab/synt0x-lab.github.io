@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-ACCESS-05",
+  "url": "https://synt0x.com/attacks/#ghx-access-05",
+  "title": "an ID of another user is accepted next to an own one",
+  "data": {
+    "id": "GHX-ACCESS-05",
+    "title": "an ID of another user is accepted next to an own one",
+    "proves": "A request with one ID of the user and one ID of another user reached the object of the other user. The application checks the IDs one by one, but not that they belong together.",
+    "doesNotProve": "It does not prove which other combinations work.",
+    "cwe": [
+      639
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -69,6 +69,14 @@
         "field": "area"
       },
       {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
         "entity": "concept",
         "id": "clickjacking",
         "url": "https://synt0x.com/concepts/clickjacking/",

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-ACCESS-08",
+  "url": "https://synt0x.com/attacks/#ghx-access-08",
+  "title": "somebody gets in where nobody may",
+  "data": {
+    "id": "GHX-ACCESS-08",
+    "title": "somebody gets in where nobody may",
+    "proves": "The rule says that nobody may use this route, and an answer showed what only a successful answer shows.",
+    "doesNotProve": "Without this finding, only one address is known to refuse. It says nothing about others that the same pattern matches.",
+    "cwe": [
+      862
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.1",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

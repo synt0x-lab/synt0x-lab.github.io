@@ -1,0 +1,27 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-ACCESS-07",
+  "url": "https://synt0x.com/attacks/#ghx-access-07",
+  "title": "a foreign object can be told from a missing one",
+  "data": {
+    "id": "GHX-ACCESS-07",
+    "title": "a foreign object can be told from a missing one",
+    "proves": "The answer for an object of another user always differs from the answer for an object that does not exist. So anybody can find out which IDs exist.",
+    "doesNotProve": "It does not prove that the content of the object leaks. Differences in time are not measured.",
+    "cwe": [
+      204
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

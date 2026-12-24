@@ -1,0 +1,67 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "gohardenx",
+  "url": "https://synt0x.com/projects/gohardenx/",
+  "title": "gohardenx",
+  "data": {
+    "title": "gohardenx",
+    "description": "A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works.",
+    "date": "2026-12-24",
+    "status": "published",
+    "area": "access-control",
+    "areas": [
+      "browser-security"
+    ],
+    "kind": "library",
+    "repo": "https://github.com/synt0x-lab/gohardenx",
+    "license": "Apache-2.0",
+    "language": "Go",
+    "projectStatus": "released"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "areas"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+        "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+        "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "meta",
+        "field": "project"
+      },
+      {
+        "entity": "writing",
+        "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+        "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+        "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "text"
+      },
+      {
+        "entity": "evidence",
+        "id": "gohardenx-0-1-0-gobreakx-0-1-6",
+        "url": "https://synt0x.com/evidence/gohardenx-0-1-0-gobreakx-0-1-6/",
+        "json": "https://synt0x.com/data/evidence/gohardenx-0-1-0-gobreakx-0-1-6.json",
+        "via": "meta",
+        "field": "subject"
+      }
+    ]
+  }
+}

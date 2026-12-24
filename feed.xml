@@ -6,7 +6,23 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>gohardenx</title>
+      <link>https://synt0x.com/projects/gohardenx/</link>
+      <guid isPermaLink="true">https://synt0x.com/projects/gohardenx/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>project</category>
+      <description>A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works.</description>
+    </item>
+    <item>
+      <title>gohardenx: attack your Go web app from its own tests</title>
+      <link>https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>A test that checks whether the right user gets in does not notice when everybody does. One missing owner check, followed from the line in the report to what it means, and what a green run does not tell you.</description>
+    </item>
     <item>
       <title>RuleMapX</title>
       <link>https://synt0x.com/projects/rulemapx/</link>

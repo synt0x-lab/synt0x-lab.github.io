@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CSRF-01",
+  "url": "https://synt0x.com/attacks/#ghx-csrf-01",
+  "title": "a request that is marked as coming from another site is accepted",
+  "data": {
+    "id": "GHX-CSRF-01",
+    "title": "a request that is marked as coming from another site is accepted",
+    "proves": "The application carried out a request that a form on another website can send, although the request said that it came from there.",
+    "doesNotProve": "It does not prove that a browser sends the login with it. A SameSite cookie may prevent that. PUT, PATCH and DELETE are not tried.",
+    "cwe": [
+      352
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.5.1",
+        "covers": "part",
+        "note": ""
+      },
+      {
+        "id": "v5.0.0-3.5.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

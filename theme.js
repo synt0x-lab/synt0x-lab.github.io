@@ -1,4 +1,4 @@
-// Theme toggle, the old site's logic (plan 14, 3.). Loaded synchronously in <head>, so
+// Theme toggle, the old site's logic. Loaded synchronously in <head>, so
 // a saved theme applies before first paint. An external file, not inline, so the CSP
 // can stay at script-src 'self'. Without JavaScript the page follows
 // prefers-color-scheme and the toggle stays hidden.

@@ -1,8 +1,14 @@
 {
   "entity": "evidence",
   "schema": "https://synt0x.com/data/schema/evidence.v1.json",
-  "count": 80,
+  "count": 81,
   "items": [
+    {
+      "id": "gohardenx-0-1-0-gobreakx-0-1-6",
+      "title": "gohardenx-0-1-0-gobreakx-0-1-6",
+      "url": "https://synt0x.com/evidence/gohardenx-0-1-0-gobreakx-0-1-6/",
+      "json": "https://synt0x.com/data/evidence/gohardenx-0-1-0-gobreakx-0-1-6.json"
+    },
     {
       "id": "gobreakx-0-1-5-2026-12-22-actionlint",
       "title": "gobreakx-0-1-5-2026-12-22-actionlint",

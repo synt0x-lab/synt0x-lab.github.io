@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CSRF-03",
+  "url": "https://synt0x.com/attacks/#ghx-csrf-03",
+  "title": "a GET request changes the object",
+  "data": {
+    "id": "GHX-CSRF-03",
+    "title": "a GET request changes the object",
+    "proves": "Opening an address changed the object. A link or an image on any website can open that address for a user who is signed in.",
+    "doesNotProve": "It says nothing about changes to other data.",
+    "cwe": [
+      352
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.5.3",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

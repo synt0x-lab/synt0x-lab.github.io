@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-ACCESS-03",
+  "url": "https://synt0x.com/attacks/#ghx-access-03",
+  "title": "an owner without the required role gets in",
+  "data": {
+    "id": "GHX-ACCESS-03",
+    "title": "an owner without the required role gets in",
+    "proves": "The owner of an object used a route that also asks for a role, and the owner does not have that role.",
+    "doesNotProve": "It does not prove that the rule itself is right, or that nobody else gets in.",
+    "cwe": [
+      862
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.1",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-ACCESS-06",
+  "url": "https://synt0x.com/attacks/#ghx-access-06",
+  "title": "a list shows an object of another user",
+  "data": {
+    "id": "GHX-ACCESS-06",
+    "title": "a list shows an object of another user",
+    "proves": "A page without an ID in its address showed a new object of another user to somebody who may not read that object.",
+    "doesNotProve": "It says nothing about other pages of the list, or about filters and search.",
+    "cwe": [
+      639
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

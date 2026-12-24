@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-RULE-02",
+  "url": "https://synt0x.com/attacks/#ghx-rule-02",
+  "title": "no rule says who may use this method",
+  "data": {
+    "id": "GHX-RULE-02",
+    "title": "no rule says who may use this method",
+    "proves": "A route accepts an HTTP method that no rule names.",
+    "doesNotProve": "It does not prove that somebody gets in who should not. Only a user who may use the route with another method was tried.",
+    "cwe": [
+      862
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.1.1",
+        "covers": "part",
+        "note": ""
+      },
+      {
+        "id": "v5.0.0-4.1.4",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.1.0",
+    "retired": null,
+    "version": "0.1.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}
