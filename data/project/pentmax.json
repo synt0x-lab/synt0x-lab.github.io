@@ -39,6 +39,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+        "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+        "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "vulnatrix-open-finding-texts-for-pentest-reports",
         "url": "https://synt0x.com/writing/vulnatrix-open-finding-texts-for-pentest-reports/",
         "json": "https://synt0x.com/data/writing/vulnatrix-open-finding-texts-for-pentest-reports.json",
