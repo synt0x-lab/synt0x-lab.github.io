@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 37,
+  "count": 38,
   "items": [
+    {
+      "id": "crack-the-interview-pentest-methodology-reporting",
+      "title": "Crack the Interview: pentest methodology and reporting",
+      "url": "https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-pentest-methodology-reporting.json"
+    },
     {
       "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
       "title": "gohardenx: attack your Go web app from its own tests",

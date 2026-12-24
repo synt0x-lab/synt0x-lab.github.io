@@ -16,6 +16,14 @@
       <description>A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works.</description>
     </item>
     <item>
+      <title>Crack the Interview: pentest methodology and reporting</title>
+      <link>https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>The pentester interview questions that aren&apos;t about exploits: authorization and scope, the phases of an engagement, what to do when you find a critical bug, live personal data or signs of a real attacker, and how to write a finding that gets fixed. The judgment questions that decide senior hires.</description>
+    </item>
+    <item>
       <title>gohardenx: attack your Go web app from its own tests</title>
       <link>https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</link>
       <guid isPermaLink="true">https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</guid>

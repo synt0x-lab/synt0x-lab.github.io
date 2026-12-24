@@ -28,6 +28,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-pentest-methodology-reporting",
+        "url": "https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-pentest-methodology-reporting.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
         "id": "crack-the-interview-vulnerability-prioritization",
         "url": "https://synt0x.com/writing/crack-the-interview-vulnerability-prioritization/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-vulnerability-prioritization.json",

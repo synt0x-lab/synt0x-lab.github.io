@@ -6,7 +6,14 @@
     <description>The Crack the Interview series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/crack-the-interview/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: pentest methodology and reporting</title>
+      <link>https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-pentest-methodology-reporting/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The pentester interview questions that aren&apos;t about exploits: authorization and scope, the phases of an engagement, what to do when you find a critical bug, live personal data or signs of a real attacker, and how to write a finding that gets fixed. The judgment questions that decide senior hires.</description>
+    </item>
     <item>
       <title>Crack the Interview: secure SDLC with SAST, DAST, SCA and SBOM</title>
       <link>https://synt0x.com/writing/crack-the-interview-secure-sdlc/</link>
