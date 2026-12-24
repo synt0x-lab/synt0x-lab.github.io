@@ -49,7 +49,7 @@
         {
           "role": "source",
           "file": "internal/backup/backup.go",
-          "line": 193
+          "line": 194
         },
         {
           "role": "hop1",
@@ -59,14 +59,14 @@
         {
           "role": "sink",
           "file": "internal/backup/backup.go",
-          "line": 214
+          "line": 215
         }
       ],
       "secure": [
         {
           "role": "source",
           "file": "internal/backup/backup.go",
-          "line": 193
+          "line": 194
         },
         {
           "role": "hop1",
@@ -76,11 +76,11 @@
         {
           "role": "sink",
           "file": "internal/backup/backup.go",
-          "line": 214
+          "line": 215
         }
       ]
     },
-    "version": "0.1.6"
+    "version": "0.1.7"
   },
   "links": {
     "to": [

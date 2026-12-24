@@ -285,6 +285,22 @@
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-trufflehog/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-zap/</loc></url>
   <url><loc>https://synt0x.com/evidence/gobreakx-0-1-6-2026-12-22-zizmor/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-actionlint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-checkov/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-codeql/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-gitleaks/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-gosec/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-govulncheck/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-hadolint/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-nuclei/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-opengrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-osv-scanner/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-semgrep/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-trivy-config/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-trivy-fs/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-trufflehog/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-zap/</loc></url>
+  <url><loc>https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-zizmor/</loc></url>
   <url><loc>https://synt0x.com/evidence/gohardenx-0-1-0-gobreakx-0-1-6/</loc></url>
   <url><loc>https://synt0x.com/learn/</loc></url>
   <url><loc>https://synt0x.com/methodology/</loc></url>
@@ -321,6 +337,7 @@
   <url><loc>https://synt0x.com/results/gobreakx/0.1.4/</loc></url>
   <url><loc>https://synt0x.com/results/gobreakx/0.1.5/</loc></url>
   <url><loc>https://synt0x.com/results/gobreakx/0.1.6/</loc></url>
+  <url><loc>https://synt0x.com/results/gobreakx/0.1.7/</loc></url>
   <url><loc>https://synt0x.com/search/</loc></url>
   <url><loc>https://synt0x.com/series/</loc></url>
   <url><loc>https://synt0x.com/series/crack-the-interview/</loc></url>
