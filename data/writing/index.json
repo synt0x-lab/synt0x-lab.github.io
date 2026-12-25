@@ -1,13 +1,19 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 39,
+  "count": 40,
   "items": [
     {
       "id": "crack-the-interview-active-directory",
       "title": "Crack the Interview: Active Directory attack paths",
       "url": "https://synt0x.com/writing/crack-the-interview-active-directory/",
       "json": "https://synt0x.com/data/writing/crack-the-interview-active-directory.json"
+    },
+    {
+      "id": "owasp-top-10-2025-a05-injection",
+      "title": "OWASP Top 10:2025 A05: Injection",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a05-injection/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a05-injection.json"
     },
     {
       "id": "crack-the-interview-pentest-methodology-reporting",

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a05-injection",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a05-injection/",
+  "title": "OWASP Top 10:2025 A05: Injection",
+  "data": {
+    "title": "OWASP Top 10:2025 A05: Injection",
+    "description": "The category with the most CVEs, now at #5: XSS, SQL, command, template and expression-language injection, all from data being parsed as code. Vulnerable and fixed code in Go, TypeScript and Python, the MOVEit, Equifax and Log4Shell incidents, what SAST finds and misses, and why prompt injection is the same idea without a fix.",
+    "date": "2026-12-25",
+    "status": "published",
+    "type": "reference",
+    "area": "untrusted-input",
+    "areas": [],
+    "concepts": [
+      "sql-injection",
+      "xss",
+      "command-injection"
+    ],
+    "cwe": [
+      89,
+      79,
+      78,
+      94,
+      917,
+      564
+    ],
+    "owasp": [
+      "A05:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 6
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "sql-injection",
+        "url": "https://synt0x.com/concepts/sql-injection/",
+        "json": "https://synt0x.com/data/concept/sql-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "xss",
+        "url": "https://synt0x.com/concepts/xss/",
+        "json": "https://synt0x.com/data/concept/xss.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "command-injection",
+        "url": "https://synt0x.com/concepts/command-injection/",
+        "json": "https://synt0x.com/data/concept/command-injection.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "89",
+        "url": "https://synt0x.com/cwe/89/",
+        "json": "https://synt0x.com/data/cwe/89.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "79",
+        "url": "https://synt0x.com/cwe/79/",
+        "json": "https://synt0x.com/data/cwe/79.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "78",
+        "url": "https://synt0x.com/cwe/78/",
+        "json": "https://synt0x.com/data/cwe/78.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "94",
+        "url": "https://synt0x.com/cwe/94/",
+        "json": "https://synt0x.com/data/cwe/94.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "917",
+        "url": "https://synt0x.com/cwe/917/",
+        "json": "https://synt0x.com/data/cwe/917.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "564",
+        "url": "https://synt0x.com/cwe/564/",
+        "json": "https://synt0x.com/data/cwe/564.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A05:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a05/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a05.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-xss-csrf-cors-samesite",
+        "url": "https://synt0x.com/writing/crack-the-interview-xss-csrf-cors-samesite/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-xss-csrf-cors-samesite.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "564",
+  "url": "https://synt0x.com/cwe/564/",
+  "title": "CWE-564",
+  "data": {
+    "id": 564,
+    "name": "Use of Hibernate with HQL/SQL Query String Containing External Input",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a05-injection",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a05-injection/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a05-injection.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

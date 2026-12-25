@@ -1243,6 +1243,12 @@
       "url": "/cwe/552/"
     },
     {
+      "id": "CWE-564",
+      "entity": "cwe",
+      "title": "CWE-564",
+      "url": "/cwe/564/"
+    },
+    {
       "id": "CWE-598",
       "entity": "cwe",
       "title": "CWE-598",
@@ -1361,6 +1367,12 @@
       "entity": "cwe",
       "title": "CWE-916",
       "url": "/cwe/916/"
+    },
+    {
+      "id": "CWE-917",
+      "entity": "cwe",
+      "title": "CWE-917",
+      "url": "/cwe/917/"
     },
     {
       "id": "CWE-918",

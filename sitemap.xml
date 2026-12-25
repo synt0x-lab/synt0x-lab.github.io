@@ -175,6 +175,7 @@
   <url><loc>https://synt0x.com/cwe/525/</loc></url>
   <url><loc>https://synt0x.com/cwe/532/</loc></url>
   <url><loc>https://synt0x.com/cwe/552/</loc></url>
+  <url><loc>https://synt0x.com/cwe/564/</loc></url>
   <url><loc>https://synt0x.com/cwe/598/</loc></url>
   <url><loc>https://synt0x.com/cwe/601/</loc></url>
   <url><loc>https://synt0x.com/cwe/611/</loc></url>
@@ -198,6 +199,7 @@
   <url><loc>https://synt0x.com/cwe/89/</loc></url>
   <url><loc>https://synt0x.com/cwe/915/</loc></url>
   <url><loc>https://synt0x.com/cwe/916/</loc></url>
+  <url><loc>https://synt0x.com/cwe/917/</loc></url>
   <url><loc>https://synt0x.com/cwe/918/</loc></url>
   <url><loc>https://synt0x.com/cwe/922/</loc></url>
   <url><loc>https://synt0x.com/cwe/94/</loc></url>
@@ -382,6 +384,7 @@
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/</loc></url>
+  <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a05-injection/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-devlog-0/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-security-architecture/</loc></url>
