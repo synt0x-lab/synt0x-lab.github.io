@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-BODY-01",
+  "url": "https://synt0x.com/attacks/#ghx-body-01",
+  "title": "the application reads more of a body than it should",
+  "data": {
+    "id": "GHX-BODY-01",
+    "title": "the application reads more of a body than it should",
+    "proves": "The application read more of one request than Request.MaxBody allows, and would have read on.",
+    "doesNotProve": "It does not prove that the application keeps what it reads in memory. Only the first actor who may use the route sent such a body. A compressed body that becomes large only when the application unpacks it was not tried. A proxy in front may have a limit of its own.",
+    "cwe": [
+      770
+    ],
+    "owasp": [
+      "A10:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-15.2.2",
+        "covers": "part",
+        "note": ""
+      },
+      {
+        "id": "v5.0.0-5.2.1",
+        "covers": "part",
+        "note": "The requirement is about files. This attack counts bytes of any body."
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

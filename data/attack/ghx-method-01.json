@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-METHOD-01",
+  "url": "https://synt0x.com/attacks/#ghx-method-01",
+  "title": "a request that names another method gets past a check",
+  "data": {
+    "id": "GHX-METHOD-01",
+    "title": "a request that names another method gets past a check",
+    "proves": "Somebody who was refused, or a form on another website, sent the request with POST or GET and named the real method in a header or a parameter. The object changed, and it did not change without that name.",
+    "doesNotProve": "Only usual names were tried: X-HTTP-Method-Override, X-HTTP-Method, X-Method-Override and _method. Writes whose effect no Read shows were not tried.",
+    "cwe": [
+      650
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-4.1.4",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

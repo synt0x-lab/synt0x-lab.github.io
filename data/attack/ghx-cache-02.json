@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CACHE-02",
+  "url": "https://synt0x.com/attacks/#ghx-cache-02",
+  "title": "a public page with personal data may be stored",
+  "data": {
+    "id": "GHX-CACHE-02",
+    "title": "a public page with personal data may be stored",
+    "proves": "A public page showed data of a signed-in user that a visitor does not get, and went out without no-store. So the browser may keep it on the computer.",
+    "doesNotProve": "Personal data is found only by the texts that the test knows. Only the first actor opened the page.",
+    "cwe": [
+      525
+    ],
+    "owasp": [
+      "A06:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-14.3.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

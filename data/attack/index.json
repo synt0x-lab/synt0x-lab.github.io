@@ -1,7 +1,7 @@
 {
   "entity": "attack",
   "schema": "https://synt0x.com/data/schema/attack.v1.json",
-  "count": 21,
+  "count": 28,
   "items": [
     {
       "id": "GHX-ACCESS-01",
@@ -128,6 +128,48 @@
       "title": "no rule says who may use this method",
       "url": "https://synt0x.com/attacks/#ghx-rule-02",
       "json": "https://synt0x.com/data/attack/ghx-rule-02.json"
+    },
+    {
+      "id": "GHX-CORS-01",
+      "title": "CORS lets a foreign origin read an answer with personal data",
+      "url": "https://synt0x.com/attacks/#ghx-cors-01",
+      "json": "https://synt0x.com/data/attack/ghx-cors-01.json"
+    },
+    {
+      "id": "GHX-CORS-02",
+      "title": "CORS lets a foreign origin send a request that takes effect",
+      "url": "https://synt0x.com/attacks/#ghx-cors-02",
+      "json": "https://synt0x.com/data/attack/ghx-cors-02.json"
+    },
+    {
+      "id": "GHX-REDIRECT-01",
+      "title": "an address in the request leads to a foreign host",
+      "url": "https://synt0x.com/attacks/#ghx-redirect-01",
+      "json": "https://synt0x.com/data/attack/ghx-redirect-01.json"
+    },
+    {
+      "id": "GHX-CACHE-02",
+      "title": "a public page with personal data may be stored",
+      "url": "https://synt0x.com/attacks/#ghx-cache-02",
+      "json": "https://synt0x.com/data/attack/ghx-cache-02.json"
+    },
+    {
+      "id": "GHX-METHOD-01",
+      "title": "a request that names another method gets past a check",
+      "url": "https://synt0x.com/attacks/#ghx-method-01",
+      "json": "https://synt0x.com/data/attack/ghx-method-01.json"
+    },
+    {
+      "id": "GHX-MASS-01",
+      "title": "a request stores a field that the user must not set",
+      "url": "https://synt0x.com/attacks/#ghx-mass-01",
+      "json": "https://synt0x.com/data/attack/ghx-mass-01.json"
+    },
+    {
+      "id": "GHX-BODY-01",
+      "title": "the application reads more of a body than it should",
+      "url": "https://synt0x.com/attacks/#ghx-body-01",
+      "json": "https://synt0x.com/data/attack/ghx-body-01.json"
     }
   ]
 }

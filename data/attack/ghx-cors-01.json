@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CORS-01",
+  "url": "https://synt0x.com/attacks/#ghx-cors-01",
+  "title": "CORS lets a foreign origin read an answer with personal data",
+  "data": {
+    "id": "GHX-CORS-01",
+    "title": "CORS lets a foreign origin read an answer with personal data",
+    "proves": "The answer to a request of a signed-in user held personal data, named an origin that belongs to somebody else, and allowed it to read the answer.",
+    "doesNotProve": "It does not prove that a browser sends the login. With SameSite=Lax or Strict, it does so only from a page of the same site, such as another subdomain, and that page must be allowed too. Personal data is found only by the texts that the test knows.",
+    "cwe": [
+      942
+    ],
+    "owasp": [
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.4.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

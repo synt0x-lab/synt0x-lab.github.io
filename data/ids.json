@@ -991,6 +991,48 @@
       "url": "/attacks/#ghx-rule-02"
     },
     {
+      "id": "GHX-CORS-01",
+      "entity": "attack",
+      "title": "CORS lets a foreign origin read an answer with personal data",
+      "url": "/attacks/#ghx-cors-01"
+    },
+    {
+      "id": "GHX-CORS-02",
+      "entity": "attack",
+      "title": "CORS lets a foreign origin send a request that takes effect",
+      "url": "/attacks/#ghx-cors-02"
+    },
+    {
+      "id": "GHX-REDIRECT-01",
+      "entity": "attack",
+      "title": "an address in the request leads to a foreign host",
+      "url": "/attacks/#ghx-redirect-01"
+    },
+    {
+      "id": "GHX-CACHE-02",
+      "entity": "attack",
+      "title": "a public page with personal data may be stored",
+      "url": "/attacks/#ghx-cache-02"
+    },
+    {
+      "id": "GHX-METHOD-01",
+      "entity": "attack",
+      "title": "a request that names another method gets past a check",
+      "url": "/attacks/#ghx-method-01"
+    },
+    {
+      "id": "GHX-MASS-01",
+      "entity": "attack",
+      "title": "a request stores a field that the user must not set",
+      "url": "/attacks/#ghx-mass-01"
+    },
+    {
+      "id": "GHX-BODY-01",
+      "entity": "attack",
+      "title": "the application reads more of a body than it should",
+      "url": "/attacks/#ghx-body-01"
+    },
+    {
       "id": "CWE-22",
       "entity": "cwe",
       "title": "CWE-22",

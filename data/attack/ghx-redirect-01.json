@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-REDIRECT-01",
+  "url": "https://synt0x.com/attacks/#ghx-redirect-01",
+  "title": "an address in the request leads to a foreign host",
+  "data": {
+    "id": "GHX-REDIRECT-01",
+    "title": "an address in the request leads to a foreign host",
+    "proves": "A parameter of the request held the address of a foreign host, and the answer redirects a browser there.",
+    "doesNotProve": "Only usual names of parameters and those in RedirectIn were tried, in the query, in a form and at the top of a JSON object but not inside another field. Only the Location header counts, and not an address in the body of the answer. A public route that writes was only tried by a visitor without a login. If a write failed with the usual names, the report lists it. A script or a meta element can redirect too.",
+    "cwe": [
+      601
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.7.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

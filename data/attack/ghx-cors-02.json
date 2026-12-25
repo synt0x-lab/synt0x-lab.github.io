@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-CORS-02",
+  "url": "https://synt0x.com/attacks/#ghx-cors-02",
+  "title": "CORS lets a foreign origin send a request that takes effect",
+  "data": {
+    "id": "GHX-CORS-02",
+    "title": "CORS lets a foreign origin send a request that takes effect",
+    "proves": "The application told a browser that an origin of somebody else may send this request with the login, and then carried it out.",
+    "doesNotProve": "It does not prove that a browser sends the login. With SameSite=Lax or Strict, it does so only from a page of the same site, such as another subdomain, and that page must be allowed too. No CSRF token was sent.",
+    "cwe": [
+      942
+    ],
+    "owasp": [
+      "A02:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-3.4.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

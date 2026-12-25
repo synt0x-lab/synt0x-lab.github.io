@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-MASS-01",
+  "url": "https://synt0x.com/attacks/#ghx-mass-01",
+  "title": "a request stores a field that the user must not set",
+  "data": {
+    "id": "GHX-MASS-01",
+    "title": "a request stores a field that the user must not set",
+    "proves": "After a request with the additional field in Extra, the page in its Read showed the text in Shows. Before it, and after the same request without the field, the page did not. Or the page showed to another actor what the request sent, each time with the field and never without it.",
+    "doesNotProve": "Only the fields in Extra were tried, each with one value, at the top of the body, and by one user. Whether another value works was not tried. If the object goes to somebody who is not one of the actors, nobody sees it, and the result is INCONCLUSIVE.",
+    "cwe": [
+      915
+    ],
+    "owasp": [
+      "A08:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-15.3.3",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.2.0",
+    "retired": null,
+    "version": "0.2.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}
