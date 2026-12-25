@@ -1,0 +1,73 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-active-directory",
+  "url": "https://synt0x.com/writing/crack-the-interview-active-directory/",
+  "title": "Crack the Interview: Active Directory attack paths",
+  "data": {
+    "title": "Crack the Interview: Active Directory attack paths",
+    "description": "How Kerberos and NTLM actually authenticate, why any domain user can Kerberoast, how NTLM relay and coerced authentication work, what AD CS added to the attack surface, the typical path from one phished laptop to Domain Admin, and the defenses that break each step.",
+    "date": "2026-12-25",
+    "status": "published",
+    "type": "explainer",
+    "area": "pentesting",
+    "areas": [
+      "infrastructure"
+    ],
+    "concepts": [
+      "kerberos",
+      "ntlm"
+    ],
+    "cwe": [],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 13
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "pentesting",
+        "url": "https://synt0x.com/areas/pentesting/",
+        "json": "https://synt0x.com/data/area/pentesting.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "kerberos",
+        "url": "https://synt0x.com/concepts/kerberos/",
+        "json": "https://synt0x.com/data/concept/kerberos.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "ntlm",
+        "url": "https://synt0x.com/concepts/ntlm/",
+        "json": "https://synt0x.com/data/concept/ntlm.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      }
+    ],
+    "from": []
+  }
+}

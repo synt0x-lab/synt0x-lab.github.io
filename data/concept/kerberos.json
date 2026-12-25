@@ -22,6 +22,15 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-active-directory",
+        "url": "https://synt0x.com/writing/crack-the-interview-active-directory/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-active-directory.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }

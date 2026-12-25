@@ -6,7 +6,15 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: Active Directory attack paths</title>
+      <link>https://synt0x.com/writing/crack-the-interview-active-directory/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-active-directory/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>How Kerberos and NTLM actually authenticate, why any domain user can Kerberoast, how NTLM relay and coerced authentication work, what AD CS added to the attack surface, the typical path from one phished laptop to Domain Admin, and the defenses that break each step.</description>
+    </item>
     <item>
       <title>gohardenx</title>
       <link>https://synt0x.com/projects/gohardenx/</link>

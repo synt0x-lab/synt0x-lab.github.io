@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 38,
+  "count": 39,
   "items": [
+    {
+      "id": "crack-the-interview-active-directory",
+      "title": "Crack the Interview: Active Directory attack paths",
+      "url": "https://synt0x.com/writing/crack-the-interview-active-directory/",
+      "json": "https://synt0x.com/data/writing/crack-the-interview-active-directory.json"
+    },
     {
       "id": "crack-the-interview-pentest-methodology-reporting",
       "title": "Crack the Interview: pentest methodology and reporting",
