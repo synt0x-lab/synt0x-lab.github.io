@@ -1,0 +1,62 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "triagex",
+  "url": "https://synt0x.com/projects/triagex/",
+  "title": "TriageX",
+  "data": {
+    "title": "TriageX",
+    "description": "A self-hosted server that collects the findings of your security scanners in one place, merges duplicates and keeps your triage decisions from scan to scan.",
+    "date": "2026-12-26",
+    "status": "published",
+    "area": "vulnerability-management",
+    "areas": [],
+    "kind": "application",
+    "repo": "https://github.com/synt0x-lab/triagex",
+    "license": "AGPL-3.0-only (CLI: Apache-2.0)",
+    "language": "Go · TypeScript",
+    "version": "0.1.0",
+    "projectStatus": "released"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "vulnerability-management",
+        "url": "https://synt0x.com/areas/vulnerability-management/",
+        "json": "https://synt0x.com/data/area/vulnerability-management.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "epss",
+        "url": "https://synt0x.com/concepts/epss/",
+        "json": "https://synt0x.com/data/concept/epss.json",
+        "via": "text"
+      },
+      {
+        "entity": "concept",
+        "id": "kev",
+        "url": "https://synt0x.com/concepts/kev/",
+        "json": "https://synt0x.com/data/concept/kev.json",
+        "via": "text"
+      },
+      {
+        "entity": "concept",
+        "id": "sarif",
+        "url": "https://synt0x.com/concepts/sarif/",
+        "json": "https://synt0x.com/data/concept/sarif.json",
+        "via": "text"
+      },
+      {
+        "entity": "concept",
+        "id": "sbom",
+        "url": "https://synt0x.com/concepts/sbom/",
+        "json": "https://synt0x.com/data/concept/sbom.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

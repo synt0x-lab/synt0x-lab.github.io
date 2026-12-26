@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>TriageX · synt0x</title><meta name="description" content="A self-hosted server that collects the findings of your security scanners in one place, merges duplicates and keeps your triage decisions from scan to scan."><link rel="canonical" href="https://synt0x.com/projects/triagex/"><link rel="alternate" type="application/rss+xml" href="/feed.xml" title="synt0x"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="synt0x"><meta property="og:type" content="website"><meta property="og:title" content="TriageX · synt0x"><meta property="og:description" content="A self-hosted server that collects the findings of your security scanners in one place, merges duplicates and keeps your triage decisions from scan to scan."><meta property="og:url" content="https://synt0x.com/projects/triagex/"><meta property="og:image" content="https://synt0x.com/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="synt0x/lab: Read about it. Work through it. A safe place to learn application security."><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js" integrity="sha384-FIt6PKYSw18nSvgXsjdif+wukzgLOOSaJzDXo5a8q37MPc8EtKN0iLVlMdtKwXKs"></script><link rel="stylesheet" href="/_astro/Base.B1Wrh6uY.css" integrity="sha384-oKkD09Erb9cqUonvgKuHfU0OYfQvAha8h2FRYapSaki+CnLRXP68QaJY+Q7zYL+/"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="synt0x lab, home"><span class="del" aria-hidden="true">-</span><span class="add" aria-hidden="true">+</span>&nbsp;synt0x<span class="sub">/lab</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav><div class="header-tools"><label class="goto" id="goto" for="goto-input" hidden>Go to<input id="goto-input" type="search" placeholder="CWE-639" autocomplete="off" spellcheck="false" aria-describedby="goto-hint"><span class="visually-hidden" id="goto-hint">An ID such as CWE-639, JWT-07 or A01:2025 opens its page; anything else is searched.</span></label><a class="icon-btn search-link" href="/search/" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a><button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch colour theme">theme</button><details class="menu"><summary class="icon-btn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></summary><nav class="menu-panel" aria-label="Main"><ul><li><a href="/learn/">Learn</a></li><li><a href="/build/">Build</a></li><li><a href="/prove/">Prove</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li></ul></nav></details></div></div></header><script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.hTBby_FA.js" integrity="sha384-Pz1iP6b523hh454tce6/4guvL/SCE5OEIDTApl/VgF3i/7Wnhbzp5HOaV6YFHot1"></script><main id="main"><div class="wrap page" data-pagefind-body data-pagefind-meta="kind:project"><nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore><ol><li><a href="/">home</a></li><li><a href="/build/">build</a></li><li><span aria-current="page">TriageX</span></li></ol></nav><header class="page-head page-head--narrow"><p class="eyebrow" data-pagefind-ignore>project</p><h1 class="page-title">TriageX</h1><p class="lede">A self-hosted server that collects the findings of your security scanners in one place, merges duplicates and keeps your triage decisions from scan to scan.</p></header><div class="cols"><div class="main"><div class="prose"><p>TriageX collects the findings of security scanners in one place. It shows what is open, how severe it is and when it is due. When somebody decides that a finding is a false positive, the next scan does not bring the question back.</p>
+<p>It does not scan anything itself: it imports the reports of the tools you already run.</p>
+<h2 id="who-it-is-for">Who it is for<a class="anchor" href="#who-it-is-for" aria-label="Link to this section"></a></h2>
+<p>Organizations with <strong>several development teams and a security team</strong>. The teams work on the findings of their own products. The security team sets the policies and approves decisions.</p>
+<p>It is one program with the web UI built in, in English and German, and it needs MySQL 8.4. It runs on your own infrastructure.</p>
+<h2 id="what-it-does">What it does<a class="anchor" href="#what-it-does" aria-label="Link to this section"></a></h2>
+<p>Everything in this section is in version 0.1.0.</p>
+<h3 id="import">Import<a class="anchor" href="#import" aria-label="Link to this section"></a></h3>
+<ul>
+<li><strong>Report formats:</strong> <a href="/concepts/sarif/">SARIF</a> 2.1.0, Trivy JSON, OWASP ZAP (JSON and XML), Burp Suite XML, Nessus, and <a href="/concepts/sbom/">SBOMs</a> in CycloneDX and SPDX JSON.</li>
+<li><strong>Three ways in:</strong> the web UI, the REST API, and <code>triagexctl</code>, the command-line client for pipelines.</li>
+<li><strong>Duplicates are merged</strong> within a tool, and across tools for vulnerabilities in packages. Other findings of different tools stay separate, because the tools have no reliable common key.</li>
+<li><strong>Scans open and close findings, people decide about them.</strong> A finding that is missing from a new full scan is marked as mitigated, and reopened if it comes back. The decision stays.</li>
+<li><strong>Unusual drops wait for a person.</strong> If a scan would close unusually many findings at once, they stay open until a second person confirms it. By default, that means at least 10 findings and at least half of the open ones of that tool and version.</li>
+</ul>
+<h3 id="triage">Triage<a class="anchor" href="#triage" aria-label="Link to this section"></a></h3>
+<ul>
+<li><strong>Decisions:</strong> confirmed, false positive, not applicable, duplicate, or risk accepted until a date.</li>
+<li><strong>An approval policy</strong> says who may decide, who may only propose, and up to which severity. Nobody approves their own proposal.</li>
+<li><strong>Daily work:</strong> bulk actions, comments, assignment by path, package or <code>CODEOWNERS</code>, saved filters, CSV and JSON export.</li>
+<li><strong>Findings from people:</strong> manual findings with retests, and assessments such as penetration tests, where testers write drafts and a manager publishes them.</li>
+</ul>
+<h3 id="priorities-and-deadlines">Priorities and deadlines<a class="anchor" href="#priorities-and-deadlines" aria-label="Link to this section"></a></h3>
+<ul>
+<li><strong>Due dates</strong> from the severity and from how critical the asset is.</li>
+<li><strong>A risk score</strong> from 0 to 100, from the severity, the CISA <a href="/concepts/kev/">KEV</a> catalog, <a href="/concepts/epss/">EPSS</a> and the context of the asset. The page of a finding shows the calculation, and the security team can change the weights.</li>
+<li><strong>Dashboards and trends</strong> for the instance, a team or a product.</li>
+<li><strong>Components and licenses</strong> from SBOMs: which versions contain a package, and which licenses break your policy.</li>
+</ul>
+<p>The rules and their default numbers are in <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/docs/guides/how-triagex-decides.md" rel="noopener noreferrer">How TriageX decides</a>.</p>
+<h3 id="pipelines-tickets-and-accounts">Pipelines, tickets and accounts<a class="anchor" href="#pipelines-tickets-and-accounts" aria-label="Link to this section"></a></h3>
+<ul>
+<li><strong>Quality gates:</strong> <code>triagexctl</code> fails a pipeline on new, active or overdue findings, or only on those that a branch introduces. The <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/docs/guides/ci.md" rel="noopener noreferrer">CI guide</a> has examples for GitHub Actions and GitLab CI.</li>
+<li><strong>Jira</strong> Cloud and Data Center: issues from findings, with their status in TriageX. Notifications come in the web UI and by e-mail.</li>
+<li><strong><a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/roles.md" rel="noopener noreferrer">Roles</a></strong> for the whole instance, a team or a product. The administrator role alone cannot see findings.</li>
+<li><strong>Login</strong> with a local account and an authenticator app, or with OpenID Connect. Pipelines use API tokens that always expire.</li>
+<li><strong>An audit log in a hash chain,</strong> which <code>triagex audit verify</code> checks.</li>
+</ul>
+<h2 id="what-it-does-not-do-yet">What it does not do yet<a class="anchor" href="#what-it-does-not-do-yet" aria-label="Link to this section"></a></h2>
+<ul>
+<li>Run as several server instances. There is also no Helm chart and no metrics endpoint for monitoring.</li>
+<li>PDF or Word reports, remediation campaigns and security scorecards.</li>
+<li>Notifications to chat tools or webhooks, and tickets outside Jira.</li>
+<li>VEX documents, and matching stored SBOMs against a vulnerability database.</li>
+</ul>
+<h2 id="try-it">Try it<a class="anchor" href="#try-it" aria-label="Link to this section"></a></h2>
+<aside class="callout callout--warning"><p class="callout-title">Only for trying it out</p><div class="callout-body"><p>This stack uses default passwords and no TLS. It listens on your own computer only. Don’t put real findings into it, and don’t turn it into your installation: that is <a href="#install-it-for-real-use">a different path</a>.</p></div></aside>
+<p>You need Git, and Docker with Compose. The last command builds TriageX from the source and starts it with MySQL:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">git</span> clone <span class="token parameter variable">--branch</span> v0.1.0 https://github.com/synt0x-lab/triagex.git
+<span class="token builtin class-name">cd</span> triagex
+<span class="token function">docker</span> compose <span class="token parameter variable">-f</span> deploy/compose/docker-compose.yml up <span class="token parameter variable">-d</span> <span class="token parameter variable">--build</span> <span class="token parameter variable">--wait</span></code></pre>
+<p>Create the first user, and give them two roles. The first command asks for a password:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">docker</span> compose <span class="token parameter variable">-f</span> deploy/compose/docker-compose.yml <span class="token builtin class-name">exec</span> <span class="token parameter variable">-it</span> triagex <span class="token punctuation">\</span>
+  triagex user create <span class="token parameter variable">--username</span> admin --display-name <span class="token string">"Administrator"</span>
+<span class="token function">docker</span> compose <span class="token parameter variable">-f</span> deploy/compose/docker-compose.yml <span class="token builtin class-name">exec</span> triagex <span class="token punctuation">\</span>
+  triagex role grant <span class="token parameter variable">--username</span> admin <span class="token parameter variable">--role</span> instance_admin
+<span class="token function">docker</span> compose <span class="token parameter variable">-f</span> deploy/compose/docker-compose.yml <span class="token builtin class-name">exec</span> triagex <span class="token punctuation">\</span>
+  triagex role grant <span class="token parameter variable">--username</span> admin <span class="token parameter variable">--role</span> security_lead</code></pre>
+<ol>
+<li>Open <code>http://localhost:8080</code> and log in. These roles need a second factor, so have an authenticator app ready.</li>
+<li>Create a team, then a product.</li>
+<li>On the page of the product, choose <strong>Upload report</strong>. The repository has a sample for the format Trivy: <code>internal/importer/parser/trivy/testdata/reports/trivy-0.76.2-repo.json</code>.</li>
+<li>When the scan is processed, its findings are on the <strong>Findings</strong> page.</li>
+</ol>
+<p>To remove the stack and its data:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token function">docker</span> compose <span class="token parameter variable">-f</span> deploy/compose/docker-compose.yml down <span class="token parameter variable">-v</span></code></pre>
+<h2 id="install-it-for-real-use">Install it for real use<a class="anchor" href="#install-it-for-real-use" aria-label="Link to this section"></a></h2>
+<p>Follow the <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/docs/guides/operations.md#installation" rel="noopener noreferrer">operations guide</a>, not the steps above. It describes two ways: the released image with Docker Compose, or the server archive on a Linux host with systemd. The Compose file for the released image is a different one and has no default passwords.</p>
+<p>Plan these before you start:</p>
+<ul>
+<li><strong>A reverse proxy with TLS.</strong> TriageX itself speaks plain HTTP. The guide has an example for nginx.</li>
+<li><strong>An encrypted disk.</strong> TriageX does not encrypt the reports, the attachments and the content of the database.</li>
+<li><strong>A backup that you have restored once.</strong> It needs the database, the uploaded files and two key files. Keep the key files apart from the database backup.</li>
+</ul>
+<h2 id="check-a-release">Check a release<a class="anchor" href="#check-a-release" aria-label="Link to this section"></a></h2>
+<p>The release workflow signs the images and the checksums of the archives. With <a href="https://docs.sigstore.dev/cosign/system_config/installation/" rel="noopener noreferrer">cosign</a> 2.4 or newer and Docker, you can check the server image before you run it:</p>
+<pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token assign-left variable">VERSION</span><span class="token operator">=</span><span class="token number">0.1</span>.0
+<span class="token assign-left variable">IMAGE</span><span class="token operator">=</span>ghcr.io/synt0x-lab/triagex
+<span class="token assign-left variable">DIGEST</span><span class="token operator">=</span><span class="token variable"><span class="token variable">$(</span><span class="token function">docker</span> buildx imagetools inspect <span class="token string">"<span class="token variable">$IMAGE</span>:<span class="token variable">$VERSION</span>"</span> <span class="token parameter variable">--format</span> <span class="token string">'{{.Manifest.Digest}}'</span><span class="token variable">)</span></span>
+
+cosign verify <span class="token punctuation">\</span>
+  --certificate-identity <span class="token string">"https://github.com/synt0x-lab/triagex/.github/workflows/release.yml@refs/tags/v<span class="token variable">$VERSION</span>"</span> <span class="token punctuation">\</span>
+  --certificate-oidc-issuer <span class="token string">"https://token.actions.githubusercontent.com"</span> <span class="token punctuation">\</span>
+  <span class="token string">"<span class="token variable">$IMAGE</span>@<span class="token variable">$DIGEST</span>"</span></code></pre>
+<p>Then run the image by that digest, because a tag can move. The guide to <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/docs/guides/verifying-releases.md" rel="noopener noreferrer">verifying releases</a> has the commands for the archives, the build provenance and the SBOM.</p>
+<p>A good signature proves that this repository’s release workflow built the image from that tag, and that nobody changed it since. It does not prove that the code has no vulnerabilities.</p>
+<h2 id="limits-you-should-know">Limits you should know<a class="anchor" href="#limits-you-should-know" aria-label="Link to this section"></a></h2>
+<ul>
+<li><strong>This is the first release.</strong> Versions before 1.0 may contain breaking changes, and security fixes go into the latest release only.</li>
+<li><strong>It believes the reports.</strong> Whoever controls a pipeline can make a scanner stay silent, and TriageX sees only what is uploaded.</li>
+<li><strong>The second factor is not required for everybody.</strong> By default, only administrators and the security lead, analyst and auditor roles must use one. An administrator can require it for all.</li>
+<li><strong>The web UI has no end-to-end test in a real browser.</strong> It has component tests, and the end-to-end tests use the API.</li>
+<li><strong>The threat model is my own work,</strong> not an independent review. The <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/docs/security/THREAT_MODEL.md" rel="noopener noreferrer">document</a> lists the risks I accepted and why.</li>
+</ul>
+<p>Found a vulnerability? Please report it <a href="https://github.com/synt0x-lab/triagex/blob/v0.1.0/SECURITY.md" rel="noopener noreferrer">privately</a>, not in a public issue.</p>
+<h2 id="license">License<a class="anchor" href="#license" aria-label="Link to this section"></a></h2>
+<p>The server is licensed under the <strong>GNU Affero General Public License v3.0 only</strong>. If you run a modified version as a network service, you must offer its source code to your users. Running the unmodified release needs nothing more. The client, <code>triagexctl</code>, is <strong>Apache-2.0</strong>, so it can run in any pipeline.</p>
+</div></div><aside class="side"><dl class="facts card-pad"><dt>status</dt><dd>released</dd><dt>kind</dt><dd>application</dd><dt>language</dt><dd>Go · TypeScript</dd><dt>license</dt><dd>AGPL-3.0-only (CLI: Apache-2.0)</dd><dt>version</dt><dd>0.1.0</dd><dt>repo</dt><dd><a href="https://github.com/synt0x-lab/triagex" rel="noopener noreferrer">github.com/synt0x-lab/triagex</a></dd></dl></aside></div></div></main><footer class="site-footer"><div class="wrap"><span>synt0x lab · all checks passed</span><ul><li><a href="https://github.com/synt0x-lab" rel="noopener noreferrer">github</a></li><li><a href="/feed.xml">rss</a></li><li><a href="/.well-known/security.txt">security.txt</a></li></ul></div></footer></body></html>

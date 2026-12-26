@@ -30,6 +30,13 @@
         "json": "https://synt0x.com/data/tool/sarif-viewer.json",
         "via": "meta",
         "field": "concepts"
+      },
+      {
+        "entity": "project",
+        "id": "triagex",
+        "url": "https://synt0x.com/projects/triagex/",
+        "json": "https://synt0x.com/data/project/triagex.json",
+        "via": "text"
       }
     ]
   }

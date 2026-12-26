@@ -1,7 +1,7 @@
 {
   "entity": "project",
   "schema": "https://synt0x.com/data/schema/project.v1.json",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "gobreakx",
@@ -26,6 +26,12 @@
       "title": "RuleMapX",
       "url": "https://synt0x.com/projects/rulemapx/",
       "json": "https://synt0x.com/data/project/rulemapx.json"
+    },
+    {
+      "id": "triagex",
+      "title": "TriageX",
+      "url": "https://synt0x.com/projects/triagex/",
+      "json": "https://synt0x.com/data/project/triagex.json"
     },
     {
       "id": "vulnatrix",
