@@ -30,6 +30,13 @@
       },
       {
         "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
         "id": "vulnatrix",
         "url": "https://synt0x.com/projects/vulnatrix/",
         "json": "https://synt0x.com/data/project/vulnatrix.json",
@@ -66,6 +73,13 @@
         "json": "https://synt0x.com/data/writing/pentmax-devlog-0.json",
         "via": "meta",
         "field": "project"
+      },
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
       }
     ]
   }

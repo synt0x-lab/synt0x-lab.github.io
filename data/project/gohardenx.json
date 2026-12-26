@@ -36,6 +36,20 @@
         "json": "https://synt0x.com/data/area/browser-security.json",
         "via": "meta",
         "field": "areas"
+      },
+      {
+        "entity": "project",
+        "id": "pentmax",
+        "url": "https://synt0x.com/projects/pentmax/",
+        "json": "https://synt0x.com/data/project/pentmax.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "triagex",
+        "url": "https://synt0x.com/projects/triagex/",
+        "json": "https://synt0x.com/data/project/triagex.json",
+        "via": "text"
       }
     ],
     "from": [
@@ -52,6 +66,20 @@
         "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
         "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
         "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "pentmax",
+        "url": "https://synt0x.com/projects/pentmax/",
+        "json": "https://synt0x.com/data/project/pentmax.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "triagex",
+        "url": "https://synt0x.com/projects/triagex/",
+        "json": "https://synt0x.com/data/project/triagex.json",
         "via": "text"
       },
       {

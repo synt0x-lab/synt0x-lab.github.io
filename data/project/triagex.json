@@ -55,8 +55,23 @@
         "url": "https://synt0x.com/concepts/sbom/",
         "json": "https://synt0x.com/data/concept/sbom.json",
         "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
+      }
+    ]
   }
 }
