@@ -1,7 +1,7 @@
 {
   "entity": "attack",
   "schema": "https://synt0x.com/data/schema/attack.v1.json",
-  "count": 28,
+  "count": 36,
   "items": [
     {
       "id": "GHX-ACCESS-01",
@@ -170,6 +170,54 @@
       "title": "the application reads more of a body than it should",
       "url": "https://synt0x.com/attacks/#ghx-body-01",
       "json": "https://synt0x.com/data/attack/ghx-body-01.json"
+    },
+    {
+      "id": "GHX-SESSION-01",
+      "title": "a login works after the logout",
+      "url": "https://synt0x.com/attacks/#ghx-session-01",
+      "json": "https://synt0x.com/data/attack/ghx-session-01.json"
+    },
+    {
+      "id": "GHX-SESSION-02",
+      "title": "the login of a disabled account works",
+      "url": "https://synt0x.com/attacks/#ghx-session-02",
+      "json": "https://synt0x.com/data/attack/ghx-session-02.json"
+    },
+    {
+      "id": "GHX-SESSION-03",
+      "title": "a role that was taken away still works",
+      "url": "https://synt0x.com/attacks/#ghx-session-03",
+      "json": "https://synt0x.com/data/attack/ghx-session-03.json"
+    },
+    {
+      "id": "GHX-SESSION-04",
+      "title": "other logins work after a change that should end them",
+      "url": "https://synt0x.com/attacks/#ghx-session-04",
+      "json": "https://synt0x.com/data/attack/ghx-session-04.json"
+    },
+    {
+      "id": "GHX-LOGIN-01",
+      "title": "the login keeps a session ID that was known before",
+      "url": "https://synt0x.com/attacks/#ghx-login-01",
+      "json": "https://synt0x.com/data/attack/ghx-login-01.json"
+    },
+    {
+      "id": "GHX-LOGIN-02",
+      "title": "the answer tells whether an account exists",
+      "url": "https://synt0x.com/attacks/#ghx-login-02",
+      "json": "https://synt0x.com/data/attack/ghx-login-02.json"
+    },
+    {
+      "id": "GHX-LINK-01",
+      "title": "opens without the right code",
+      "url": "https://synt0x.com/attacks/#ghx-link-01",
+      "json": "https://synt0x.com/data/attack/ghx-link-01.json"
+    },
+    {
+      "id": "GHX-LINK-02",
+      "title": "the code of another object opens it",
+      "url": "https://synt0x.com/attacks/#ghx-link-02",
+      "json": "https://synt0x.com/data/attack/ghx-link-02.json"
     }
   ]
 }

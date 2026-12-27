@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-SESSION-04",
+  "url": "https://synt0x.com/attacks/#ghx-session-04",
+  "title": "other logins work after a change that should end them",
+  "data": {
+    "id": "GHX-SESSION-04",
+    "title": "other logins work after a change that should end them",
+    "proves": "After the request in Session.EndOthers, another login of the same user still opened LoginCheck.",
+    "doesNotProve": "Only LoginCheck was asked: another route that checks the login in its own way, such as an API, may still accept it. It does not prove that the application must end them: the requirement asks for the possibility, and the test says that this route does it. The login was more than one second old.",
+    "cwe": [
+      613
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-7.4.3",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.3.0",
+    "retired": null,
+    "version": "0.3.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

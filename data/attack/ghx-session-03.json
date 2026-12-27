@@ -1,0 +1,34 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-SESSION-03",
+  "url": "https://synt0x.com/attacks/#ghx-session-03",
+  "title": "a role that was taken away still works",
+  "data": {
+    "id": "GHX-SESSION-03",
+    "title": "a role that was taken away still works",
+    "proves": "After Session.TakeRole, a login from before still opened a page that the rule keeps for this role.",
+    "doesNotProve": "Only GET routes without an object that are for this role alone were tried. It says nothing about rights to single objects, or about a role that was given. The login was more than one second old.",
+    "cwe": [
+      613
+    ],
+    "owasp": [
+      "A07:2025",
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.3.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.3.0",
+    "retired": null,
+    "version": "0.3.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-LOGIN-01",
+  "url": "https://synt0x.com/attacks/#ghx-login-01",
+  "title": "the login keeps a session ID that was known before",
+  "data": {
+    "id": "GHX-LOGIN-01",
+    "title": "the login keeps a session ID that was known before",
+    "proves": "After the login in Session.SignIn, a cookie with a value from before the login opened LoginCheck as this user. So somebody who put that cookie into the browser of the user is signed in too.",
+    "doesNotProve": "It does not prove that somebody else can put a cookie into the browser. It says nothing about whether the new login ends an older session of the user, about later steps of a login such as a second factor, or about a login with another provider. A login that is not in a cookie was not tried.",
+    "cwe": [
+      384
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-7.2.4",
+        "covers": "part",
+        "note": "The requirement also asks that a new login ends the current session of the user. This attack does not look at that half."
+      }
+    ],
+    "since": "v0.3.0",
+    "retired": null,
+    "version": "0.3.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

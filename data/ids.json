@@ -1033,6 +1033,54 @@
       "url": "/attacks/#ghx-body-01"
     },
     {
+      "id": "GHX-SESSION-01",
+      "entity": "attack",
+      "title": "a login works after the logout",
+      "url": "/attacks/#ghx-session-01"
+    },
+    {
+      "id": "GHX-SESSION-02",
+      "entity": "attack",
+      "title": "the login of a disabled account works",
+      "url": "/attacks/#ghx-session-02"
+    },
+    {
+      "id": "GHX-SESSION-03",
+      "entity": "attack",
+      "title": "a role that was taken away still works",
+      "url": "/attacks/#ghx-session-03"
+    },
+    {
+      "id": "GHX-SESSION-04",
+      "entity": "attack",
+      "title": "other logins work after a change that should end them",
+      "url": "/attacks/#ghx-session-04"
+    },
+    {
+      "id": "GHX-LOGIN-01",
+      "entity": "attack",
+      "title": "the login keeps a session ID that was known before",
+      "url": "/attacks/#ghx-login-01"
+    },
+    {
+      "id": "GHX-LOGIN-02",
+      "entity": "attack",
+      "title": "the answer tells whether an account exists",
+      "url": "/attacks/#ghx-login-02"
+    },
+    {
+      "id": "GHX-LINK-01",
+      "entity": "attack",
+      "title": "opens without the right code",
+      "url": "/attacks/#ghx-link-01"
+    },
+    {
+      "id": "GHX-LINK-02",
+      "entity": "attack",
+      "title": "the code of another object opens it",
+      "url": "/attacks/#ghx-link-02"
+    },
+    {
       "id": "CWE-22",
       "entity": "cwe",
       "title": "CWE-22",

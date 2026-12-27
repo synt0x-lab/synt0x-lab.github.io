@@ -7,7 +7,7 @@
   "data": {
     "id": "GHX-ACCESS-07",
     "title": "a foreign object can be told from a missing one",
-    "proves": "The answer for an object of another user always differs from the answer for an object that does not exist. So anybody can find out which IDs exist.",
+    "proves": "The answer for an object that somebody may not use always differs from the answer for an object that does not exist. So anybody can find out which IDs exist.",
     "doesNotProve": "It does not prove that the content of the object leaks. Differences in time are not measured.",
     "cwe": [
       204
@@ -18,7 +18,7 @@
     "asvs": [],
     "since": "v0.1.0",
     "retired": null,
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "links": {
     "to": [],

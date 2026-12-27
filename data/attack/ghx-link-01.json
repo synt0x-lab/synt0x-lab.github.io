@@ -1,0 +1,40 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-LINK-01",
+  "url": "https://synt0x.com/attacks/#ghx-link-01",
+  "title": "opens without the right code",
+  "data": {
+    "id": "GHX-LINK-01",
+    "title": "opens without the right code",
+    "proves": "Somebody whom only the code of a secret link lets in used the route with a wrong code, such as one that is one character short or that cannot be read. If the rule has nothing but Link, that may also be a request without a code.",
+    "doesNotProve": "It does not prove that somebody can guess the code. An object without a code was not tried, as New always returns one: if its stored code is empty, an empty code may open it, so the application must always refuse an empty stored code. Whether the code expires, whether it works only once, and whether it gets into a log or a Referer header was not tried. A code in the body of a request was not tried. Nobody was tried on an object of their own.",
+    "cwe": [
+      863,
+      636
+    ],
+    "owasp": [
+      "A01:2025",
+      "A10:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.2",
+        "covers": "part",
+        "note": ""
+      },
+      {
+        "id": "v5.0.0-16.5.3",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.3.0",
+    "retired": null,
+    "version": "0.3.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-LINK-02",
+  "url": "https://synt0x.com/attacks/#ghx-link-02",
+  "title": "the code of another object opens it",
+  "data": {
+    "id": "GHX-LINK-02",
+    "title": "the code of another object opens it",
+    "proves": "Somebody used the route for one object with the code of another one, while every other wrong code was refused. So whoever has one link can open other objects.",
+    "doesNotProve": "Both objects belonged to the same user, unless all objects of a user have one code: then the report says so, and the code of another user was tried. If a request names the object only by its code, this is not tried. Whether somebody can find out the names of other objects was not tried.",
+    "cwe": [
+      639
+    ],
+    "owasp": [
+      "A01:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-8.2.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.3.0",
+    "retired": null,
+    "version": "0.3.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}
