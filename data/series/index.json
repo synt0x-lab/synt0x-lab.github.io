@@ -1,13 +1,19 @@
 {
   "entity": "series",
   "schema": "https://synt0x.com/data/schema/series.v1.json",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "crack-the-interview",
       "title": "Crack the Interview",
       "url": "https://synt0x.com/series/crack-the-interview/",
       "json": "https://synt0x.com/data/series/crack-the-interview.json"
+    },
+    {
+      "id": "owasp-api-top-10-2023",
+      "title": "OWASP API Security Top 10:2023",
+      "url": "https://synt0x.com/series/owasp-api-top-10-2023/",
+      "json": "https://synt0x.com/data/series/owasp-api-top-10-2023.json"
     },
     {
       "id": "owasp-top-10-2025",

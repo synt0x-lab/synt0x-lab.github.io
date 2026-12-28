@@ -39,6 +39,49 @@
         "field": "series"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a06-insecure-design",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a05-injection",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a05-injection/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a05-injection.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a04-cryptographic-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a04-cryptographic-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a04-cryptographic-failures.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      }
+    ]
   }
 }

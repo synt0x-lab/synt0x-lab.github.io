@@ -164,6 +164,13 @@
       },
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "pentmax-security-architecture",
         "url": "https://synt0x.com/writing/pentmax-security-architecture/",
         "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",

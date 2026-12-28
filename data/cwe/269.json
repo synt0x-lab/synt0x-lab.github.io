@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "269",
+  "url": "https://synt0x.com/cwe/269/",
+  "title": "CWE-269",
+  "data": {
+    "id": 269,
+    "name": "Improper Privilege Management",
+    "abstraction": "Class",
+    "usage": "Discouraged"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a06-insecure-design",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

@@ -120,6 +120,13 @@
         "url": "https://synt0x.com/writing/crack-the-interview-what-happens-when-you-type-a-url/",
         "json": "https://synt0x.com/data/writing/crack-the-interview-what-happens-when-you-type-a-url.json",
         "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
       }
     ],
     "from": []

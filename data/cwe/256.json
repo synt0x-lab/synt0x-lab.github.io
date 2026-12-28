@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "256",
+  "url": "https://synt0x.com/cwe/256/",
+  "title": "CWE-256",
+  "data": {
+    "id": 256,
+    "name": "Plaintext Storage of a Password",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a06-insecure-design",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

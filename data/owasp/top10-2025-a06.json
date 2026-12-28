@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a06-insecure-design",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-03-last-seat",
         "url": "https://synt0x.com/writing/spot-the-bug-go-03-last-seat/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-03-last-seat.json",

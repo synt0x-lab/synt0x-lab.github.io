@@ -14,6 +14,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a06-insecure-design",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
         "id": "pentmax-security-architecture",
         "url": "https://synt0x.com/writing/pentmax-security-architecture/",
         "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
