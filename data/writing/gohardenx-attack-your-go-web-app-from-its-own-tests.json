@@ -115,6 +115,13 @@
         "url": "https://synt0x.com/projects/pentmax/",
         "json": "https://synt0x.com/data/project/pentmax.json",
         "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "triagex",
+        "url": "https://synt0x.com/projects/triagex/",
+        "json": "https://synt0x.com/data/project/triagex.json",
+        "via": "text"
       }
     ],
     "from": []

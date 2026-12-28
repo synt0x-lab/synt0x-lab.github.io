@@ -55,9 +55,10 @@
 <li><strong>It is young.</strong> Until version 1.0, the API can change between versions.</li>
 </ul>
 <h2 id="on-a-real-application">On a real application<a class="anchor" href="#on-a-real-application" aria-label="Link to this section"></a></h2>
-<p><a href="/projects/pentmax/">Pentmax</a> is a web application for penetration testers. Its integration tests now use gohardenx on a small part of its routes. Ten logins, among them API tokens and users before the second factor, try to do more than they may. Then the test removes one defence at a time, and expects an attack to succeed.</p>
-<p>It found no bug in Pentmax. To compare gohardenx with the existing tests, bugs were put into a copy, one at a time. That showed a missing test: on a third of the admin routes, a wrong policy would only have changed a generated file. The comparison found this, not the attack. A small test now closes the gap.</p>
-<p>Pentmax already had many access tests, so gohardenx added little there: a second, independent check. It should help more where such tests are missing, but that is an expectation, not a measurement.</p>
+<p><a href="/projects/pentmax/">Pentmax</a> is a web application for penetration testers. Its integration tests use gohardenx on a small part of its routes. Ten logins, among them API tokens and users before the second factor, try to do more than they may. On the complete application, no attack succeeded.</p>
+<p>Then the test takes ten defences out, one at a time. Now an attack has to succeed on every route that the missing defence should hold, 32 pairs of defence and route in all. If one of these attacks fails, the test is red. So it would notice if one of these defences got lost.</p>
+<p><a href="/projects/triagex/">TriageX</a>, which collects the findings of security scanners, has a test of the same kind, with ten defences and 26 pairs.</p>
+<p>A green run is still no proof that either application is secure. It says that these attacks did not succeed, on the routes that the test covers.</p>
 <h2 id="how-you-can-help">How you can help<a class="anchor" href="#how-you-can-help" aria-label="Link to this section"></a></h2>
 <ul>
 <li><strong>An attack that it missed,</strong> with a small application that shows it. This helps the most, together with false alarms: <a href="https://github.com/synt0x-lab/gohardenx/issues/new/choose" rel="noopener noreferrer">open an issue</a>.</li>

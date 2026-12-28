@@ -7,9 +7,9 @@
   "data": {
     "status": "published",
     "subject": "projects/gohardenx",
-    "claim": "gohardenx finds the gobreakx cases in its scope by itself.",
-    "result": "Cases in its scope that gohardenx found: 3 of 5 at first, 5 of 5 after changes, on gobreakx 0.1.6. The same authors wrote both programs and knew the cases.",
-    "method": "The measurement of the gohardenx release runs the attacks against the released images of gobreakx 0.1.6. A case counts as found if an attack succeeds on its route in the vulnerable image, and not in the secure one. The last measurement was made before the release, with the same attack code as v0.1.0. The first and second measurements were made with earlier attack code, so they cannot be run again from the release.",
+    "claim": "gohardenx finds the gobreakx cases in its scope.",
+    "result": "Cases in its scope that gohardenx found: 5 of 5, on gobreakx 0.1.6. The same authors wrote both programs, knew the cases, and used them to develop gohardenx.",
+    "method": "The measurement of the gohardenx release runs the attacks against the released images of gobreakx 0.1.6. A case counts as found if an attack succeeds on its route in the vulnerable image, and not in the secure one. The measurement was made before the release, with the same attack code as v0.1.0.",
     "date": "2026-12-23",
     "versions": {
       "gobreakx": "0.1.6",
