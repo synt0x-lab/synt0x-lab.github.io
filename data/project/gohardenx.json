@@ -6,7 +6,7 @@
   "title": "gohardenx",
   "data": {
     "title": "gohardenx",
-    "description": "A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works.",
+    "description": "A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works. It also has the usual defences for the application itself.",
     "date": "2026-12-24",
     "status": "published",
     "area": "access-control",
@@ -87,6 +87,14 @@
         "id": "gohardenx-0-4-0-gobreakx-0-1-7",
         "url": "https://synt0x.com/evidence/gohardenx-0-4-0-gobreakx-0-1-7/",
         "json": "https://synt0x.com/data/evidence/gohardenx-0-4-0-gobreakx-0-1-7.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
+        "id": "gohardenx-0-5-0-gobreakx-0-1-7",
+        "url": "https://synt0x.com/evidence/gohardenx-0-5-0-gobreakx-0-1-7/",
+        "json": "https://synt0x.com/data/evidence/gohardenx-0-5-0-gobreakx-0-1-7.json",
         "via": "meta",
         "field": "subject"
       },
