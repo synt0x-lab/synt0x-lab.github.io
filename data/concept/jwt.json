@@ -28,6 +28,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a07-authentication-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a07-authentication-failures.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-12-api-token",
         "url": "https://synt0x.com/writing/spot-the-bug-go-12-api-token/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-12-api-token.json",

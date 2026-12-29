@@ -1,0 +1,156 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a07-authentication-failures",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/",
+  "title": "OWASP Top 10:2025 A07: Authentication Failures",
+  "data": {
+    "title": "OWASP Top 10:2025 A07: Authentication Failures",
+    "description": "Credential stuffing, MFA fatigue, broken password resets, session fixation and hardcoded credentials: how attackers get recognized as someone they aren't. Code in Go, TypeScript and Python, the 23andMe and Uber incidents, what testing finds and misses, and what passkeys solve and what they leave open.",
+    "date": "2026-12-29",
+    "status": "published",
+    "type": "reference",
+    "area": "authentication",
+    "areas": [],
+    "concepts": [
+      "session",
+      "mfa",
+      "jwt"
+    ],
+    "cwe": [
+      287,
+      384,
+      798,
+      259,
+      297
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 8
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "session",
+        "url": "https://synt0x.com/concepts/session/",
+        "json": "https://synt0x.com/data/concept/session.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "mfa",
+        "url": "https://synt0x.com/concepts/mfa/",
+        "json": "https://synt0x.com/data/concept/mfa.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "jwt",
+        "url": "https://synt0x.com/concepts/jwt/",
+        "json": "https://synt0x.com/data/concept/jwt.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "287",
+        "url": "https://synt0x.com/cwe/287/",
+        "json": "https://synt0x.com/data/cwe/287.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "384",
+        "url": "https://synt0x.com/cwe/384/",
+        "json": "https://synt0x.com/data/cwe/384.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "798",
+        "url": "https://synt0x.com/cwe/798/",
+        "json": "https://synt0x.com/data/cwe/798.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "259",
+        "url": "https://synt0x.com/cwe/259/",
+        "json": "https://synt0x.com/data/cwe/259.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "297",
+        "url": "https://synt0x.com/cwe/297/",
+        "json": "https://synt0x.com/data/cwe/297.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A07:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a07/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a07.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-password-storage-crypto",
+        "url": "https://synt0x.com/writing/crack-the-interview-password-storage-crypto/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-password-storage-crypto.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-sessions-jwt-oauth-oidc",
+        "url": "https://synt0x.com/writing/crack-the-interview-sessions-jwt-oauth-oidc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-sessions-jwt-oauth-oidc.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

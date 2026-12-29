@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "297",
+  "url": "https://synt0x.com/cwe/297/",
+  "title": "CWE-297",
+  "data": {
+    "id": 297,
+    "name": "Improper Validation of Certificate with Host Mismatch",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a07-authentication-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a07-authentication-failures.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

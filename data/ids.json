@@ -1153,6 +1153,12 @@
       "url": "/cwe/256/"
     },
     {
+      "id": "CWE-259",
+      "entity": "cwe",
+      "title": "CWE-259",
+      "url": "/cwe/259/"
+    },
+    {
       "id": "CWE-260",
       "entity": "cwe",
       "title": "CWE-260",
@@ -1187,6 +1193,12 @@
       "entity": "cwe",
       "title": "CWE-295",
       "url": "/cwe/295/"
+    },
+    {
+      "id": "CWE-297",
+      "entity": "cwe",
+      "title": "CWE-297",
+      "url": "/cwe/297/"
     },
     {
       "id": "CWE-299",

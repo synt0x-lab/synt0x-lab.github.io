@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "259",
+  "url": "https://synt0x.com/cwe/259/",
+  "title": "CWE-259",
+  "data": {
+    "id": 259,
+    "name": "Use of Hard-coded Password",
+    "abstraction": "Variant",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a07-authentication-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a07-authentication-failures.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}
