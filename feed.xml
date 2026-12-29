@@ -48,7 +48,7 @@
       <description>The category with the most CVEs, now at #5: XSS, SQL, command, template and expression-language injection, all from data being parsed as code. Vulnerable and fixed code in Go, TypeScript and Python, the MOVEit, Equifax and Log4Shell incidents, what SAST finds and misses, and why prompt injection is the same idea without a fix.</description>
     </item>
     <item>
-      <title>gohardenx</title>
+      <title>GoHardenX</title>
       <link>https://synt0x.com/projects/gohardenx/</link>
       <guid isPermaLink="true">https://synt0x.com/projects/gohardenx/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
@@ -64,7 +64,7 @@
       <description>The pentester interview questions that aren&apos;t about exploits: authorization and scope, the phases of an engagement, what to do when you find a critical bug, live personal data or signs of a real attacker, and how to write a finding that gets fixed. The judgment questions that decide senior hires.</description>
     </item>
     <item>
-      <title>gohardenx: attack your Go web app from its own tests</title>
+      <title>GoHardenX: attack your Go web app from its own tests</title>
       <link>https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</link>
       <guid isPermaLink="true">https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
@@ -296,12 +296,12 @@
       <description>Not all code in a Go repository is Go. A GitHub Actions workflow that labels new issues: what can a stranger who opens an issue do with it?</description>
     </item>
     <item>
-      <title>gobreakx</title>
+      <title>GoBreakX</title>
       <link>https://synt0x.com/projects/gobreakx/</link>
       <guid isPermaLink="true">https://synt0x.com/projects/gobreakx/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>project</category>
-      <description>gobreakx, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.</description>
+      <description>GoBreakX, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.</description>
     </item>
     <item>
       <title>What 16 scanners find in one Go web app</title>
@@ -309,10 +309,10 @@
       <guid isPermaLink="true">https://synt0x.com/research/what-16-scanners-find-in-one-go-web-app/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>research</category>
-      <description>Sixteen security scanners in six tool classes, measured against gobreakx v0.1.6: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
+      <description>Sixteen security scanners in six tool classes, measured against GoBreakX v0.1.6: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.</description>
     </item>
     <item>
-      <title>gobreakx: a vulnerable Go web app that knows its own answers</title>
+      <title>GoBreakX: a vulnerable Go web app that knows its own answers</title>
       <link>https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</link>
       <guid isPermaLink="true">https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>

@@ -7,7 +7,7 @@
 <li><strong>the method:</strong> what was compared against what;</li>
 <li><strong>the versions:</strong> the specification, the reference implementation and the runtime;</li>
 <li><strong>the date</strong> of the run;</li>
-<li><strong>a reproduction package:</strong> the script, the measured code and the reference, with a README. For a scanner benchmark, the signed gobreakx release takes its place (see below). For the measurement of gohardenx, it is the signed gohardenx release.</li>
+<li><strong>a reproduction package:</strong> the script, the measured code and the reference, with a README. For a scanner benchmark, the signed GoBreakX release takes its place (see below). For the measurement of GoHardenX, it is the signed GoHardenX release.</li>
 </ul>
 <p>The diff blocks on tool pages are generated from these records, and so are the records of a scanner benchmark: one per measured tool, written from the signed results file. If a record changes, the page changes with it; no number is typed into a page by hand.</p>
 <h2 id="re-running-a-measurement">Re-running a measurement<a class="anchor" href="#re-running-a-measurement" aria-label="Link to this section"></a></h2>
@@ -22,7 +22,7 @@
 <li><strong>Check IDs</strong> on checklists are stable: a check is never renumbered, and a removed ID is never reused.</li>
 </ul>
 <h2 id="scanner-benchmarks">Scanner benchmarks<a class="anchor" href="#scanner-benchmarks" aria-label="Link to this section"></a></h2>
-<p>Scanners are measured on <a href="/cases/">gobreakx</a>, an insecure, vulnerable Go web app built for this. Three things make a false positive measurable, and each needs the others:</p>
+<p>Scanners are measured on <a href="/cases/">GoBreakX</a>, an insecure, vulnerable Go web app built for this. Three things make a false positive measurable, and each needs the others:</p>
 <ul>
 <li><strong>The ground truth</strong> lists every planted weakness with its file and line in both builds, its CWEs and, for a DAST tool, its HTTP path, method and parameter. It is published with each release.</li>
 <li><strong>The secure twin</strong> is the same application with every weakness fixed. A finding that is still reported after the fix is a false positive on the same code.</li>
@@ -43,13 +43,13 @@
 <p>The <a href="/cwe/">CWE pages</a> show two things side by side, and never mix them:</p>
 <ul>
 <li><strong>Claimed:</strong> the tool’s own rule source says that a rule detects the weakness. This comes from <a href="https://github.com/synt0x-lab/rulemapx" rel="noopener noreferrer">RuleMapX</a>, a dataset built from the sources of the tools it covers, with the version, the configuration a rule runs in and a link to the line that makes the claim.</li>
-<li><strong>Measured:</strong> what the tool did on a gobreakx case, by the rules above.</li>
+<li><strong>Measured:</strong> what the tool did on a GoBreakX case, by the rules above.</li>
 </ul>
 <p>Where there is a measurement, the claims shown are those of the measured version and configuration. If there is no claim data for exactly that version, the page says “claim unknown” and does not borrow another version’s claims. Without a measurement, it shows the newest version RuleMapX has and says “claimed, not yet measured”.</p>
 <p>The comparison also says how a case was found: by a rule that claims the weakness, by a rule that claims a related CWE the case accepts, or by one that claims neither. Many Nuclei templates look for a single CVE or CNVD entry. Such a template is no promise to find the weakness in other software, so a case that only such templates claim is never shown as a miss.</p>
 <p>A claim is not a result. The number of rules that name a weakness says nothing about how well they find it, so no rate and no ranking is made from claims.</p>
 <h3 id="re-running-a-benchmark">Re-running a benchmark<a class="anchor" href="#re-running-a-benchmark" aria-label="Link to this section"></a></h3>
-<p>A published measurement always measures a published, signed release, and the results file is signed in turn; the <a href="https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app/blob/main/RELEASING.md" rel="noopener noreferrer">release notes</a> show how to verify both. The release is the reproduction package: it holds the two source trees, the images and the ground truth. From a checkout of the gobreakx repository, the same steps run locally (here for version 1.0.0):</p>
+<p>A published measurement always measures a published, signed release, and the results file is signed in turn; the <a href="https://github.com/synt0x-lab/gobreakx-vulnerable-go-web-app/blob/main/RELEASING.md" rel="noopener noreferrer">release notes</a> show how to verify both. The release is the reproduction package: it holds the two source trees, the images and the ground truth. From a checkout of the GoBreakX repository, the same steps run locally (here for version 1.0.0):</p>
 <pre class="language-sh" data-language="sh"><code class="language-sh">task results:fetch <span class="token assign-left variable">VERSION</span><span class="token operator">=</span>v1.0.0   <span class="token comment"># or task export VERSION=1.0.0 for the working tree</span>
 task bench <span class="token assign-left variable">VERSION</span><span class="token operator">=</span><span class="token number">1.0</span>.0
 task bench:dast <span class="token assign-left variable">VERSION</span><span class="token operator">=</span><span class="token number">1.0</span>.0 <span class="token assign-left variable">IMAGES</span><span class="token operator">=</span>dist/release/images_1.0.0.txt

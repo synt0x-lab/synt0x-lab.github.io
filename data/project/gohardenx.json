@@ -3,9 +3,9 @@
   "entity": "project",
   "id": "gohardenx",
   "url": "https://synt0x.com/projects/gohardenx/",
-  "title": "gohardenx",
+  "title": "GoHardenX",
   "data": {
-    "title": "gohardenx",
+    "title": "GoHardenX",
     "description": "A Go library that attacks your web application from its own tests: it signs in as each test user, tries what your rules forbid, and fails the test if that works. It also has the usual defences for the application itself.",
     "date": "2026-12-24",
     "status": "published",

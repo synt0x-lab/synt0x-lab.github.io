@@ -6,7 +6,7 @@
   "title": "What 16 scanners find in one Go web app",
   "data": {
     "title": "What 16 scanners find in one Go web app",
-    "description": "Sixteen security scanners in six tool classes, measured against gobreakx v0.1.6: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.",
+    "description": "Sixteen security scanners in six tool classes, measured against GoBreakX v0.1.6: what each found in the vulnerable build, what it still flagged in the secure one, which traps caught it, and what no tool found.",
     "date": "2026-12-16",
     "status": "published",
     "kind": "study",

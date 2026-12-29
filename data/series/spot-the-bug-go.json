@@ -7,7 +7,7 @@
   "data": {
     "id": "spot-the-bug-go",
     "title": "Spot the bug: Go",
-    "description": "Go code-review puzzles from gobreakx, an insecure, vulnerable Go web app: a snippet, a question, then the answer with the fix and which scanners caught it.",
+    "description": "Go code-review puzzles from GoBreakX, an insecure, vulnerable Go web app: a snippet, a question, then the answer with the fix and which scanners caught it.",
     "format": "standard",
     "status": "ongoing"
   },

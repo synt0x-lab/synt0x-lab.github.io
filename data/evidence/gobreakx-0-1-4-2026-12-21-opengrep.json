@@ -8,8 +8,8 @@
     "status": "published",
     "subject": "projects/gobreakx",
     "claim": "opengrep finds the code vulnerabilities in a Go web app.",
-    "result": "opengrep 2.1.0 found 3 of 19 cases in its scope in gobreakx 0.1.4 (recall 16%), and raised 3 false alarms: 1 on its 12 traps in the vulnerable build and 2 in the secure build.",
-    "method": "gbx-score against the gobreakx ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
+    "result": "opengrep 2.1.0 found 3 of 19 cases in its scope in GoBreakX 0.1.4 (recall 16%), and raised 3 false alarms: 1 on its 12 traps in the vulnerable build and 2 in the secure build.",
+    "method": "gbx-score against the GoBreakX ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
     "date": "2026-12-21",
     "versions": {
       "gobreakx": "0.1.4",

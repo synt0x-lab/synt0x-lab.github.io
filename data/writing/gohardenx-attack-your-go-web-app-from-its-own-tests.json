@@ -3,9 +3,9 @@
   "entity": "writing",
   "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
   "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
-  "title": "gohardenx: attack your Go web app from its own tests",
+  "title": "GoHardenX: attack your Go web app from its own tests",
   "data": {
-    "title": "gohardenx: attack your Go web app from its own tests",
+    "title": "GoHardenX: attack your Go web app from its own tests",
     "description": "A test that checks whether the right user gets in does not notice when everybody does. One missing owner check, followed from the line in the report to what it means, and what a green run does not tell you.",
     "date": "2026-12-24",
     "status": "published",

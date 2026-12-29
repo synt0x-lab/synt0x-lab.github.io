@@ -3,9 +3,9 @@
   "entity": "writing",
   "id": "gobreakx-vulnerable-go-web-app-that-knows-its-own-answers",
   "url": "https://synt0x.com/writing/gobreakx-vulnerable-go-web-app-that-knows-its-own-answers/",
-  "title": "gobreakx: a vulnerable Go web app that knows its own answers",
+  "title": "GoBreakX: a vulnerable Go web app that knows its own answers",
   "data": {
-    "title": "gobreakx: a vulnerable Go web app that knows its own answers",
+    "title": "GoBreakX: a vulnerable Go web app that knows its own answers",
     "description": "Why I built an insecure Go web app with a secure twin, traps and a machine-readable ground truth, how one case goes from the vulnerable line to the fix, and how to use it for practice or to measure a scanner.",
     "date": "2026-12-16",
     "status": "published",

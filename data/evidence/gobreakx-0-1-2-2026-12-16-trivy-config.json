@@ -8,8 +8,8 @@
     "status": "published",
     "subject": "projects/gobreakx",
     "claim": "trivy-config finds the container and deployment misconfigurations in a Go web app.",
-    "result": "trivy-config 0.76.2 found 1 of 3 cases in its scope in gobreakx 0.1.2 (recall 33%), and raised no false alarm in the secure build.",
-    "method": "gbx-score against the gobreakx ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
+    "result": "trivy-config 0.76.2 found 1 of 3 cases in its scope in GoBreakX 0.1.2 (recall 33%), and raised no false alarm in the secure build.",
+    "method": "gbx-score against the GoBreakX ground truth. Match policy: cases in the tool class's scope; source tools: file of a source, hop or sink and start line within ±2 lines (dependency findings: the go.mod module); request tools: request path, method and parameter of the case; and a CWE in the case's accepted list; one hit per case.",
     "date": "2026-12-16",
     "versions": {
       "gobreakx": "0.1.2",

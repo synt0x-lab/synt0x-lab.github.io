@@ -3,10 +3,10 @@
   "entity": "project",
   "id": "gobreakx",
   "url": "https://synt0x.com/projects/gobreakx/",
-  "title": "gobreakx",
+  "title": "GoBreakX",
   "data": {
-    "title": "gobreakx",
-    "description": "gobreakx, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.",
+    "title": "GoBreakX",
+    "description": "GoBreakX, an insecure, vulnerable Go web app for security training and scanner benchmarking, with a secure twin build and a machine-readable ground truth.",
     "date": "2026-12-16",
     "status": "published",
     "area": "code-analysis",
