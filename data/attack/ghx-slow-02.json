@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-SLOW-02",
+  "url": "https://synt0x.com/attacks/#ghx-slow-02",
+  "title": "a client that sends a body slowly is never cut off",
+  "data": {
+    "id": "GHX-SLOW-02",
+    "title": "a client that sends a body slowly is never cut off",
+    "proves": "A client sent the headers of a request and one byte of a body of two. The server waited for the other one and had set no time limit. It does so also if the application does not read the body.",
+    "doesNotProve": "It does not prove that a limit is short enough: the report shows how long it is. Only the page of LoginCheck was asked, without a login, over HTTP/1.1 and one connection for each attack. Another route can have other limits. HTTP/2, many connections at once, and a proxy in front were not tried.",
+    "cwe": [
+      400
+    ],
+    "owasp": [
+      "A10:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-15.2.2",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.6.0",
+    "retired": null,
+    "version": "0.6.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

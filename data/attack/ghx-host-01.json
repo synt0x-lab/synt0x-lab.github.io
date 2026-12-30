@@ -1,0 +1,27 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-HOST-01",
+  "url": "https://synt0x.com/attacks/#ghx-host-01",
+  "title": "a request for a foreign host is answered",
+  "data": {
+    "id": "GHX-HOST-01",
+    "title": "a request for a foreign host is answered",
+    "proves": "A page for a user was answered under a name that is not one of Spec.Hosts: the answer held the text in Sees or Shows, or the marker of an object, as it did under the right name. The report says which name that was.",
+    "doesNotProve": "It does not prove that the answer did harm. That needs a link with the host in it, or a server that somebody can use without a login, for example one on the computer of the user. Only GET routes were asked, by one actor. If a proxy in front refuses foreign hosts, or always replaces X-Forwarded-Host, nobody may get so far.",
+    "cwe": [
+      346
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "asvs": [],
+    "since": "v0.6.0",
+    "retired": null,
+    "version": "0.6.0"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

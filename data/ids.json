@@ -1033,6 +1033,36 @@
       "url": "/attacks/#ghx-body-01"
     },
     {
+      "id": "GHX-HOST-01",
+      "entity": "attack",
+      "title": "a request for a foreign host is answered",
+      "url": "/attacks/#ghx-host-01"
+    },
+    {
+      "id": "GHX-SLOW-01",
+      "entity": "attack",
+      "title": "a client that sends its headers slowly is never cut off",
+      "url": "/attacks/#ghx-slow-01"
+    },
+    {
+      "id": "GHX-SLOW-02",
+      "entity": "attack",
+      "title": "a client that sends a body slowly is never cut off",
+      "url": "/attacks/#ghx-slow-02"
+    },
+    {
+      "id": "GHX-SLOW-03",
+      "entity": "attack",
+      "title": "a client that does not read the answer is never cut off",
+      "url": "/attacks/#ghx-slow-03"
+    },
+    {
+      "id": "GHX-SLOW-04",
+      "entity": "attack",
+      "title": "an idle connection is never closed",
+      "url": "/attacks/#ghx-slow-04"
+    },
+    {
       "id": "GHX-SESSION-01",
       "entity": "attack",
       "title": "a login works after the logout",

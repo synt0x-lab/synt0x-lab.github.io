@@ -1,7 +1,7 @@
 {
   "entity": "attack",
   "schema": "https://synt0x.com/data/schema/attack.v1.json",
-  "count": 36,
+  "count": 41,
   "items": [
     {
       "id": "GHX-ACCESS-01",
@@ -170,6 +170,36 @@
       "title": "the application reads more of a body than it should",
       "url": "https://synt0x.com/attacks/#ghx-body-01",
       "json": "https://synt0x.com/data/attack/ghx-body-01.json"
+    },
+    {
+      "id": "GHX-HOST-01",
+      "title": "a request for a foreign host is answered",
+      "url": "https://synt0x.com/attacks/#ghx-host-01",
+      "json": "https://synt0x.com/data/attack/ghx-host-01.json"
+    },
+    {
+      "id": "GHX-SLOW-01",
+      "title": "a client that sends its headers slowly is never cut off",
+      "url": "https://synt0x.com/attacks/#ghx-slow-01",
+      "json": "https://synt0x.com/data/attack/ghx-slow-01.json"
+    },
+    {
+      "id": "GHX-SLOW-02",
+      "title": "a client that sends a body slowly is never cut off",
+      "url": "https://synt0x.com/attacks/#ghx-slow-02",
+      "json": "https://synt0x.com/data/attack/ghx-slow-02.json"
+    },
+    {
+      "id": "GHX-SLOW-03",
+      "title": "a client that does not read the answer is never cut off",
+      "url": "https://synt0x.com/attacks/#ghx-slow-03",
+      "json": "https://synt0x.com/data/attack/ghx-slow-03.json"
+    },
+    {
+      "id": "GHX-SLOW-04",
+      "title": "an idle connection is never closed",
+      "url": "https://synt0x.com/attacks/#ghx-slow-04",
+      "json": "https://synt0x.com/data/attack/ghx-slow-04.json"
     },
     {
       "id": "GHX-SESSION-01",
