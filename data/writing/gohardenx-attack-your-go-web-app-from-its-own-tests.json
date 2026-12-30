@@ -111,6 +111,13 @@
       },
       {
         "entity": "project",
+        "id": "gostarterx",
+        "url": "https://synt0x.com/projects/gostarterx/",
+        "json": "https://synt0x.com/data/project/gostarterx.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
         "id": "pentmax",
         "url": "https://synt0x.com/projects/pentmax/",
         "json": "https://synt0x.com/data/project/pentmax.json",

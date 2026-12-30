@@ -1,0 +1,136 @@
+{
+  "$schema": "https://synt0x.com/data/schema/project.v1.json",
+  "entity": "project",
+  "id": "gostarterx",
+  "url": "https://synt0x.com/projects/gostarterx/",
+  "title": "GoStarterX",
+  "data": {
+    "title": "GoStarterX",
+    "description": "A small, complete Go web application that you copy to begin your own. Its tests attack every route, and prove that they notice a missing defence.",
+    "date": "2026-12-30",
+    "status": "published",
+    "area": "access-control",
+    "areas": [
+      "authentication",
+      "browser-security"
+    ],
+    "kind": "application template",
+    "repo": "https://github.com/synt0x-lab/gostarterx",
+    "license": "MIT-0",
+    "language": "Go"
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "authentication",
+        "url": "https://synt0x.com/areas/authentication/",
+        "json": "https://synt0x.com/data/area/authentication.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "area",
+        "id": "browser-security",
+        "url": "https://synt0x.com/areas/browser-security/",
+        "json": "https://synt0x.com/data/area/browser-security.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-ACCESS-06",
+        "url": "https://synt0x.com/attacks/#ghx-access-06",
+        "json": "https://synt0x.com/data/attack/ghx-access-06.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-COOKIE-01",
+        "url": "https://synt0x.com/attacks/#ghx-cookie-01",
+        "json": "https://synt0x.com/data/attack/ghx-cookie-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-LINK-01",
+        "url": "https://synt0x.com/attacks/#ghx-link-01",
+        "json": "https://synt0x.com/data/attack/ghx-link-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-LOGIN-02",
+        "url": "https://synt0x.com/attacks/#ghx-login-02",
+        "json": "https://synt0x.com/data/attack/ghx-login-02.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-MASS-01",
+        "url": "https://synt0x.com/attacks/#ghx-mass-01",
+        "json": "https://synt0x.com/data/attack/ghx-mass-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-REDIRECT-01",
+        "url": "https://synt0x.com/attacks/#ghx-redirect-01",
+        "json": "https://synt0x.com/data/attack/ghx-redirect-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-SESSION-01",
+        "url": "https://synt0x.com/attacks/#ghx-session-01",
+        "json": "https://synt0x.com/data/attack/ghx-session-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-SESSION-04",
+        "url": "https://synt0x.com/attacks/#ghx-session-04",
+        "json": "https://synt0x.com/data/attack/ghx-session-04.json",
+        "via": "text"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-SLOW-01",
+        "url": "https://synt0x.com/attacks/#ghx-slow-01",
+        "json": "https://synt0x.com/data/attack/ghx-slow-01.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
+      }
+    ],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "gohardenx-attack-your-go-web-app-from-its-own-tests",
+        "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
+        "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
+        "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "gohardenx",
+        "url": "https://synt0x.com/projects/gohardenx/",
+        "json": "https://synt0x.com/data/project/gohardenx.json",
+        "via": "text"
+      }
+    ]
+  }
+}

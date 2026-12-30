@@ -24,10 +24,18 @@
     ],
     "since": "v0.6.0",
     "retired": null,
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "links": {
     "to": [],
-    "from": []
+    "from": [
+      {
+        "entity": "project",
+        "id": "gostarterx",
+        "url": "https://synt0x.com/projects/gostarterx/",
+        "json": "https://synt0x.com/data/project/gostarterx.json",
+        "via": "text"
+      }
+    ]
   }
 }

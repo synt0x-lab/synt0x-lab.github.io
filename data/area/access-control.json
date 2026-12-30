@@ -85,6 +85,14 @@
         "field": "area"
       },
       {
+        "entity": "project",
+        "id": "gostarterx",
+        "url": "https://synt0x.com/projects/gostarterx/",
+        "json": "https://synt0x.com/data/project/gostarterx.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
         "entity": "concept",
         "id": "iam",
         "url": "https://synt0x.com/concepts/iam/",

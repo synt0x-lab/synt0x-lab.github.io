@@ -7,7 +7,7 @@
   "data": {
     "id": "GHX-ACCESS-01",
     "title": "a visitor without a login gets in",
-    "proves": "Somebody without a login used a route that the rule keeps for people who are signed in. The request changed something, or the answer showed what only a successful answer shows.",
+    "proves": "Somebody without a login used a route that the rule keeps for people who are signed in: for all of them, for a role, or for the owner of an object. The request changed something, or the answer showed what only a successful answer shows.",
     "doesNotProve": "It does not prove that the rule itself is right, or that nobody else gets in.",
     "cwe": [
       306
@@ -24,7 +24,7 @@
     ],
     "since": "v0.1.0",
     "retired": null,
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "links": {
     "to": [],

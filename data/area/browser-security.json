@@ -77,6 +77,14 @@
         "field": "areas"
       },
       {
+        "entity": "project",
+        "id": "gostarterx",
+        "url": "https://synt0x.com/projects/gostarterx/",
+        "json": "https://synt0x.com/data/project/gostarterx.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
         "entity": "concept",
         "id": "clickjacking",
         "url": "https://synt0x.com/concepts/clickjacking/",
