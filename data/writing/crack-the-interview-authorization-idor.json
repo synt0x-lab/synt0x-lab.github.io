@@ -175,6 +175,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "crack-the-interview-cloud-iam",
+        "url": "https://synt0x.com/writing/crack-the-interview-cloud-iam/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-cloud-iam.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-06-my-ticket",
         "url": "https://synt0x.com/writing/spot-the-bug-go-06-my-ticket/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-06-my-ticket.json",

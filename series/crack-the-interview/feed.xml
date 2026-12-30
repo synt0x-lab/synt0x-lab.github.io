@@ -6,7 +6,14 @@
     <description>The Crack the Interview series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/crack-the-interview/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: cloud IAM and least privilege</title>
+      <link>https://synt0x.com/writing/crack-the-interview-cloud-iam/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-cloud-iam/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>In the cloud, identity is the perimeter. How IAM policies are evaluated, the misconfigurations that keep causing breaches, privilege escalation through PassRole and policy edits, CI/CD trust relationships, and how to audit an account and move it toward least privilege without breaking production.</description>
+    </item>
     <item>
       <title>Crack the Interview: Active Directory attack paths</title>
       <link>https://synt0x.com/writing/crack-the-interview-active-directory/</link>

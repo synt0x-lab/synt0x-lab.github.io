@@ -1,0 +1,90 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "crack-the-interview-cloud-iam",
+  "url": "https://synt0x.com/writing/crack-the-interview-cloud-iam/",
+  "title": "Crack the Interview: cloud IAM and least privilege",
+  "data": {
+    "title": "Crack the Interview: cloud IAM and least privilege",
+    "description": "In the cloud, identity is the perimeter. How IAM policies are evaluated, the misconfigurations that keep causing breaches, privilege escalation through PassRole and policy edits, CI/CD trust relationships, and how to audit an account and move it toward least privilege without breaking production.",
+    "date": "2026-12-30",
+    "status": "published",
+    "type": "explainer",
+    "area": "access-control",
+    "areas": [
+      "infrastructure"
+    ],
+    "concepts": [
+      "iam"
+    ],
+    "cwe": [
+      269,
+      798
+    ],
+    "owasp": [],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "crack-the-interview",
+    "part": 14
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "access-control",
+        "url": "https://synt0x.com/areas/access-control/",
+        "json": "https://synt0x.com/data/area/access-control.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "infrastructure",
+        "url": "https://synt0x.com/areas/infrastructure/",
+        "json": "https://synt0x.com/data/area/infrastructure.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "iam",
+        "url": "https://synt0x.com/concepts/iam/",
+        "json": "https://synt0x.com/data/concept/iam.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "269",
+        "url": "https://synt0x.com/cwe/269/",
+        "json": "https://synt0x.com/data/cwe/269.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "798",
+        "url": "https://synt0x.com/cwe/798/",
+        "json": "https://synt0x.com/data/cwe/798.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "series",
+        "id": "crack-the-interview",
+        "url": "https://synt0x.com/series/crack-the-interview/",
+        "json": "https://synt0x.com/data/series/crack-the-interview.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-authorization-idor",
+        "url": "https://synt0x.com/writing/crack-the-interview-authorization-idor/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-authorization-idor.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}
