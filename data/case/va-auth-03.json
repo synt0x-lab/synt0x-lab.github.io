@@ -50,18 +50,18 @@
         {
           "role": "sink",
           "file": "internal/auth/token.go",
-          "line": 48
+          "line": 42
         }
       ],
       "secure": [
         {
           "role": "sink",
           "file": "internal/auth/token.go",
-          "line": 48
+          "line": 42
         }
       ]
     },
-    "version": "0.1.7"
+    "version": "0.1.8"
   },
   "links": {
     "to": [

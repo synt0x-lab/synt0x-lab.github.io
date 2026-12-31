@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://synt0x.com/schemas/gobreakx/results-1.json",
-  "title": "gobreakx scanner results (gobreakx-results-<version>-<date>.json, written by gbx-score)",
-  "description": "Scores of scanner runs against one gobreakx release, by the rules of MATCH-POLICY.md.",
+  "title": "GoBreakX scanner results (gobreakx-results-<version>-<date>.json, written by gbx-score)",
+  "description": "Scores of scanner runs against one GoBreakX release, by the rules of MATCH-POLICY.md.",
   "type": "object",
   "required": [
     "schemaVersion",

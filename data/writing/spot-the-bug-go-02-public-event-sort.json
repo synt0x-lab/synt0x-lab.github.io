@@ -86,44 +86,44 @@
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-codeql",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-codeql/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-codeql.json",
+        "id": "gobreakx-0-1-8-2026-12-31-codeql",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-codeql/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-codeql.json",
         "via": "text"
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-gosec",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-gosec/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-gosec.json",
+        "id": "gobreakx-0-1-8-2026-12-31-gosec",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-gosec/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-gosec.json",
         "via": "text"
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-nuclei",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-nuclei/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-nuclei.json",
+        "id": "gobreakx-0-1-8-2026-12-31-nuclei",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-nuclei/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-nuclei.json",
         "via": "text"
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-opengrep",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-opengrep/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-opengrep.json",
+        "id": "gobreakx-0-1-8-2026-12-31-opengrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-opengrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-opengrep.json",
         "via": "text"
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-semgrep",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-semgrep/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-semgrep.json",
+        "id": "gobreakx-0-1-8-2026-12-31-semgrep",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-semgrep/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-semgrep.json",
         "via": "text"
       },
       {
         "entity": "evidence",
-        "id": "gobreakx-0-1-7-2026-12-24-zap",
-        "url": "https://synt0x.com/evidence/gobreakx-0-1-7-2026-12-24-zap/",
-        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-7-2026-12-24-zap.json",
+        "id": "gobreakx-0-1-8-2026-12-31-zap",
+        "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-zap/",
+        "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-zap.json",
         "via": "text"
       },
       {

@@ -47,7 +47,7 @@
         {
           "role": "hop1",
           "file": "internal/auth/auth.go",
-          "line": 223
+          "line": 222
         },
         {
           "role": "hop2",
@@ -64,7 +64,7 @@
         {
           "role": "hop1",
           "file": "internal/auth/auth.go",
-          "line": 223
+          "line": 222
         },
         {
           "role": "hop2",
@@ -78,7 +78,7 @@
         }
       ]
     },
-    "version": "0.1.7"
+    "version": "0.1.8"
   },
   "links": {
     "to": [
