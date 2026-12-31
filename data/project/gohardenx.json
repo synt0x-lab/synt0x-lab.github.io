@@ -98,6 +98,14 @@
       },
       {
         "entity": "evidence",
+        "id": "gohardenx-0-8-0-gobreakx-0-1-8",
+        "url": "https://synt0x.com/evidence/gohardenx-0-8-0-gobreakx-0-1-8/",
+        "json": "https://synt0x.com/data/evidence/gohardenx-0-8-0-gobreakx-0-1-8.json",
+        "via": "meta",
+        "field": "subject"
+      },
+      {
+        "entity": "evidence",
         "id": "gohardenx-0-7-0-gobreakx-0-1-7",
         "url": "https://synt0x.com/evidence/gohardenx-0-7-0-gobreakx-0-1-7/",
         "json": "https://synt0x.com/data/evidence/gohardenx-0-7-0-gobreakx-0-1-7.json",

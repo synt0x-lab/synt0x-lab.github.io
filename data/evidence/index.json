@@ -1,7 +1,7 @@
 {
   "entity": "evidence",
   "schema": "https://synt0x.com/data/schema/evidence.v1.json",
-  "count": 119,
+  "count": 120,
   "items": [
     {
       "id": "gobreakx-0-1-8-2026-12-31-actionlint",
@@ -98,6 +98,12 @@
       "title": "gobreakx-0-1-8-2026-12-31-zizmor",
       "url": "https://synt0x.com/evidence/gobreakx-0-1-8-2026-12-31-zizmor/",
       "json": "https://synt0x.com/data/evidence/gobreakx-0-1-8-2026-12-31-zizmor.json"
+    },
+    {
+      "id": "gohardenx-0-8-0-gobreakx-0-1-8",
+      "title": "gohardenx-0-8-0-gobreakx-0-1-8",
+      "url": "https://synt0x.com/evidence/gohardenx-0-8-0-gobreakx-0-1-8/",
+      "json": "https://synt0x.com/data/evidence/gohardenx-0-8-0-gobreakx-0-1-8.json"
     },
     {
       "id": "gohardenx-0-7-0-gobreakx-0-1-7",
