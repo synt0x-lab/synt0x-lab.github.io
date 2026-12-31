@@ -34,6 +34,14 @@
     ],
     "from": [
       {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a08-software-data-integrity-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a08-software-data-integrity-failures.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
         "entity": "case",
         "id": "VA-DESER-01",
         "url": "https://synt0x.com/cases/va-deser-01/",

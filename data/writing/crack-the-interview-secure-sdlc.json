@@ -150,6 +150,13 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a08-software-data-integrity-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a08-software-data-integrity-failures.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a03-software-supply-chain-failures",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a03-software-supply-chain-failures/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a03-software-supply-chain-failures.json",

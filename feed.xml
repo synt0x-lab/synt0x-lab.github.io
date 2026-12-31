@@ -16,6 +16,14 @@
       <description>&quot;A key leaked, what do you do?&quot; The phases of incident response, the first hour, containment decisions and their trade-offs, preserving evidence in the right order, which logs you&apos;ll wish you had, notification deadlines, and the post-incident review that makes the next incident smaller.</description>
     </item>
     <item>
+      <title>OWASP Top 10:2025 A08: Software or Data Integrity Failures</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>Code and data accepted without checking that they are what they claim to be: insecure deserialization in Java, PHP and Python, unsigned updates, scripts piped from the internet into CI, and client-side state the server trusts. How it differs from supply chain failures, the Codecov and Commons Collections cases, and how to verify integrity at every trust boundary.</description>
+    </item>
+    <item>
       <title>GoStarterX</title>
       <link>https://synt0x.com/projects/gostarterx/</link>
       <guid isPermaLink="true">https://synt0x.com/projects/gostarterx/</guid>

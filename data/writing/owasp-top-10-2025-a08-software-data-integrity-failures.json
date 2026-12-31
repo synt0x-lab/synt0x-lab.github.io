@@ -1,0 +1,157 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a08-software-data-integrity-failures",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/",
+  "title": "OWASP Top 10:2025 A08: Software or Data Integrity Failures",
+  "data": {
+    "title": "OWASP Top 10:2025 A08: Software or Data Integrity Failures",
+    "description": "Code and data accepted without checking that they are what they claim to be: insecure deserialization in Java, PHP and Python, unsigned updates, scripts piped from the internet into CI, and client-side state the server trusts. How it differs from supply chain failures, the Codecov and Commons Collections cases, and how to verify integrity at every trust boundary.",
+    "date": "2026-12-31",
+    "status": "published",
+    "type": "reference",
+    "area": "supply-chain",
+    "areas": [
+      "untrusted-input"
+    ],
+    "concepts": [
+      "deserialization",
+      "mass-assignment"
+    ],
+    "cwe": [
+      502,
+      494,
+      829,
+      345,
+      915
+    ],
+    "owasp": [
+      "A08:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 9
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "supply-chain",
+        "url": "https://synt0x.com/areas/supply-chain/",
+        "json": "https://synt0x.com/data/area/supply-chain.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "area",
+        "id": "untrusted-input",
+        "url": "https://synt0x.com/areas/untrusted-input/",
+        "json": "https://synt0x.com/data/area/untrusted-input.json",
+        "via": "meta",
+        "field": "areas"
+      },
+      {
+        "entity": "concept",
+        "id": "deserialization",
+        "url": "https://synt0x.com/concepts/deserialization/",
+        "json": "https://synt0x.com/data/concept/deserialization.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "concept",
+        "id": "mass-assignment",
+        "url": "https://synt0x.com/concepts/mass-assignment/",
+        "json": "https://synt0x.com/data/concept/mass-assignment.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "502",
+        "url": "https://synt0x.com/cwe/502/",
+        "json": "https://synt0x.com/data/cwe/502.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "494",
+        "url": "https://synt0x.com/cwe/494/",
+        "json": "https://synt0x.com/data/cwe/494.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "829",
+        "url": "https://synt0x.com/cwe/829/",
+        "json": "https://synt0x.com/data/cwe/829.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "345",
+        "url": "https://synt0x.com/cwe/345/",
+        "json": "https://synt0x.com/data/cwe/345.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "915",
+        "url": "https://synt0x.com/cwe/915/",
+        "json": "https://synt0x.com/data/cwe/915.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A08:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a08/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a08.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-secure-sdlc",
+        "url": "https://synt0x.com/writing/crack-the-interview-secure-sdlc/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-secure-sdlc.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a01-broken-access-control",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a01-broken-access-control/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a01-broken-access-control.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}
