@@ -6,7 +6,15 @@
     <description>Security engineer and former software developer. Writeups, vulnerability research and open source security tooling.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Crack the Interview: incident response basics</title>
+      <link>https://synt0x.com/writing/crack-the-interview-incident-response/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/crack-the-interview-incident-response/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>writing</category>
+      <description>&quot;A key leaked, what do you do?&quot; The phases of incident response, the first hour, containment decisions and their trade-offs, preserving evidence in the right order, which logs you&apos;ll wish you had, notification deadlines, and the post-incident review that makes the next incident smaller.</description>
+    </item>
     <item>
       <title>GoStarterX</title>
       <link>https://synt0x.com/projects/gostarterx/</link>

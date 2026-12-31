@@ -21,6 +21,15 @@
         "field": "area"
       }
     ],
-    "from": []
+    "from": [
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-incident-response",
+        "url": "https://synt0x.com/writing/crack-the-interview-incident-response/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-incident-response.json",
+        "via": "meta",
+        "field": "concepts"
+      }
+    ]
   }
 }
