@@ -130,6 +130,7 @@
   <url><loc>https://synt0x.com/cwe/1004/</loc></url>
   <url><loc>https://synt0x.com/cwe/1021/</loc></url>
   <url><loc>https://synt0x.com/cwe/1104/</loc></url>
+  <url><loc>https://synt0x.com/cwe/117/</loc></url>
   <url><loc>https://synt0x.com/cwe/1275/</loc></url>
   <url><loc>https://synt0x.com/cwe/1329/</loc></url>
   <url><loc>https://synt0x.com/cwe/1333/</loc></url>
@@ -143,6 +144,8 @@
   <url><loc>https://synt0x.com/cwe/208/</loc></url>
   <url><loc>https://synt0x.com/cwe/209/</loc></url>
   <url><loc>https://synt0x.com/cwe/22/</loc></url>
+  <url><loc>https://synt0x.com/cwe/221/</loc></url>
+  <url><loc>https://synt0x.com/cwe/223/</loc></url>
   <url><loc>https://synt0x.com/cwe/250/</loc></url>
   <url><loc>https://synt0x.com/cwe/256/</loc></url>
   <url><loc>https://synt0x.com/cwe/259/</loc></url>
@@ -420,6 +423,7 @@
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/</loc></url>
+  <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-devlog-0/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-security-architecture/</loc></url>

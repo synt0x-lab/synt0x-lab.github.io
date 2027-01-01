@@ -1147,6 +1147,12 @@
       "url": "/cwe/98/"
     },
     {
+      "id": "CWE-117",
+      "entity": "cwe",
+      "title": "CWE-117",
+      "url": "/cwe/117/"
+    },
+    {
       "id": "CWE-201",
       "entity": "cwe",
       "title": "CWE-201",
@@ -1169,6 +1175,18 @@
       "entity": "cwe",
       "title": "CWE-209",
       "url": "/cwe/209/"
+    },
+    {
+      "id": "CWE-221",
+      "entity": "cwe",
+      "title": "CWE-221",
+      "url": "/cwe/221/"
+    },
+    {
+      "id": "CWE-223",
+      "entity": "cwe",
+      "title": "CWE-223",
+      "url": "/cwe/223/"
     },
     {
       "id": "CWE-250",

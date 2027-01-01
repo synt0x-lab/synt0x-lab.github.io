@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 45,
+  "count": 46,
   "items": [
+    {
+      "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",
+      "title": "OWASP Top 10:2025 A09: Security Logging & Alerting Failures",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a09-security-logging-alerting-failures.json"
+    },
     {
       "id": "crack-the-interview-incident-response",
       "title": "Crack the Interview: incident response basics",

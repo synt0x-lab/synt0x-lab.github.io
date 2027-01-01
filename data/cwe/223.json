@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "223",
+  "url": "https://synt0x.com/cwe/223/",
+  "title": "CWE-223",
+  "data": {
+    "id": 223,
+    "name": "Omission of Security-relevant Information",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a09-security-logging-alerting-failures.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/",
+  "title": "OWASP Top 10:2025 A09: Security Logging & Alerting Failures",
+  "data": {
+    "title": "OWASP Top 10:2025 A09: Security Logging & Alerting Failures",
+    "description": "Renamed in 2025 to say what matters: a log nobody is alerted from is an archive, not a control. What to log and what never to log, log injection, tamper-evident audit trails, and the Equifax, Target and Storm-0558 cases, where the evidence existed and the alert didn't happen or depended on a premium license.",
+    "date": "2027-01-01",
+    "status": "published",
+    "type": "reference",
+    "area": "detection-response",
+    "areas": [],
+    "concepts": [
+      "logging"
+    ],
+    "cwe": [
+      117,
+      532,
+      778,
+      221,
+      223
+    ],
+    "owasp": [
+      "A09:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 10
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "detection-response",
+        "url": "https://synt0x.com/areas/detection-response/",
+        "json": "https://synt0x.com/data/area/detection-response.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "concept",
+        "id": "logging",
+        "url": "https://synt0x.com/concepts/logging/",
+        "json": "https://synt0x.com/data/concept/logging.json",
+        "via": "meta",
+        "field": "concepts"
+      },
+      {
+        "entity": "cwe",
+        "id": "117",
+        "url": "https://synt0x.com/cwe/117/",
+        "json": "https://synt0x.com/data/cwe/117.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "532",
+        "url": "https://synt0x.com/cwe/532/",
+        "json": "https://synt0x.com/data/cwe/532.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "778",
+        "url": "https://synt0x.com/cwe/778/",
+        "json": "https://synt0x.com/data/cwe/778.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "221",
+        "url": "https://synt0x.com/cwe/221/",
+        "json": "https://synt0x.com/data/cwe/221.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "223",
+        "url": "https://synt0x.com/cwe/223/",
+        "json": "https://synt0x.com/data/cwe/223.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A09:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a09/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a09.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-incident-response",
+        "url": "https://synt0x.com/writing/crack-the-interview-incident-response/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-incident-response.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a05-injection",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a05-injection/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a05-injection.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

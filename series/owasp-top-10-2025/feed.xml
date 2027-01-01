@@ -6,7 +6,14 @@
     <description>The OWASP Top 10:2025 series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/owasp-top-10-2025/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OWASP Top 10:2025 A09: Security Logging &amp; Alerting Failures</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Renamed in 2025 to say what matters: a log nobody is alerted from is an archive, not a control. What to log and what never to log, log injection, tamper-evident audit trails, and the Equifax, Target and Storm-0558 cases, where the evidence existed and the alert didn&apos;t happen or depended on a premium license.</description>
+    </item>
     <item>
       <title>OWASP Top 10:2025 A08: Software or Data Integrity Failures</title>
       <link>https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/</link>

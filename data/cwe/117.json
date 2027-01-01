@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "117",
+  "url": "https://synt0x.com/cwe/117/",
+  "title": "CWE-117",
+  "data": {
+    "id": 117,
+    "name": "Improper Output Neutralization for Logs",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a09-security-logging-alerting-failures.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}
