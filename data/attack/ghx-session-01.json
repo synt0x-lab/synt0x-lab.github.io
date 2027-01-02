@@ -7,8 +7,8 @@
   "data": {
     "id": "GHX-SESSION-01",
     "title": "a login works after the logout",
-    "proves": "After the request in Session.Logout, the same login still opened LoginCheck as this user. So a copy of the cookie or of the token stays valid.",
-    "doesNotProve": "Only LoginCheck was asked: another route that checks the login in its own way, such as an API, may still accept it. Refresh tokens and other logins of the same user were not tried. The login was more than one second old.",
+    "proves": "After the request in Session.Logout, the same login still opened LoginCheck as this user, or it worked on another route that let this user in before. So a copy of the cookie or of the token stays valid.",
+    "doesNotProve": "Only LoginCheck and the routes that let this user in before were asked, each once after the end. Before the end, only GET routes got this login, so a cache that only a write fills is not noticed. Routes with a CSRF token were not asked, and for a write without Read and without Shows, a refusal that comes too late is not noticed. Refresh tokens and other logins of the same user were not tried. The login was more than one second old.",
     "cwe": [
       613
     ],
@@ -24,7 +24,7 @@
     ],
     "since": "v0.3.0",
     "retired": null,
-    "version": "0.8.0"
+    "version": "0.9.1"
   },
   "links": {
     "to": [],

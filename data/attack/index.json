@@ -1,7 +1,7 @@
 {
   "entity": "attack",
   "schema": "https://synt0x.com/data/schema/attack.v1.json",
-  "count": 41,
+  "count": 44,
   "items": [
     {
       "id": "GHX-ACCESS-01",
@@ -226,6 +226,12 @@
       "json": "https://synt0x.com/data/attack/ghx-session-04.json"
     },
     {
+      "id": "GHX-SESSION-05",
+      "title": "a login works after its time is over",
+      "url": "https://synt0x.com/attacks/#ghx-session-05",
+      "json": "https://synt0x.com/data/attack/ghx-session-05.json"
+    },
+    {
       "id": "GHX-LOGIN-01",
       "title": "the login keeps a session ID that was known before",
       "url": "https://synt0x.com/attacks/#ghx-login-01",
@@ -248,6 +254,18 @@
       "title": "the code of another object opens it",
       "url": "https://synt0x.com/attacks/#ghx-link-02",
       "json": "https://synt0x.com/data/attack/ghx-link-02.json"
+    },
+    {
+      "id": "GHX-RACE-01",
+      "title": "a limit does not hold for requests at the same moment",
+      "url": "https://synt0x.com/attacks/#ghx-race-01",
+      "json": "https://synt0x.com/data/attack/ghx-race-01.json"
+    },
+    {
+      "id": "GHX-LOG-01",
+      "title": "a secret is in the log",
+      "url": "https://synt0x.com/attacks/#ghx-log-01",
+      "json": "https://synt0x.com/data/attack/ghx-log-01.json"
     }
   ]
 }

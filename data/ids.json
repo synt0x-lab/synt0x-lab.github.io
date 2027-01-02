@@ -1087,6 +1087,12 @@
       "url": "/attacks/#ghx-session-04"
     },
     {
+      "id": "GHX-SESSION-05",
+      "entity": "attack",
+      "title": "a login works after its time is over",
+      "url": "/attacks/#ghx-session-05"
+    },
+    {
       "id": "GHX-LOGIN-01",
       "entity": "attack",
       "title": "the login keeps a session ID that was known before",
@@ -1109,6 +1115,18 @@
       "entity": "attack",
       "title": "the code of another object opens it",
       "url": "/attacks/#ghx-link-02"
+    },
+    {
+      "id": "GHX-RACE-01",
+      "entity": "attack",
+      "title": "a limit does not hold for requests at the same moment",
+      "url": "/attacks/#ghx-race-01"
+    },
+    {
+      "id": "GHX-LOG-01",
+      "entity": "attack",
+      "title": "a secret is in the log",
+      "url": "/attacks/#ghx-log-01"
     },
     {
       "id": "CWE-22",

@@ -26,13 +26,15 @@
   actors:   anna, ben, root
   status:   200
   evidence: the response contained the unique marker of the object
-  repeat:   GET /notes/{id} as anna on a fresh note of ben (credentials omitted)</code></pre>
+  repeat:   GET /notes/{id} as anna on a fresh note of ben (credentials omitted)
+  repair:   Put the user into the query: WHERE id = ? AND owner_id = ?. Answer 404 if there is no row.</code></pre>
 <p>What the lines mean:</p>
 <ul>
 <li><strong><code>GHX-ACCESS-04</code></strong> is the attack. Its ID never gets another meaning, and <a href="/attacks/#ghx-access-04">GHX-ACCESS-04</a> says what a finding proves and what it does not.</li>
 <li><strong><code>actors</code></strong> are the users who got in and should not have. Anna and Ben are ordinary users. <code>root</code> is the administrator, and is on the list because the rule names the owner and nobody else. If administrators should read notes in your application, the code is right about <code>root</code> and your rule is wrong. The report cannot decide that. It shows you that the two differ.</li>
 <li><strong><code>evidence</code></strong> is why this is no guess. GoHardenX had put a random text into a new note of another user, and that text came back.</li>
 <li><strong><code>repeat</code></strong> is the request to try by hand. The report leaves out the credentials, because the log of a CI job can be public.</li>
+<li><strong><code>repair</code></strong> is the usual way to close such a hole. GoHardenX does not know your code, so take it as a hint.</li>
 </ul>
 <p>The finding does not say which other objects are open. It is about this one route. <code>POST /notes/{id}</code> has a finding of its own in the report, because the same check protects reading and writing.</p>
 <p>The fix is to ask for the owner again. In the example, somebody else’s note then answers like a note that does not exist, so the answer does not tell which IDs are in use.</p>

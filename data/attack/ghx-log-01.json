@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-LOG-01",
+  "url": "https://synt0x.com/attacks/#ghx-log-01",
+  "title": "a secret is in the log",
+  "data": {
+    "id": "GHX-LOG-01",
+    "title": "a secret is in the log",
+    "proves": "What Spec.Log returned after the attacks has a login, a password, a CSRF token or the code of a secret link that an attack sent, or that an answer set as a cookie. The report says which kind it was, and not the value.",
+    "doesNotProve": "It does not prove that somebody else can read the log. Only what Log returns was looked at, and not other files or services. Only whole secrets of 12 characters or more were looked for, as they are, and with the escapes of JSON, Go, HTML and a URL, in Base64 and in hexadecimal. A password that only the functions of the test know, and a token in the body of an answer, were not looked for. What is logged only in an error that no attack caused is not seen.",
+    "cwe": [
+      532
+    ],
+    "owasp": [
+      "A09:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-16.2.5",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.9.0",
+    "retired": null,
+    "version": "0.9.1"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

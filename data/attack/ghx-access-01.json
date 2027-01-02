@@ -8,7 +8,7 @@
     "id": "GHX-ACCESS-01",
     "title": "a visitor without a login gets in",
     "proves": "Somebody without a login used a route that the rule keeps for people who are signed in: for all of them, for a role, or for the owner of an object. The request changed something, or the answer showed what only a successful answer shows. If the actor is \"invalid session\", the request had a session cookie with an invented value.",
-    "doesNotProve": "It does not prove that the rule itself is right, or that nobody else gets in. Without this finding, an invented session cookie was only refused where the request is a GET. A session that is over, a signed cookie that was changed, and a token in a header were not tried on each route.",
+    "doesNotProve": "It does not prove that the rule itself is right, or that nobody else gets in. An invented session cookie was not tried where the request needs a CSRF token. A signed cookie that was changed, and an invented token in a header, were not tried. An application that signs its cookie, or puts a checksum in it, refuses each invented value for that alone.",
     "cwe": [
       306
     ],
@@ -24,7 +24,7 @@
     ],
     "since": "v0.1.0",
     "retired": null,
-    "version": "0.8.0"
+    "version": "0.9.1"
   },
   "links": {
     "to": [],

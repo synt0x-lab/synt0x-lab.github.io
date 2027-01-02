@@ -1,0 +1,33 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-SESSION-05",
+  "url": "https://synt0x.com/attacks/#ghx-session-05",
+  "title": "a login works after its time is over",
+  "data": {
+    "id": "GHX-SESSION-05",
+    "title": "a login works after its time is over",
+    "proves": "After Session.Expire, a login from before still opened LoginCheck as this user, or it worked on another route that let this user in before.",
+    "doesNotProve": "Only LoginCheck and the routes that let this user in before were asked, each once after the end. Before the end, only GET routes got this login, so a cache that only a write fills is not noticed. Routes with a CSRF token were not asked, and for a write without Read and without Shows, a refusal that comes too late is not noticed. It says nothing about how long a login lasts, or whether it ends when nobody uses it: Expire says that its time is over. The login was more than one second old.",
+    "cwe": [
+      613
+    ],
+    "owasp": [
+      "A07:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-7.4.1",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.9.0",
+    "retired": null,
+    "version": "0.9.1"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}

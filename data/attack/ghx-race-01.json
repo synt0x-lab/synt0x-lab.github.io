@@ -1,0 +1,38 @@
+{
+  "$schema": "https://synt0x.com/data/schema/attack.v1.json",
+  "entity": "attack",
+  "id": "GHX-RACE-01",
+  "url": "https://synt0x.com/attacks/#ghx-race-01",
+  "title": "a limit does not hold for requests at the same moment",
+  "data": {
+    "id": "GHX-RACE-01",
+    "title": "a limit does not hold for requests at the same moment",
+    "proves": "20 requests came at the same moment, and more of them took effect than Race.Most allows, as Race.Count says. One request alone took effect once.",
+    "doesNotProve": "It is a matter of chance whether two requests meet between the check and the write. If there is little time between them, as in memory, ten rounds may find nothing. With one processor, they find less. Several servers with one database were not tried, nor was a limit that no entry in Races names.",
+    "cwe": [
+      362
+    ],
+    "owasp": [
+      "A06:2025"
+    ],
+    "asvs": [
+      {
+        "id": "v5.0.0-15.4.2",
+        "covers": "part",
+        "note": ""
+      },
+      {
+        "id": "v5.0.0-2.3.4",
+        "covers": "part",
+        "note": ""
+      }
+    ],
+    "since": "v0.9.0",
+    "retired": null,
+    "version": "0.9.1"
+  },
+  "links": {
+    "to": [],
+    "from": []
+  }
+}
