@@ -35,6 +35,13 @@
         "url": "https://synt0x.com/writing/gohardenx-attack-your-go-web-app-from-its-own-tests/",
         "json": "https://synt0x.com/data/writing/gohardenx-attack-your-go-web-app-from-its-own-tests.json",
         "via": "text"
+      },
+      {
+        "entity": "project",
+        "id": "gostarterx",
+        "url": "https://synt0x.com/projects/gostarterx/",
+        "json": "https://synt0x.com/data/project/gostarterx.json",
+        "via": "text"
       }
     ]
   }

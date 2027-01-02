@@ -6,7 +6,7 @@
   "title": "GoStarterX",
   "data": {
     "title": "GoStarterX",
-    "description": "A small, complete Go web application that you copy to begin your own. Its tests attack every route, and prove that they notice a missing defence.",
+    "description": "A small, complete Go web application that you copy to begin your own, with accounts, teams and API tokens. Its tests attack every route, and prove that they notice a missing defence.",
     "date": "2026-12-30",
     "status": "published",
     "area": "access-control",
@@ -44,6 +44,13 @@
         "json": "https://synt0x.com/data/area/browser-security.json",
         "via": "meta",
         "field": "areas"
+      },
+      {
+        "entity": "attack",
+        "id": "GHX-ACCESS-04",
+        "url": "https://synt0x.com/attacks/#ghx-access-04",
+        "json": "https://synt0x.com/data/attack/ghx-access-04.json",
+        "via": "text"
       },
       {
         "entity": "attack",
