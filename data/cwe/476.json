@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "476",
+  "url": "https://synt0x.com/cwe/476/",
+  "title": "CWE-476",
+  "data": {
+    "id": 476,
+    "name": "NULL Pointer Dereference",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

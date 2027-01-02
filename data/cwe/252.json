@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "252",
+  "url": "https://synt0x.com/cwe/252/",
+  "title": "CWE-252",
+  "data": {
+    "id": 252,
+    "name": "Unchecked Return Value",
+    "abstraction": "Base",
+    "usage": "Allowed"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

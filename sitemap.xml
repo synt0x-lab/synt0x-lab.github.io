@@ -147,6 +147,7 @@
   <url><loc>https://synt0x.com/cwe/221/</loc></url>
   <url><loc>https://synt0x.com/cwe/223/</loc></url>
   <url><loc>https://synt0x.com/cwe/250/</loc></url>
+  <url><loc>https://synt0x.com/cwe/252/</loc></url>
   <url><loc>https://synt0x.com/cwe/256/</loc></url>
   <url><loc>https://synt0x.com/cwe/259/</loc></url>
   <url><loc>https://synt0x.com/cwe/260/</loc></url>
@@ -174,6 +175,7 @@
   <url><loc>https://synt0x.com/cwe/384/</loc></url>
   <url><loc>https://synt0x.com/cwe/434/</loc></url>
   <url><loc>https://synt0x.com/cwe/472/</loc></url>
+  <url><loc>https://synt0x.com/cwe/476/</loc></url>
   <url><loc>https://synt0x.com/cwe/489/</loc></url>
   <url><loc>https://synt0x.com/cwe/494/</loc></url>
   <url><loc>https://synt0x.com/cwe/497/</loc></url>
@@ -194,6 +196,8 @@
   <url><loc>https://synt0x.com/cwe/639/</loc></url>
   <url><loc>https://synt0x.com/cwe/640/</loc></url>
   <url><loc>https://synt0x.com/cwe/693/</loc></url>
+  <url><loc>https://synt0x.com/cwe/754/</loc></url>
+  <url><loc>https://synt0x.com/cwe/755/</loc></url>
   <url><loc>https://synt0x.com/cwe/759/</loc></url>
   <url><loc>https://synt0x.com/cwe/770/</loc></url>
   <url><loc>https://synt0x.com/cwe/778/</loc></url>
@@ -424,6 +428,7 @@
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a07-authentication-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a08-software-data-integrity-failures/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/</loc></url>
+  <url><loc>https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/</loc></url>
   <url><loc>https://synt0x.com/writing/owasp-top-10-2025-what-it-is/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-devlog-0/</loc></url>
   <url><loc>https://synt0x.com/writing/pentmax-security-architecture/</loc></url>

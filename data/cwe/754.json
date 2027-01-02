@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "754",
+  "url": "https://synt0x.com/cwe/754/",
+  "title": "CWE-754",
+  "data": {
+    "id": 754,
+    "name": "Improper Check for Unusual or Exceptional Conditions",
+    "abstraction": "Class",
+    "usage": "Allowed-with-Review"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

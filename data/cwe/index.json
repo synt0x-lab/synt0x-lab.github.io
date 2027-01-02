@@ -1,7 +1,7 @@
 {
   "entity": "cwe",
   "schema": "https://synt0x.com/data/schema/cwe.v1.json",
-  "count": 88,
+  "count": 92,
   "items": [
     {
       "id": "22",
@@ -86,6 +86,12 @@
       "title": "CWE-250",
       "url": "https://synt0x.com/cwe/250/",
       "json": "https://synt0x.com/data/cwe/250.json"
+    },
+    {
+      "id": "252",
+      "title": "CWE-252",
+      "url": "https://synt0x.com/cwe/252/",
+      "json": "https://synt0x.com/data/cwe/252.json"
     },
     {
       "id": "256",
@@ -250,6 +256,12 @@
       "json": "https://synt0x.com/data/cwe/472.json"
     },
     {
+      "id": "476",
+      "title": "CWE-476",
+      "url": "https://synt0x.com/cwe/476/",
+      "json": "https://synt0x.com/data/cwe/476.json"
+    },
+    {
       "id": "489",
       "title": "CWE-489",
       "url": "https://synt0x.com/cwe/489/",
@@ -368,6 +380,18 @@
       "title": "CWE-693",
       "url": "https://synt0x.com/cwe/693/",
       "json": "https://synt0x.com/data/cwe/693.json"
+    },
+    {
+      "id": "754",
+      "title": "CWE-754",
+      "url": "https://synt0x.com/cwe/754/",
+      "json": "https://synt0x.com/data/cwe/754.json"
+    },
+    {
+      "id": "755",
+      "title": "CWE-755",
+      "url": "https://synt0x.com/cwe/755/",
+      "json": "https://synt0x.com/data/cwe/755.json"
     },
     {
       "id": "759",

@@ -1195,6 +1195,12 @@
       "url": "/cwe/250/"
     },
     {
+      "id": "CWE-252",
+      "entity": "cwe",
+      "title": "CWE-252",
+      "url": "/cwe/252/"
+    },
+    {
       "id": "CWE-256",
       "entity": "cwe",
       "title": "CWE-256",
@@ -1357,6 +1363,12 @@
       "url": "/cwe/472/"
     },
     {
+      "id": "CWE-476",
+      "entity": "cwe",
+      "title": "CWE-476",
+      "url": "/cwe/476/"
+    },
+    {
       "id": "CWE-489",
       "entity": "cwe",
       "title": "CWE-489",
@@ -1475,6 +1487,18 @@
       "entity": "cwe",
       "title": "CWE-693",
       "url": "/cwe/693/"
+    },
+    {
+      "id": "CWE-754",
+      "entity": "cwe",
+      "title": "CWE-754",
+      "url": "/cwe/754/"
+    },
+    {
+      "id": "CWE-755",
+      "entity": "cwe",
+      "title": "CWE-755",
+      "url": "/cwe/755/"
     },
     {
       "id": "CWE-759",

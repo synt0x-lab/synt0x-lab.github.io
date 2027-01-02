@@ -9,7 +9,7 @@
     "title": "Crack the Interview",
     "description": "Security topics that come up in pentester, AppSec and security engineer interviews, one per part. Every part has the same shape: how the mechanism works, the questions with a short and a deep answer, the wrong answers that cost points, and questions to test yourself.",
     "format": "interview",
-    "status": "ongoing",
+    "status": "complete",
     "plannedParts": 15
   },
   "links": {

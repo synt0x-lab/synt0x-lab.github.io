@@ -9,12 +9,20 @@
     "title": "OWASP Top 10:2025",
     "description": "The 2025 edition of the OWASP Top 10: first the list itself, how it is built and what it can't tell you, then one article per category with vulnerable and fixed code, real incidents, what scanners miss and the cost of the structural fix.",
     "format": "standard",
-    "status": "ongoing",
+    "status": "complete",
     "plannedParts": 11
   },
   "links": {
     "to": [],
     "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "series"
+      },
       {
         "entity": "writing",
         "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",

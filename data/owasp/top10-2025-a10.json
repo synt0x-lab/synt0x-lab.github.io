@@ -15,6 +15,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "writing",
         "id": "spot-the-bug-go-14-event-slug",
         "url": "https://synt0x.com/writing/spot-the-bug-go-14-event-slug/",
         "json": "https://synt0x.com/data/writing/spot-the-bug-go-14-event-slug.json",

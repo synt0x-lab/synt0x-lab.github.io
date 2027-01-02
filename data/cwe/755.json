@@ -1,0 +1,26 @@
+{
+  "$schema": "https://synt0x.com/data/schema/cwe.v1.json",
+  "entity": "cwe",
+  "id": "755",
+  "url": "https://synt0x.com/cwe/755/",
+  "title": "CWE-755",
+  "data": {
+    "id": 755,
+    "name": "Improper Handling of Exceptional Conditions",
+    "abstraction": "Class",
+    "usage": "Discouraged"
+  },
+  "links": {
+    "to": [],
+    "from": [
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "cwe"
+      }
+    ]
+  }
+}

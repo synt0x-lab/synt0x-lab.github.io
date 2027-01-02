@@ -1,0 +1,137 @@
+{
+  "$schema": "https://synt0x.com/data/schema/writing.v1.json",
+  "entity": "writing",
+  "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+  "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+  "title": "OWASP Top 10:2025 A10: Mishandling of Exceptional Conditions",
+  "data": {
+    "title": "OWASP Top 10:2025 A10: Mishandling of Exceptional Conditions",
+    "description": "The new category in 2025, and the least covered anywhere: what software does when something unexpected happens. Failing open, ignored errors in Go, swallowed exceptions in Python and Java, half-finished transactions, leaky error messages and resource exhaustion, with Apple's goto fail, Cloudbleed and the 2024 CrowdStrike outage as case studies.",
+    "date": "2027-01-02",
+    "status": "published",
+    "type": "reference",
+    "area": "secure-design",
+    "areas": [],
+    "concepts": [],
+    "cwe": [
+      636,
+      209,
+      252,
+      476,
+      754,
+      755
+    ],
+    "owasp": [
+      "A10:2025"
+    ],
+    "owaspApi": [],
+    "asvs": [],
+    "series": "owasp-top-10-2025",
+    "part": 11
+  },
+  "links": {
+    "to": [
+      {
+        "entity": "area",
+        "id": "secure-design",
+        "url": "https://synt0x.com/areas/secure-design/",
+        "json": "https://synt0x.com/data/area/secure-design.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "cwe",
+        "id": "636",
+        "url": "https://synt0x.com/cwe/636/",
+        "json": "https://synt0x.com/data/cwe/636.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "209",
+        "url": "https://synt0x.com/cwe/209/",
+        "json": "https://synt0x.com/data/cwe/209.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "252",
+        "url": "https://synt0x.com/cwe/252/",
+        "json": "https://synt0x.com/data/cwe/252.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "476",
+        "url": "https://synt0x.com/cwe/476/",
+        "json": "https://synt0x.com/data/cwe/476.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "754",
+        "url": "https://synt0x.com/cwe/754/",
+        "json": "https://synt0x.com/data/cwe/754.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "cwe",
+        "id": "755",
+        "url": "https://synt0x.com/cwe/755/",
+        "json": "https://synt0x.com/data/cwe/755.json",
+        "via": "meta",
+        "field": "cwe"
+      },
+      {
+        "entity": "owasp",
+        "id": "A10:2025",
+        "url": "https://synt0x.com/owasp/top10-2025/a10/",
+        "json": "https://synt0x.com/data/owasp/top10-2025-a10.json",
+        "via": "meta",
+        "field": "owasp"
+      },
+      {
+        "entity": "series",
+        "id": "owasp-top-10-2025",
+        "url": "https://synt0x.com/series/owasp-top-10-2025/",
+        "json": "https://synt0x.com/data/series/owasp-top-10-2025.json",
+        "via": "meta",
+        "field": "series"
+      },
+      {
+        "entity": "writing",
+        "id": "crack-the-interview-injection",
+        "url": "https://synt0x.com/writing/crack-the-interview-injection/",
+        "json": "https://synt0x.com/data/writing/crack-the-interview-injection.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-a02-security-misconfiguration",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a02-security-misconfiguration/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a02-security-misconfiguration.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "owasp-top-10-2025-what-it-is",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-what-it-is/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-what-it-is.json",
+        "via": "text"
+      },
+      {
+        "entity": "writing",
+        "id": "pentmax-security-architecture",
+        "url": "https://synt0x.com/writing/pentmax-security-architecture/",
+        "json": "https://synt0x.com/data/writing/pentmax-security-architecture.json",
+        "via": "text"
+      }
+    ],
+    "from": []
+  }
+}

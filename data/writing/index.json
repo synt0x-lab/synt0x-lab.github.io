@@ -1,8 +1,14 @@
 {
   "entity": "writing",
   "schema": "https://synt0x.com/data/schema/writing.v1.json",
-  "count": 46,
+  "count": 47,
   "items": [
+    {
+      "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+      "title": "OWASP Top 10:2025 A10: Mishandling of Exceptional Conditions",
+      "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+      "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json"
+    },
     {
       "id": "owasp-top-10-2025-a09-security-logging-alerting-failures",
       "title": "OWASP Top 10:2025 A09: Security Logging & Alerting Failures",

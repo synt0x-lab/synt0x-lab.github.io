@@ -6,7 +6,14 @@
     <description>The OWASP Top 10:2025 series on synt0x.</description>
     <language>en-US</language>
     <atom:link href="https://synt0x.com/series/owasp-top-10-2025/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OWASP Top 10:2025 A10: Mishandling of Exceptional Conditions</title>
+      <link>https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/</link>
+      <guid isPermaLink="true">https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The new category in 2025, and the least covered anywhere: what software does when something unexpected happens. Failing open, ignored errors in Go, swallowed exceptions in Python and Java, half-finished transactions, leaky error messages and resource exhaustion, with Apple&apos;s goto fail, Cloudbleed and the 2024 CrowdStrike outage as case studies.</description>
+    </item>
     <item>
       <title>OWASP Top 10:2025 A09: Security Logging &amp; Alerting Failures</title>
       <link>https://synt0x.com/writing/owasp-top-10-2025-a09-security-logging-alerting-failures/</link>

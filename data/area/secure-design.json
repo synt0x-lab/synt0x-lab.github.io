@@ -14,6 +14,14 @@
     "from": [
       {
         "entity": "writing",
+        "id": "owasp-top-10-2025-a10-mishandling-exceptional-conditions",
+        "url": "https://synt0x.com/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions/",
+        "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a10-mishandling-exceptional-conditions.json",
+        "via": "meta",
+        "field": "area"
+      },
+      {
+        "entity": "writing",
         "id": "owasp-top-10-2025-a06-insecure-design",
         "url": "https://synt0x.com/writing/owasp-top-10-2025-a06-insecure-design/",
         "json": "https://synt0x.com/data/writing/owasp-top-10-2025-a06-insecure-design.json",
